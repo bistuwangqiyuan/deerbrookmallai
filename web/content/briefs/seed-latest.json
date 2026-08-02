@@ -1,0 +1,139 @@
+{
+  "id": "2026-W31-lake-houston",
+  "corridor": "Lake Houston / Deerbrook",
+  "title": "Lake Houston corridor public-signal brief",
+  "weekLabel": "Week of 2026-07-28",
+  "generatedAt": "2026-08-02T12:00:00.000Z",
+  "status": "seed",
+  "disclaimer": "Information tool only. Aggregates publicly available records and links. Not a recommendation to buy or sell securities, not a sales forecast, and not an official Brookfield/GGP/Deerbrook Mall product. Verify every item at the source URL before acting.",
+  "sources": [
+    {
+      "id": "ACS",
+      "label": "U.S. Census Bureau — American Community Survey",
+      "url": "https://www.census.gov/programs-surveys/acs",
+      "retrievedAt": "2026-08-02"
+    },
+    {
+      "id": "CI-POP",
+      "label": "Community Impact — Lake Houston population (ACS-based)",
+      "url": "https://communityimpact.com/houston/lake-houston-humble-kingwood/government/2026/02/11/lake-houston-area-population-rises-more-than-12-over-5-year-span/",
+      "retrievedAt": "2026-08-02"
+    },
+    {
+      "id": "HC-PERMITS",
+      "label": "Harris County GIS — Permits FeatureServer",
+      "url": "https://www.gis.hctx.net/arcgishcpid/rest/services/Permits/ePermits_Report/FeatureServer/0",
+      "retrievedAt": "2026-08-02"
+    },
+    {
+      "id": "MALL-SHOP",
+      "label": "Deerbrook Mall — official shopper site",
+      "url": "https://www.shopdeerbrookmall.com/",
+      "retrievedAt": "2026-08-02"
+    },
+    {
+      "id": "MALL-GGP",
+      "label": "GGP / Brookfield — Deerbrook Mall property page",
+      "url": "https://www.ggp.com/en/our-properties/deerbrook-mall-250/",
+      "retrievedAt": "2026-08-02"
+    },
+    {
+      "id": "OSM",
+      "label": "OpenStreetMap — Copyright and License (ODbL)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "retrievedAt": "2026-08-02"
+    },
+    {
+      "id": "WIKI",
+      "label": "Wikipedia — Deerbrook Mall (Texas)",
+      "url": "https://en.wikipedia.org/wiki/Deerbrook_Mall_(Texas)",
+      "retrievedAt": "2026-08-02"
+    }
+  ],
+  "sections": [
+    {
+      "id": "demographics",
+      "title": "Corridor demographics (public estimates)",
+      "health": "ok",
+      "items": [
+        {
+          "headline": "Lake Houston coverage area ~320,106 residents (2024 ACS window)",
+          "detail": "Community Impact reports six ZIP codes (Humble / Kingwood / Atascocita corridor) grew from 285,668 (2019) to 320,106 (2024), about +12.1%, citing U.S. Census ACS products. Treat as estimates with sampling error—not a census count.",
+          "sourceId": "CI-POP",
+          "sourceUrl": "https://communityimpact.com/houston/lake-houston-humble-kingwood/government/2026/02/11/lake-houston-area-population-rises-more-than-12-over-5-year-span/",
+          "retrievedAt": "2026-08-02"
+        },
+        {
+          "headline": "ACS remains the official detailed annual estimate program",
+          "detail": "Use Census ACS documentation when citing housing, commute, or income fields. Always disclose year and that figures are estimates.",
+          "sourceId": "ACS",
+          "sourceUrl": "https://www.census.gov/programs-surveys/acs",
+          "retrievedAt": "2026-08-02"
+        }
+      ]
+    },
+    {
+      "id": "permits",
+      "title": "Public permits & development signals",
+      "health": "ok",
+      "items": [
+        {
+          "headline": "Harris County publishes queryable permit layers",
+          "detail": "County GIS FeatureServer exposes permit records (JSON/geoJSON). City of Humble and other municipalities may use separate systems—coverage is split by jurisdiction. Live ingest may mark this section incomplete if the endpoint times out.",
+          "sourceId": "HC-PERMITS",
+          "sourceUrl": "https://www.gis.hctx.net/arcgishcpid/rest/services/Permits/ePermits_Report/FeatureServer/0",
+          "retrievedAt": "2026-08-02"
+        }
+      ]
+    },
+    {
+      "id": "mall_public",
+      "title": "Mall public directory & property facts",
+      "health": "ok",
+      "items": [
+        {
+          "headline": "Deerbrook Mall — ~1.2M sq ft Class-A enclosed center in Humble, TX",
+          "detail": "GGP/Brookfield property page lists 20131 Highway 59 N, Humble, TX; 2-level enclosed; 1.2+ million sq ft; Lake Houston growth corridor positioning. This is a landlord marketing page, not a partnership endorsement.",
+          "sourceId": "MALL-GGP",
+          "sourceUrl": "https://www.ggp.com/en/our-properties/deerbrook-mall-250/",
+          "retrievedAt": "2026-08-02"
+        },
+        {
+          "headline": "Shopper site publishes public directory, hours, and mall news",
+          "detail": "Use official pages for store lists and event notices. CorridorSignal summarizes and links back—does not mirror the full site.",
+          "sourceId": "MALL-SHOP",
+          "sourceUrl": "https://www.shopdeerbrookmall.com/",
+          "retrievedAt": "2026-08-02"
+        },
+        {
+          "headline": "Secondary encyclopedia summary available for orientation",
+          "detail": "Wikipedia entry covers opening year (1984), location at I-69/US 59 & FM 1960, and GGP management. Prefer primary property sources for operational claims.",
+          "sourceId": "WIKI",
+          "sourceUrl": "https://en.wikipedia.org/wiki/Deerbrook_Mall_(Texas)",
+          "retrievedAt": "2026-08-02"
+        }
+      ]
+    },
+    {
+      "id": "poi",
+      "title": "Open map / POI layer notes",
+      "health": "ok",
+      "items": [
+        {
+          "headline": "OpenStreetMap data is ODbL-licensed",
+          "detail": "POI diffs and map extracts must credit OpenStreetMap contributors and respect share-alike. CorridorSignal uses OSM as a public layer—not a proprietary foot-traffic panel.",
+          "sourceId": "OSM",
+          "sourceUrl": "https://www.openstreetmap.org/copyright",
+          "retrievedAt": "2026-08-02"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "title": "Local public news headlines",
+      "health": "degraded",
+      "note": "Seed build ships without a live RSS pull. Weekly cron fills this section when feeds respond; otherwise it stays marked incomplete.",
+      "items": []
+    }
+  ]
+}

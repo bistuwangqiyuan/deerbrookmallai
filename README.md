@@ -85,3 +85,15 @@ need.txt         原始商业计划手稿（被审计对象）
 ## 诚信边界
 
 信息工具，非投顾、非荐股、非销售预测保证。原稿 `need.txt` 中错误 TAM/ROI/MOIC 口径已废弃。
+
+## 产品（CorridorSignal）
+
+可上线 Web 应用在 [`web/`](./web/)：公开样报、只读 API、Waitlist / Lemon Squeezy 结账门控、Vercel Cron 公开源刷新。
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
+详见 [`web/README.md`](./web/README.md)。
