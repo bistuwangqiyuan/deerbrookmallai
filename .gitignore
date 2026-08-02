@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Cursor / local IDE
+.cursor/
+
+# Scratch / probe artifacts
+.cache/
+.tmp*
+.log*
+.out*
+
+# Regenerable debug dumps under outputs
+outputs/_*.txt
+outputs/pdf_preview/
+
+# OS
+.DS_Store
+Thumbs.db
+
+sources_cache/

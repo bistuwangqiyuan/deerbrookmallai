@@ -1,0 +1,435 @@
+{
+  "_meta": {
+    "artifact": "bp_plan",
+    "generated_by": "scripts/bp_plan.py",
+    "as_of": "2026-08-02",
+    "generated_on": "2026-08-02",
+    "seed": 20260802
+  },
+  "constraints": {
+    "hours_per_week": 20.0,
+    "hours_per_month": 86.66666666666667,
+    "horizon_years": 5.0,
+    "total_hours_horizon": 5200.0,
+    "risk_capital_usd": 2000.0,
+    "monthly_burn_cap_usd": 100.0,
+    "mvp_build_hours": 100.0,
+    "shadow_hourly_usd": 40.0,
+    "decision_point_months": 9.0,
+    "maintenance_cap_share": 0.5,
+    "maintenance_hours_per_customer": 0.25,
+    "maintenance_hours_base": 4.0
+  },
+  "identity": {
+    "codename": "CorridorSignal",
+    "codename_note": "工作代号，非最终商标。正式采用前须做 USPTO 商标检索与域名核查。 本报告不对可注册性作任何主张。\n",
+    "one_liner": "面向 Lake Houston / Deerbrook 走廊的独立零售与餐饮业主、小型经纪与本地研究者： 每周自动聚合 Census/许可/新闻/公开目录与 OSM 差分等合法公开信号， 生成带来源链接的结构化简报与只读 API——披露可核对事实，不作投资建议或销售预测保证。\n",
+    "scope_boundary": "只做「公开信号聚合 + 结构化周报 + API 导出」。明确不做： mall 传感器/设备轨迹、投资建议或买卖推荐、与 Brookfield/GGP 官方合作背书、 未授权大规模抓取作为唯一数据源、付费广告烧钱冷启动、 「保证客流/销售额提升」类承诺。这条边界是把虚假广告与隐私风险挡在门外的结构设计。\n"
+  },
+  "differentiation": {
+    "core": "窄走廊公开信号结构化订阅，而不是又一个企业级人流面板或投顾报告",
+    "why_platforms_wont": "Placer/SafeGraph 优化企业席位与面板合同，不屑于 $39/月本地微买方； 本地报纸优化广告版面，不提供可机读 API 与许可差分； Facebook 群组信息密度高但不可检索、不可归档计费。 小工具可以把判断权交回客户，只承诺「来源可核、更新准时、一键退款」。\n",
+    "moat_honest_assessment": "这不是护城河。真实保护来自：(1) 走廊模板与源健康监控的琐碎工程； (2) 历史周报归档；(3) 多走廊复制时的运营诀窍。 任何「强护城河」表述都不诚实。免费社区新闻持续压低纯信息层 WTP。\n",
+    "beachhead_logic": "滩头选「Deerbrook / FM 1960 / Lake Houston 走廊的独立零售·餐饮业主与小型经纪」， 先做好一条走廊的样报与付费闭环，再产品化走廊模板。不做「监控全美所有 mall」。\n",
+    "evidence_beachhead": "GEO-LAKE-HOUSTON-POP / MALL-DEERBROOK-GGP / COMP-LOCAL-NEWSLETTER-PRICING",
+    "determinism_rule": "许可号、日期、地址、来源 URL 一律确定性展示，绝不交给语言模型「润色成更严重/更轻微」。 模型只负责摘要句与 FAQ；涉及事实字段的句子必须来自模板。\n"
+  },
+  "architecture": {
+    "principle": "「无人公司」= 稳态运营不需要人介入。源失效时默认「标记数据陈旧 + 降级章节」， 而不是继续发出可能误导的确定性断言。\n",
+    "layers": [
+      {
+        "layer": "承载与调度",
+        "choice": "Cloudflare Workers + D1/KV + Queues + Cron",
+        "zero_human_mechanism": "Cron 拉取公开源；失败则标记源过期并在周报中降级该章节。",
+        "evidence": "COST-CF-WORKERS"
+      },
+      {
+        "layer": "信号接入",
+        "choice": "Census/ACS 引用、县市公开许可、新闻 RSS、mall 官方新闻、OSM 差分；每源独立健康分",
+        "zero_human_mechanism": "单源失败自动降级为「信号不完整」而非伪造趋势。",
+        "evidence": "DATA-CENSUS-ACS / DATA-PUBLIC-PERMITS / DATA-OSM / MALL-DEERBROOK-SHOP"
+      },
+      {
+        "layer": "交付层",
+        "choice": "邮件周报 + 只读 JSON API + 公开样报页",
+        "zero_human_mechanism": "模板渲染；生成失败回退纯条目列表。"
+      },
+      {
+        "layer": "计费",
+        "choice": "Merchant of Record（Lemon Squeezy / Paddle）",
+        "zero_human_mechanism": "销售税主体外置；一键取消与退款策略预置。",
+        "evidence": "BILL-LS / BILL-PADDLE"
+      },
+      {
+        "layer": "语言生成",
+        "choice": "低价模型 + 强制模板骨架",
+        "zero_human_mechanism": "事实字段不经模型改写；生成失败回退纯模板。"
+      },
+      {
+        "layer": "客服",
+        "choice": "文档 + 自动回复 + 无条件当月退款",
+        "zero_human_mechanism": "用有界现金换无界时间。",
+        "honest_caveat": "复杂数据争议会转化为流失；已计入流失区间。"
+      },
+      {
+        "layer": "可观测性",
+        "choice": "Sentry + PostHog 免费档 + 每日自检邮件",
+        "zero_human_mechanism": "源失败率超阈则自动收紧「实时」表述并暂停相关章节。"
+      }
+    ]
+  },
+  "gtm": {
+    "honest_framing": "分发是最大风险。不写多渠道并行，只写可执行的优先级与失效条件。 明确拒绝原稿式 Google Ads 烧钱冷启动。\n",
+    "channels": [
+      {
+        "name": "本地长尾 SEO（deerbrook mall、lake houston retail、humble tx shopping）",
+        "role": "主渠道",
+        "why": "意图明确的本地词；公开样报页本身是产品表面。",
+        "failure_condition": "AI 摘要与本地新闻站导致点击归零；模型已用低压 SEO 区间表达。",
+        "evidence": "SEO-PEW / SEO-AHREFS-ABSOLUTE / TREND-DEERBROOK-MALL"
+      },
+      {
+        "name": "免费公开样报 + 可嵌入摘要卡片",
+        "role": "获客钩子",
+        "why": "无登录可用的公共页，转化到完整周报订阅。",
+        "failure_condition": "样报被抄走且无回链。"
+      },
+      {
+        "name": "前 20 个用户的社区触达（本地 Reddit/Facebook 群组）",
+        "role": "冷启动例外",
+        "why": "有限手工触达，用于验证文案、源覆盖与漏斗。",
+        "honest_caveat": "这是对零人工的显式例外，工时计入增长预算。"
+      },
+      {
+        "name": "第二走廊模板复制（二期）",
+        "role": "第二阶段",
+        "why": "在自助漏斗验证后再扩走廊，避免一上来维护过载。",
+        "failure_condition": "M2 未达付费门槛则永不启动。"
+      }
+    ]
+  },
+  "hour_budget": {
+    "days": 90,
+    "weeks": 12.857142857142858,
+    "hours_available": 257.14285714285717,
+    "mvp_build_hours": 100.0,
+    "maintenance_hours": 13.875,
+    "founder_led_sales_hours": 57.30714285714287,
+    "content_hours": 85.96071428571429,
+    "content_units_produced": 34.38428571428572,
+    "slack_hours": 0.0,
+    "note": "90 天日历折合 12.86 周、257 小时。扣除 MVP 的 100 小时与维护的 14 小时后，仅剩 143 小时用于全部获客动作。这个数字本身就是结论：单人 20 小时/周的真实可支配增长工时少到任何'多渠道并行'的计划都不可能执行。"
+  },
+  "pricing_plan": {
+    "monthly_usd": 39.0,
+    "annual_usd_per_month_equivalent": 31.200000000000003,
+    "annual_usd_upfront": 374.40000000000003,
+    "annual_plan_share_assumed": 0.25,
+    "blended_effective_usd": 37.05,
+    "contribution_per_customer_usd": 34.36208333333333,
+    "contribution_margin": 0.9274516419253261,
+    "customers_to_cover_fixed_costs": 0.2872352035310238,
+    "trial": "14 天免信用卡试用",
+    "why_not_cheaper": "低价不是更容易卖，而是更快漏光：低 ARPA 分段流失通常更高。本产品取 $39/月，落在本地情报/付费简报可观察带（约 $19–$79）的中段，避免跌入纯消费者 newsletter 死亡区，同时不假装企业 location intelligence 合同价。",
+    "why_not_dearer": "企业人流面板与 CRE 研究合同价远高于本产品，但那是另一类交付与销售。本产品功能窄于 Placer 类面板，亦无投顾牌照；高于约 $79/月缺少可辩护价值叙事。"
+  },
+  "capital_plan": {
+    "risk_capital_usd": 2000.0,
+    "monthly_burn_cap_usd": 100.0,
+    "burn_at_zero_revenue_usd": 9.87,
+    "months_to_decision_point": 9.0,
+    "reserve_for_runway_usd": 88.83,
+    "refund_reserve_usd": 555.75,
+    "one_off_usd": {
+      "domain_registration_first_year": 10.44,
+      "trademark_and_legal_review_placeholder": 0.0
+    },
+    "allocated_usd": 655.0200000000001,
+    "unallocated_usd": 1344.98,
+    "note": "月零收入烧钱仅 $9.87，是月烧上限 $100 的10%。走到判定点只需 $89，加上退款准备金 $556 与一次性支出后仍剩 $1,345 未分配。结论不是'资本充裕'，而是'资本从来不是这个方案的约束'——真正被消耗的是 5,200 小时。任何把重点放在预算表上的商业计划书都在讨论错误的稀缺资源。"
+  },
+  "burn_ladder": [
+    {
+      "customers": 0,
+      "tier": "Bootstrap",
+      "platform_fee_usd": 0.0,
+      "infra_usd": 9.87,
+      "variable_usd": 0.0,
+      "total_cost_usd": 9.87,
+      "revenue_usd": 0.0,
+      "net_usd": -9.87
+    },
+    {
+      "customers": 1,
+      "tier": "Bootstrap",
+      "platform_fee_usd": 0.0,
+      "infra_usd": 9.87,
+      "variable_usd": 2.8025,
+      "total_cost_usd": 12.6725,
+      "revenue_usd": 37.05,
+      "net_usd": 24.377499999999998
+    },
+    {
+      "customers": 5,
+      "tier": "Bootstrap",
+      "platform_fee_usd": 0.0,
+      "infra_usd": 9.87,
+      "variable_usd": 14.012500000000001,
+      "total_cost_usd": 23.8825,
+      "revenue_usd": 185.25,
+      "net_usd": 161.3675
+    },
+    {
+      "customers": 10,
+      "tier": "Bootstrap",
+      "platform_fee_usd": 0.0,
+      "infra_usd": 9.87,
+      "variable_usd": 28.025000000000002,
+      "total_cost_usd": 37.895,
+      "revenue_usd": 370.5,
+      "net_usd": 332.605
+    },
+    {
+      "customers": 25,
+      "tier": "Bootstrap",
+      "platform_fee_usd": 0.0,
+      "infra_usd": 9.87,
+      "variable_usd": 70.0625,
+      "total_cost_usd": 79.9325,
+      "revenue_usd": 926.2499999999999,
+      "net_usd": 846.3174999999999
+    },
+    {
+      "customers": 50,
+      "tier": "Bootstrap",
+      "platform_fee_usd": 0.0,
+      "infra_usd": 9.87,
+      "variable_usd": 140.125,
+      "total_cost_usd": 149.995,
+      "revenue_usd": 1852.4999999999998,
+      "net_usd": 1702.5049999999997
+    },
+    {
+      "customers": 100,
+      "tier": "Bootstrap",
+      "platform_fee_usd": 0.0,
+      "infra_usd": 9.87,
+      "variable_usd": 280.25,
+      "total_cost_usd": 290.12,
+      "revenue_usd": 3704.9999999999995,
+      "net_usd": 3414.8799999999997
+    },
+    {
+      "customers": 200,
+      "tier": "Bootstrap",
+      "platform_fee_usd": 0.0,
+      "infra_usd": 9.87,
+      "variable_usd": 560.5,
+      "total_cost_usd": 570.37,
+      "revenue_usd": 7409.999999999999,
+      "net_usd": 6839.629999999999
+    }
+  ],
+  "growth_path": {
+    "no_certification_customer_cap": 10000.0,
+    "no_certification_mrr_cap_usd": 370500.0,
+    "certification_min_customers": 9999.0,
+    "certification_lag_months": 6.0,
+    "hours_ceiling_customers": 157.33333333333331,
+    "hours_ceiling_mrr_usd": 5829.199999999999,
+    "hours_ceiling_annual_profit_usd": 64757.17333333332,
+    "first_binding_constraint": "单人维护工时",
+    "plateau_note": "本产品不依赖应用商店认证闸门；增长平台主要来自 SEO 选题饱和与维护工时上限。单人维护上限约 157 个客户、MRR 约 $5,829。任何假设「内容无限线性带客」的预测都会在选题耗尽处虚增增长。"
+  },
+  "milestones": {
+    "rationale": "90 天判定点对齐时间 Kelly 纪律：可操作近似，而非数学最优的精确月数。\n",
+    "stop_discipline": "口头承诺的流量、「再投点广告就会起量」、沉没成本论证，均不构成继续理由。\n",
+    "gates": [
+      {
+        "id": "M1",
+        "day": 30,
+        "name": "可收费版本上线",
+        "criteria": [
+          "至少 4 类公开源管道跑通，公开样报页可索引",
+          "客户可自助订阅并一键取消；MoR webhook 一致",
+          "所有页面含来源披露与「非投资建议」声明模板"
+        ],
+        "falsifiable_by": "任一条未达成即未通过",
+        "derived": {
+          "hours_allocated": 100.0,
+          "share_of_90d_hours": 0.38888888888888884,
+          "content_units_target": 15.0
+        }
+      },
+      {
+        "id": "M2",
+        "day": 60,
+        "name": "漏斗与维护实测",
+        "criteria": [
+          "≥20 个注册用户或 ≥5 个付费用户",
+          "实测每客户维护工时，替换 0.25h 假设",
+          "实测访客→试用转化与源失败率"
+        ],
+        "falsifiable_by": "维护工时显著高于假设则整体下修产能并重算",
+        "derived": {
+          "customers_required": 5.0,
+          "reason": "M2 以 ≥5 个付费用户（或 ≥20 注册）作为漏斗与维护工时的最小可测样本",
+          "maintenance_hours_at_target": 5.25,
+          "maintenance_budget_hours": 43.333333333333336
+        }
+      },
+      {
+        "id": "M3",
+        "day": 90,
+        "name": "去留判定",
+        "criteria": [
+          "MRR 达到放弃阈值中位设定以上",
+          "至少一个付费用户完成第二个月续费",
+          "维护工时未超预算；无虚假背书或投顾措辞事故"
+        ],
+        "falsifiable_by": "未达成则执行关停协议，不延长观察期",
+        "derived": {
+          "mrr_threshold_usd": 120.0,
+          "customers_required": 3.238866396761134,
+          "breakeven_customers": 0.2872352035310238,
+          "kelly_implied_decision_months": null,
+          "p_reaching_1k_mrr_ever": 0.17374
+        }
+      }
+    ]
+  },
+  "exit_paths": [
+    {
+      "id": "sale",
+      "name": "出售",
+      "trigger": "年化净利润达可挂牌门槛且不愿继续维护",
+      "mechanism": "按利润倍数在 Acquire.com 等挂牌；挂牌≠成交。",
+      "evidence": "EXIT-ACQUIRE-3.7X / EXIT-EF-FUNNEL",
+      "derived": {
+        "p_saleable_by_60m": 0.17346,
+        "p_sale_by_60m": 0.07642,
+        "median_trailing_profit_given_saleable_usd": 18775.18937744143,
+        "median_sale_price_given_sale_usd": 43545.127855224746,
+        "mean_effective_multiple_given_sale": 2.3338502230678104,
+        "min_annual_profit_for_sale_usd": 6000.0
+      }
+    },
+    {
+      "id": "steady",
+      "name": "维持现金流",
+      "trigger": "接近工时天花板且维护稳定",
+      "mechanism": "停止新走廊扩展，只做核心源与计费维护。",
+      "derived": {
+        "steady_state_mrr_usd": 418.95,
+        "steady_state_monthly_profit_usd": 378.6858653846154,
+        "steady_state_customers": 11.307692307692308,
+        "maintenance_hours_at_steady_state": 6.826923076923077
+      }
+    },
+    {
+      "id": "winddown",
+      "name": "有序关停",
+      "trigger": "90 天未通过或维护失控",
+      "mechanism": "提前通知、按比例退款、导出归档、下线管道。",
+      "derived": {
+        "notice_days": 60,
+        "refund_reserve_usd": 555.75,
+        "p_abandoned": 0.64378,
+        "median_months_active": 12.0
+      }
+    },
+    {
+      "id": "handover",
+      "name": "开源管道与模板",
+      "trigger": "无法出售但仍有用户",
+      "mechanism": "开放源拉取脚本与周报模板，便于自托管。",
+      "derived": {}
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "risk": "免费社区新闻与 Facebook 群组足够好，付费转化失败",
+      "severity": "高",
+      "likelihood": "高",
+      "early_warning": "试用多、付费少；取消率高",
+      "hedge": "只卖结构化归档与 API，不卖「又能看本地消息」",
+      "evidence": "COMP-LOCAL-NEWSLETTER-PRICING"
+    },
+    {
+      "id": "R2",
+      "risk": "公开源格式突变或反爬导致管道中断",
+      "severity": "高",
+      "likelihood": "中",
+      "early_warning": "源失败率上升；周报缺章增多",
+      "hedge": "多源冗余；默认降级；可一键退款",
+      "evidence": "DATA-PUBLIC-PERMITS / DATA-OSM"
+    },
+    {
+      "id": "R3",
+      "risk": "产品文案滑向「投资建议/保证客流提升/官方合作」",
+      "severity": "极高",
+      "likelihood": "中（若失控）",
+      "early_warning": "营销页出现 guarantee/投资推荐/官方授权无限定用语",
+      "hedge": "合规字段模板化；发布前禁止词表自动扫描",
+      "evidence": "LAW-NO-INVESTMENT-ADVICE / LAW-FTC-ADS"
+    },
+    {
+      "id": "R4",
+      "risk": "AI 搜索摘要吞掉本地 SEO",
+      "severity": "高",
+      "likelihood": "高",
+      "early_warning": "展示稳定、点击下滑",
+      "hedge": "可嵌入样报与交互式归档；模型已低压流量",
+      "evidence": "SEO-PEW / SEO-AHREFS-ABSOLUTE"
+    },
+    {
+      "id": "R5",
+      "risk": "无重大许可/开业新闻月份结构性高流失",
+      "severity": "高",
+      "likelihood": "高",
+      "early_warning": "首月后续费率低于模型悲观分位",
+      "hedge": "月度回顾与目录差分；年付折扣；否则承认 LTV 更短并降获客工时"
+    },
+    {
+      "id": "R6",
+      "risk": "创始人单点失效",
+      "severity": "高",
+      "likelihood": "中",
+      "early_warning": "连续两周无法投入",
+      "hedge": "关停脚本预置；向用户披露单人运营"
+    },
+    {
+      "id": "R7",
+      "risk": "被误认为 Placer 替代品而招致期望落差",
+      "severity": "中",
+      "likelihood": "中",
+      "early_warning": "退款理由集中于「没有人流热力图」",
+      "hedge": "首页明确「公开信号，非位置面板」；样报即边界",
+      "evidence": "COMP-PLACER / NEED-TXT-REJECT-SENSORS"
+    }
+  ],
+  "reach": {
+    "beachhead_addressable_parents": 20000.0,
+    "beachhead_addressable_builders": 20000.0,
+    "source_id": "GEO-LAKE-HOUSTON-POP / MALL-DEERBROOK-GGP / COMP-LOCAL-NEWSLETTER-PRICING",
+    "customers_needed_for_gate": 3.238866396761134,
+    "share_of_base_for_gate": 0.0001619433198380567,
+    "customers_at_no_cert_cap": 10000.0,
+    "share_of_base_at_no_cert_cap": 0.5,
+    "customers_at_hours_ceiling": 157.33333333333331,
+    "share_of_base_at_hours_ceiling": 0.007866666666666666,
+    "framing": "这不是市场规模测算，而是量级对照。可复制走廊上的商户很多不等于能被触达——首条走廊更窄。把需求侧充裕当作分发已解决，是偷换。本方案最可能败在本地 SEO/转化与免费社区替代，而非没有潜在用户。"
+  },
+  "headline": {
+    "hours_available_90d": 257.14285714285717,
+    "growth_hours_90d": 143.26785714285717,
+    "customers_for_decision_gate": 3.238866396761134,
+    "breakeven_customers": 0.2872352035310238,
+    "burn_at_zero_revenue_usd": 9.87,
+    "unallocated_capital_usd": 1344.98,
+    "no_certification_mrr_cap_usd": 370500.0,
+    "hours_ceiling_mrr_usd": 5829.199999999999,
+    "share_of_beachhead_at_hours_ceiling": 0.007866666666666666
+  }
+}

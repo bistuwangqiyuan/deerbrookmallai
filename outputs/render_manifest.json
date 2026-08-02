@@ -1,0 +1,3888 @@
+{
+  "count": 647,
+  "as_of": "2026-08-02",
+  "entries": [
+    {
+      "path": "bp_plan.constraints.hours_per_week",
+      "fmt": "num0",
+      "raw": 20.0,
+      "rendered": "20"
+    },
+    {
+      "path": "bp_plan.capital_plan.risk_capital_usd",
+      "fmt": "usd",
+      "raw": 2000.0,
+      "rendered": "$2,000"
+    },
+    {
+      "path": "bp_plan.capital_plan.monthly_burn_cap_usd",
+      "fmt": "usd",
+      "raw": 100.0,
+      "rendered": "$100"
+    },
+    {
+      "path": "monte_carlo.simulation.runs",
+      "fmt": "int",
+      "raw": 50000,
+      "rendered": "50,000"
+    },
+    {
+      "path": "monte_carlo.simulation.months",
+      "fmt": "int",
+      "raw": 60,
+      "rendered": "60"
+    },
+    {
+      "path": "monte_carlo.simulation.seed",
+      "fmt": "int",
+      "raw": 20260802,
+      "rendered": "20,260,802"
+    },
+    {
+      "path": "scoring.n_sources_available",
+      "fmt": "int",
+      "raw": 38,
+      "rendered": "38"
+    },
+    {
+      "path": "scoring.n_evidence_cited",
+      "fmt": "int",
+      "raw": 16,
+      "rendered": "16"
+    },
+    {
+      "path": "bp_plan.capital_plan.risk_capital_usd",
+      "fmt": "usd",
+      "raw": 2000.0,
+      "rendered": "$2,000"
+    },
+    {
+      "path": "bp_plan.capital_plan.monthly_burn_cap_usd",
+      "fmt": "usd",
+      "raw": 100.0,
+      "rendered": "$100"
+    },
+    {
+      "path": "bp_plan.constraints.hours_per_week",
+      "fmt": "num0",
+      "raw": 20.0,
+      "rendered": "20"
+    },
+    {
+      "path": "scoring.n_candidates",
+      "fmt": "int",
+      "raw": 8,
+      "rendered": "8"
+    },
+    {
+      "path": "scoring.n_eliminated",
+      "fmt": "int",
+      "raw": 5,
+      "rendered": "5"
+    },
+    {
+      "path": "scoring.winner.total",
+      "fmt": "num2",
+      "raw": 7.08,
+      "rendered": "7.08"
+    },
+    {
+      "path": "scoring.winner.margin_over_runner_up",
+      "fmt": "num2",
+      "raw": 0.9100000000000001,
+      "rendered": "0.91"
+    },
+    {
+      "path": "unit_economics.binding_constraint",
+      "fmt": "esc",
+      "raw": "双重天花板，按先后顺序绑定。第一，现金不是约束：月固定成本栈仅 $9.87，$2,000 可支撑 203 个月，而只需 0.29 个付费客户即可覆盖——即极少付费客户即可使项目现金流转正。第二，真正绑定的是单人维护工时与 SEO 选题容量：维护占用上限反解出一个人最多服务 157 个客户，对应 MRR 约 $5,829；平台连接数上限被有意设得极高，不再是冷启动瓶颈。最先绑定的约束类型：单人维护工时。",
+      "rendered": "双重天花板，按先后顺序绑定。第一，现金不是约束：月固定成本栈仅 $9.87，$2,000 可支撑 203 个月，而只需 0.29 个付费客户即可覆盖——即极少付费客户即可使项目现金流转正。第二，真正绑定的是单人维护工时与 SEO 选题容量：维护占用上限反解出一个人最多服务 157 个客户，对应 MRR 约 $5,829；平台连接数上限被有意设得极高，不再是冷启动瓶颈。最先绑定的约束类型：单人维护工时。"
+    },
+    {
+      "path": "risk_metrics.primary.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 40.0,
+      "rendered": "$40"
+    },
+    {
+      "path": "risk_metrics.headline.win_rate",
+      "fmt": "pct",
+      "raw": 0.01042,
+      "rendered": "1.0%"
+    },
+    {
+      "path": "risk_metrics.headline.payoff_ratio",
+      "fmt": "ratio",
+      "raw": 0.9759057124232473,
+      "rendered": "0.98 : 1"
+    },
+    {
+      "path": "risk_metrics.headline.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.21646059066914974,
+      "rendered": "0.22x"
+    },
+    {
+      "path": "risk_metrics.headline.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.2636644512130656,
+      "rendered": "-26.4%"
+    },
+    {
+      "path": "risk_metrics.headline.breakeven_shadow_hourly_usd",
+      "fmt": "usd2",
+      "raw": 7.933654758596512,
+      "rendered": "$7.93"
+    },
+    {
+      "path": "risk_metrics.headline.win_rate",
+      "fmt": "pct",
+      "raw": 0.01042,
+      "rendered": "1.0%"
+    },
+    {
+      "path": "risk_metrics.headline.payoff_ratio",
+      "fmt": "ratio",
+      "raw": 0.9759057124232473,
+      "rendered": "0.98 : 1"
+    },
+    {
+      "path": "risk_metrics.headline.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.21646059066914974,
+      "rendered": "0.22x"
+    },
+    {
+      "path": "risk_metrics.headline.mean_per_run_moic",
+      "fmt": "mult",
+      "raw": 0.09757449495739595,
+      "rendered": "0.10x"
+    },
+    {
+      "path": "risk_metrics.headline.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.2636644512130656,
+      "rendered": "-26.4%"
+    },
+    {
+      "path": "risk_metrics.definitions.years",
+      "fmt": "num0",
+      "raw": 5.0,
+      "rendered": "5"
+    },
+    {
+      "path": "risk_metrics.headline.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.headline.half_kelly",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.headline.breakeven_shadow_hourly_usd",
+      "fmt": "usd2",
+      "raw": 7.933654758596512,
+      "rendered": "$7.93"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.bankroll_usd",
+      "fmt": "usd",
+      "raw": 1000000.0,
+      "rendered": "$1,000,000"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.half_kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.kelly_stake_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.half_kelly_stake_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.recommended_cash_under_lean_discipline_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.lean_risk_capital_cap_usd",
+      "fmt": "usd",
+      "raw": 2000.0,
+      "rendered": "$2,000"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.note",
+      "fmt": "esc",
+      "raw": "本情景回答：『若总资金池真为 US$1,000,000，按事前承诺口径的 Kelly 比例，理论上应投入多少现金』。它不改变精益主约束：实际可动用风险资本上限仍为 $2,000。当 f*×$1M 超过该上限时，精益纪律下的建议投入取上限，并如实说明『Kelly 金额被精益硬约束截断』。若 f*=0，则对照情景的建议投入为 0——不应仅因账户里有 $1M 就放大注码。",
+      "rendered": "本情景回答：『若总资金池真为 US$1,000,000，按事前承诺口径的 Kelly 比例，理论上应投入多少现金』。它不改变精益主约束：实际可动用风险资本上限仍为 $2,000。当 f*×$1M 超过该上限时，精益纪律下的建议投入取上限，并如实说明『Kelly 金额被精益硬约束截断』。若 f*=0，则对照情景的建议投入为 0——不应仅因账户里有 $1M 就放大注码。"
+    },
+    {
+      "path": "bp_plan.pricing_plan.customers_to_cover_fixed_costs",
+      "fmt": "num2",
+      "raw": 0.2872352035310238,
+      "rendered": "0.29"
+    },
+    {
+      "path": "bp_plan.capital_plan.burn_at_zero_revenue_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.headline.customers_for_decision_gate",
+      "fmt": "num1",
+      "raw": 3.238866396761134,
+      "rendered": "3.2"
+    },
+    {
+      "path": "unit_economics.headline.no_certification_customer_cap",
+      "fmt": "num0",
+      "raw": 10000.0,
+      "rendered": "10,000"
+    },
+    {
+      "path": "unit_economics.headline.no_certification_mrr_cap_usd",
+      "fmt": "usd",
+      "raw": 370500.0,
+      "rendered": "$370,500"
+    },
+    {
+      "path": "unit_economics.headline.max_customers_one_person",
+      "fmt": "num0",
+      "raw": 157.33333333333331,
+      "rendered": "157"
+    },
+    {
+      "path": "unit_economics.headline.ceiling_mrr_usd",
+      "fmt": "usd",
+      "raw": 5829.199999999999,
+      "rendered": "$5,829"
+    },
+    {
+      "path": "monte_carlo.milestones.p_stopped_before_horizon",
+      "fmt": "pct",
+      "raw": 0.73936,
+      "rendered": "73.9%"
+    },
+    {
+      "path": "monte_carlo.outcomes.stop_reason_shares.cash_ruin",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "bp_plan.headline.growth_hours_90d",
+      "fmt": "num0",
+      "raw": 143.26785714285717,
+      "rendered": "143"
+    },
+    {
+      "path": "bp_plan.capital_plan.burn_at_zero_revenue_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.capital_plan.reserve_for_runway_usd",
+      "fmt": "usd2",
+      "raw": 88.83,
+      "rendered": "$88.83"
+    },
+    {
+      "path": "risk_metrics.time_kelly.total_hours_budget",
+      "fmt": "int",
+      "raw": 5200.0,
+      "rendered": "5,200"
+    },
+    {
+      "path": "scoring.n_eliminated",
+      "fmt": "int",
+      "raw": 5,
+      "rendered": "5"
+    },
+    {
+      "path": "risk_metrics.time_kelly.kelly_implied_decision_months",
+      "fmt": "num1",
+      "raw": null,
+      "rendered": "n/a"
+    },
+    {
+      "path": "bp_plan.constraints.decision_point_months",
+      "fmt": "num0",
+      "raw": 9.0,
+      "rendered": "9"
+    },
+    {
+      "path": "risk_metrics.time_kelly.overbet_multiple",
+      "fmt": "mult1",
+      "raw": null,
+      "rendered": "n/a"
+    },
+    {
+      "path": "scoring.n_candidates",
+      "fmt": "int",
+      "raw": 8,
+      "rendered": "8"
+    },
+    {
+      "path": "scoring.robustness.weight_perturbation.magnitude",
+      "fmt": "pct0",
+      "raw": 0.3,
+      "rendered": "30%"
+    },
+    {
+      "path": "monte_carlo.simulation.runs",
+      "fmt": "int",
+      "raw": 50000,
+      "rendered": "50,000"
+    },
+    {
+      "path": "scoring.n_eliminated",
+      "fmt": "int",
+      "raw": 5,
+      "rendered": "5"
+    },
+    {
+      "path": "risk_metrics.definitions.stake",
+      "fmt": "esc",
+      "raw": "现金投入 + 工时 × 影子时薪",
+      "rendered": "现金投入 + 工时 × 影子时薪"
+    },
+    {
+      "path": "risk_metrics.primary.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 40.0,
+      "rendered": "$40"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sensitivity.low.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 20.0,
+      "rendered": "$20"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sensitivity.high.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 80.0,
+      "rendered": "$80"
+    },
+    {
+      "path": "risk_metrics.definitions.win",
+      "fmt": "esc",
+      "raw": "总回报 > 经济投入（即扣除时间机会成本后仍有净收益）",
+      "rendered": "总回报 &gt; 经济投入（即扣除时间机会成本后仍有净收益）"
+    },
+    {
+      "path": "unit_economics.headline.breakeven_customers",
+      "fmt": "num2",
+      "raw": 0.2872352035310238,
+      "rendered": "0.29"
+    },
+    {
+      "path": "risk_metrics.definitions.payoff_ratio",
+      "fmt": "esc",
+      "raw": "E[盈利 | 盈] ÷ E[亏损 | 亏]",
+      "rendered": "E[盈利 | 盈] ÷ E[亏损 | 亏]"
+    },
+    {
+      "path": "risk_metrics.definitions.aggregate_moic",
+      "fmt": "esc",
+      "raw": "Σ总回报 ÷ Σ经济投入（基金口径，用于所有结论）",
+      "rendered": "Σ总回报 ÷ Σ经济投入（基金口径，用于所有结论）"
+    },
+    {
+      "path": "risk_metrics.definitions.mean_per_run_moic",
+      "fmt": "esc",
+      "raw": "E[单次回报 ÷ 单次投入]（比率均值，仅用于说明口径差异）",
+      "rendered": "E[单次回报 ÷ 单次投入]（比率均值，仅用于说明口径差异）"
+    },
+    {
+      "path": "risk_metrics.primary.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.21646059066914974,
+      "rendered": "0.22x"
+    },
+    {
+      "path": "risk_metrics.primary.mean_per_run_moic",
+      "fmt": "mult",
+      "raw": 0.09757449495739595,
+      "rendered": "0.10x"
+    },
+    {
+      "path": "risk_metrics.definitions.risk_adjusted_annualised",
+      "fmt": "esc",
+      "raw": "aggregate_moic^(1/5) − 1",
+      "rendered": "aggregate_moic^(1/5) − 1"
+    },
+    {
+      "path": "risk_metrics.definitions.years",
+      "fmt": "num0",
+      "raw": 5.0,
+      "rendered": "5"
+    },
+    {
+      "path": "bp_plan.capital_plan.burn_at_zero_revenue_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "scoring.eliminated.0.failed_gates.0.reason",
+      "fmt": "esc",
+      "raw": "核心依赖未授权传感器/实时人流（业主/厂商资产，单人无法合法获取）； 「投资建议」触碰投顾边界；与 Brookfield 合作未证实却易构成虚假背书风险。\n",
+      "rendered": "核心依赖未授权传感器/实时人流（业主/厂商资产，单人无法合法获取）；「投资建议」触碰投顾边界；与 Brookfield 合作未证实却易构成虚假背书风险。"
+    },
+    {
+      "path": "scoring.eliminated.0.failed_gates.1.reason",
+      "fmt": "esc",
+      "raw": "业主 BD、数据授权谈判与投顾式交付无法零人工成立；Ads 冷启动亦破坏无人纪律。",
+      "rendered": "业主 BD、数据授权谈判与投顾式交付无法零人工成立；Ads 冷启动亦破坏无人纪律。"
+    },
+    {
+      "path": "scoring.eliminated.0.failed_gates.2.reason",
+      "fmt": "esc",
+      "raw": "传感器接入与企业销售远超 160h/$2k；CAC=$50×规模获客与精益现金冲突。",
+      "rendered": "传感器接入与企业销售远超 160h/$2k；CAC=$50×规模获客与精益现金冲突。"
+    },
+    {
+      "path": "scoring.eliminated.1.failed_gates.0.reason",
+      "fmt": "esc",
+      "raw": "企业销售演示、合同谈判与数据供应商关系管理无法零人工。",
+      "rendered": "企业销售演示、合同谈判与数据供应商关系管理无法零人工。"
+    },
+    {
+      "path": "scoring.eliminated.1.failed_gates.1.reason",
+      "fmt": "esc",
+      "raw": "位置数据面板采购与集成远超 $2k 风险资本与 160h MVP。",
+      "rendered": "位置数据面板采购与集成远超 $2k 风险资本与 160h MVP。"
+    },
+    {
+      "path": "scoring.eliminated.2.failed_gates.0.reason",
+      "fmt": "esc",
+      "raw": "客户沟通、素材审批、账户异常处理本质是人力服务，无法无人运营。",
+      "rendered": "客户沟通、素材审批、账户异常处理本质是人力服务，无法无人运营。"
+    },
+    {
+      "path": "scoring.eliminated.2.failed_gates.1.reason",
+      "fmt": "esc",
+      "raw": "代投需要广告账户垫资或客户授信流程，破坏精益与无人约束。",
+      "rendered": "代投需要广告账户垫资或客户授信流程，破坏精益与无人约束。"
+    },
+    {
+      "path": "scoring.eliminated.3.failed_gates.0.reason",
+      "fmt": "esc",
+      "raw": "现场勘测、业主会议与定制报告本质人工。",
+      "rendered": "现场勘测、业主会议与定制报告本质人工。"
+    },
+    {
+      "path": "scoring.eliminated.3.failed_gates.1.reason",
+      "fmt": "esc",
+      "raw": "进场许可与定制交付无法在 160h/$2k 无人模式下规模化。",
+      "rendered": "进场许可与定制交付无法在 160h/$2k 无人模式下规模化。"
+    },
+    {
+      "path": "scoring.eliminated.4.failed_gates.0.reason",
+      "fmt": "esc",
+      "raw": "核心卖点是投资评估/买卖建议，落入投资建议监管与虚假收益叙事风险。",
+      "rendered": "核心卖点是投资评估/买卖建议，落入投资建议监管与虚假收益叙事风险。"
+    },
+    {
+      "path": "scoring.eliminated.4.failed_gates.1.reason",
+      "fmt": "esc",
+      "raw": "若规避投顾措辞则产品空洞；若保留建议则需合规审查人力。",
+      "rendered": "若规避投顾措辞则产品空洞；若保留建议则需合规审查人力。"
+    },
+    {
+      "path": "scoring.criteria.0.weight",
+      "fmt": "num0",
+      "raw": 15,
+      "rendered": "15"
+    },
+    {
+      "path": "scoring.ranking.0.scores.demand_evidence.score",
+      "fmt": "num0",
+      "raw": 7,
+      "rendered": "7"
+    },
+    {
+      "path": "scoring.ranking.1.scores.demand_evidence.score",
+      "fmt": "num0",
+      "raw": 5,
+      "rendered": "5"
+    },
+    {
+      "path": "scoring.score_gaps.demand_evidence",
+      "fmt": "num0",
+      "raw": 2,
+      "rendered": "2"
+    },
+    {
+      "path": "scoring.ranking.0.scores.demand_evidence.contribution",
+      "fmt": "num2",
+      "raw": 1.05,
+      "rendered": "1.05"
+    },
+    {
+      "path": "scoring.criteria.1.weight",
+      "fmt": "num0",
+      "raw": 15,
+      "rendered": "15"
+    },
+    {
+      "path": "scoring.ranking.0.scores.willingness_to_pay.score",
+      "fmt": "num0",
+      "raw": 6,
+      "rendered": "6"
+    },
+    {
+      "path": "scoring.ranking.1.scores.willingness_to_pay.score",
+      "fmt": "num0",
+      "raw": 4,
+      "rendered": "4"
+    },
+    {
+      "path": "scoring.score_gaps.willingness_to_pay",
+      "fmt": "num0",
+      "raw": 2,
+      "rendered": "2"
+    },
+    {
+      "path": "scoring.ranking.0.scores.willingness_to_pay.contribution",
+      "fmt": "num2",
+      "raw": 0.9,
+      "rendered": "0.90"
+    },
+    {
+      "path": "scoring.criteria.2.weight",
+      "fmt": "num0",
+      "raw": 15,
+      "rendered": "15"
+    },
+    {
+      "path": "scoring.ranking.0.scores.compliance_safety.score",
+      "fmt": "num0",
+      "raw": 9,
+      "rendered": "9"
+    },
+    {
+      "path": "scoring.ranking.1.scores.compliance_safety.score",
+      "fmt": "num0",
+      "raw": 9,
+      "rendered": "9"
+    },
+    {
+      "path": "scoring.score_gaps.compliance_safety",
+      "fmt": "num0",
+      "raw": 0,
+      "rendered": "0"
+    },
+    {
+      "path": "scoring.ranking.0.scores.compliance_safety.contribution",
+      "fmt": "num2",
+      "raw": 1.35,
+      "rendered": "1.35"
+    },
+    {
+      "path": "scoring.criteria.3.weight",
+      "fmt": "num0",
+      "raw": 15,
+      "rendered": "15"
+    },
+    {
+      "path": "scoring.ranking.0.scores.automation.score",
+      "fmt": "num0",
+      "raw": 9,
+      "rendered": "9"
+    },
+    {
+      "path": "scoring.ranking.1.scores.automation.score",
+      "fmt": "num0",
+      "raw": 9,
+      "rendered": "9"
+    },
+    {
+      "path": "scoring.score_gaps.automation",
+      "fmt": "num0",
+      "raw": 0,
+      "rendered": "0"
+    },
+    {
+      "path": "scoring.ranking.0.scores.automation.contribution",
+      "fmt": "num2",
+      "raw": 1.35,
+      "rendered": "1.35"
+    },
+    {
+      "path": "scoring.criteria.4.weight",
+      "fmt": "num0",
+      "raw": 13,
+      "rendered": "13"
+    },
+    {
+      "path": "scoring.ranking.0.scores.distribution.score",
+      "fmt": "num0",
+      "raw": 4,
+      "rendered": "4"
+    },
+    {
+      "path": "scoring.ranking.1.scores.distribution.score",
+      "fmt": "num0",
+      "raw": 3,
+      "rendered": "3"
+    },
+    {
+      "path": "scoring.score_gaps.distribution",
+      "fmt": "num0",
+      "raw": 1,
+      "rendered": "1"
+    },
+    {
+      "path": "scoring.ranking.0.scores.distribution.contribution",
+      "fmt": "num2",
+      "raw": 0.52,
+      "rendered": "0.52"
+    },
+    {
+      "path": "scoring.criteria.5.weight",
+      "fmt": "num0",
+      "raw": 12,
+      "rendered": "12"
+    },
+    {
+      "path": "scoring.ranking.0.scores.solo_deliverability.score",
+      "fmt": "num0",
+      "raw": 8,
+      "rendered": "8"
+    },
+    {
+      "path": "scoring.ranking.1.scores.solo_deliverability.score",
+      "fmt": "num0",
+      "raw": 9,
+      "rendered": "9"
+    },
+    {
+      "path": "scoring.score_gaps.solo_deliverability",
+      "fmt": "num0",
+      "raw": -1,
+      "rendered": "-1"
+    },
+    {
+      "path": "scoring.ranking.0.scores.solo_deliverability.contribution",
+      "fmt": "num2",
+      "raw": 0.96,
+      "rendered": "0.96"
+    },
+    {
+      "path": "scoring.criteria.6.weight",
+      "fmt": "num0",
+      "raw": 10,
+      "rendered": "10"
+    },
+    {
+      "path": "scoring.ranking.0.scores.retention_moat.score",
+      "fmt": "num0",
+      "raw": 6,
+      "rendered": "6"
+    },
+    {
+      "path": "scoring.ranking.1.scores.retention_moat.score",
+      "fmt": "num0",
+      "raw": 4,
+      "rendered": "4"
+    },
+    {
+      "path": "scoring.score_gaps.retention_moat",
+      "fmt": "num0",
+      "raw": 2,
+      "rendered": "2"
+    },
+    {
+      "path": "scoring.ranking.0.scores.retention_moat.contribution",
+      "fmt": "num2",
+      "raw": 0.6,
+      "rendered": "0.60"
+    },
+    {
+      "path": "scoring.criteria.7.weight",
+      "fmt": "num0",
+      "raw": 5,
+      "rendered": "5"
+    },
+    {
+      "path": "scoring.ranking.0.scores.competitive_gap.score",
+      "fmt": "num0",
+      "raw": 7,
+      "rendered": "7"
+    },
+    {
+      "path": "scoring.ranking.1.scores.competitive_gap.score",
+      "fmt": "num0",
+      "raw": 5,
+      "rendered": "5"
+    },
+    {
+      "path": "scoring.score_gaps.competitive_gap",
+      "fmt": "num0",
+      "raw": 2,
+      "rendered": "2"
+    },
+    {
+      "path": "scoring.ranking.0.scores.competitive_gap.contribution",
+      "fmt": "num2",
+      "raw": 0.35,
+      "rendered": "0.35"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.0.winner_total",
+      "fmt": "num2",
+      "raw": 7.094117647058823,
+      "rendered": "7.09"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.0.margin",
+      "fmt": "num2",
+      "raw": 0.7176470588235286,
+      "rendered": "0.72"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.1.winner_total",
+      "fmt": "num2",
+      "raw": 7.270588235294118,
+      "rendered": "7.27"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.1.margin",
+      "fmt": "num2",
+      "raw": 0.7176470588235295,
+      "rendered": "0.72"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.2.winner_total",
+      "fmt": "num2",
+      "raw": 6.741176470588235,
+      "rendered": "6.74"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.2.margin",
+      "fmt": "num2",
+      "raw": 0.8941176470588239,
+      "rendered": "0.89"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.3.winner_total",
+      "fmt": "num2",
+      "raw": 6.741176470588235,
+      "rendered": "6.74"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.3.margin",
+      "fmt": "num2",
+      "raw": 0.7176470588235295,
+      "rendered": "0.72"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.4.winner_total",
+      "fmt": "num2",
+      "raw": 7.540229885057471,
+      "rendered": "7.54"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.4.margin",
+      "fmt": "num2",
+      "raw": 0.8965517241379306,
+      "rendered": "0.90"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.5.winner_total",
+      "fmt": "num2",
+      "raw": 6.954545454545454,
+      "rendered": "6.95"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.5.margin",
+      "fmt": "num2",
+      "raw": 0.625,
+      "rendered": "0.62"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.6.winner_total",
+      "fmt": "num2",
+      "raw": 7.2,
+      "rendered": "7.20"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.6.margin",
+      "fmt": "num2",
+      "raw": 0.7888888888888888,
+      "rendered": "0.79"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.7.winner_total",
+      "fmt": "num2",
+      "raw": 7.08421052631579,
+      "rendered": "7.08"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out.7.margin",
+      "fmt": "num2",
+      "raw": 0.8526315789473689,
+      "rendered": "0.85"
+    },
+    {
+      "path": "scoring.ranking.0.scores.distribution.score",
+      "fmt": "num0",
+      "raw": 4,
+      "rendered": "4"
+    },
+    {
+      "path": "scoring.ranking.0.scores.distribution.rationale",
+      "fmt": "esc",
+      "raw": "主靠本地 SEO 与样报；无强官方应用商店冷启动，见效慢——这是最大风险。",
+      "rendered": "主靠本地 SEO 与样报；无强官方应用商店冷启动，见效慢——这是最大风险。"
+    },
+    {
+      "path": "scoring.ranking.0.scores.competitive_gap.score",
+      "fmt": "num0",
+      "raw": 7,
+      "rendered": "7"
+    },
+    {
+      "path": "scoring.ranking.0.scores.competitive_gap.rationale",
+      "fmt": "esc",
+      "raw": "Placer 等企业工具价位与销售模式无法覆盖 $39/月本地微买方； 本地报纸覆盖广但不结构化、不 API 化。空隙在窄走廊结构化公开信号，而非蓝海。\n",
+      "rendered": "Placer 等企业工具价位与销售模式无法覆盖 $39/月本地微买方；本地报纸覆盖广但不结构化、不 API 化。空隙在窄走廊结构化公开信号，而非蓝海。"
+    },
+    {
+      "path": "scoring.n_candidates",
+      "fmt": "int",
+      "raw": 8,
+      "rendered": "8"
+    },
+    {
+      "path": "scoring.n_candidates",
+      "fmt": "int",
+      "raw": 8,
+      "rendered": "8"
+    },
+    {
+      "path": "scoring.n_eliminated",
+      "fmt": "int",
+      "raw": 5,
+      "rendered": "5"
+    },
+    {
+      "path": "scoring.n_survivors",
+      "fmt": "int",
+      "raw": 3,
+      "rendered": "3"
+    },
+    {
+      "path": "scoring.n_eliminated",
+      "fmt": "int",
+      "raw": 5,
+      "rendered": "5"
+    },
+    {
+      "path": "scoring.winner.total",
+      "fmt": "num2",
+      "raw": 7.08,
+      "rendered": "7.08"
+    },
+    {
+      "path": "scoring.ranking.1.total",
+      "fmt": "num2",
+      "raw": 6.17,
+      "rendered": "6.17"
+    },
+    {
+      "path": "scoring.winner.margin_over_runner_up",
+      "fmt": "num2",
+      "raw": 0.9100000000000001,
+      "rendered": "0.91"
+    },
+    {
+      "path": "scoring.n_criteria",
+      "fmt": "int",
+      "raw": 8,
+      "rendered": "8"
+    },
+    {
+      "path": "scoring.robustness.weight_perturbation.magnitude",
+      "fmt": "pct0",
+      "raw": 0.3,
+      "rendered": "30%"
+    },
+    {
+      "path": "scoring.robustness.weight_perturbation.draws",
+      "fmt": "int",
+      "raw": 20000,
+      "rendered": "20,000"
+    },
+    {
+      "path": "scoring.robustness.weight_perturbation.winner_p_rank1",
+      "fmt": "pct",
+      "raw": 1.0,
+      "rendered": "100.0%"
+    },
+    {
+      "path": "scoring.robustness.weight_perturbation.all.corridor-public-signal.score_p05",
+      "fmt": "num2",
+      "raw": 6.903400071925715,
+      "rendered": "6.90"
+    },
+    {
+      "path": "scoring.robustness.weight_perturbation.all.corridor-public-signal.score_p95",
+      "fmt": "num2",
+      "raw": 7.25725331914556,
+      "rendered": "7.26"
+    },
+    {
+      "path": "scoring.robustness.weight_perturbation.all.directory-diff-digest.score_p05",
+      "fmt": "num2",
+      "raw": 5.906672448760648,
+      "rendered": "5.91"
+    },
+    {
+      "path": "scoring.robustness.weight_perturbation.all.directory-diff-digest.score_p95",
+      "fmt": "num2",
+      "raw": 6.432576514273228,
+      "rendered": "6.43"
+    },
+    {
+      "path": "scoring.intervals_disjoint_zh",
+      "fmt": "raw",
+      "raw": "两者的 5–95 分位区间完全不重叠",
+      "rendered": "两者的 5–95 分位区间完全不重叠"
+    },
+    {
+      "path": "scoring.robustness.leave_one_out_winner_stable",
+      "fmt": "raw",
+      "raw": true,
+      "rendered": "是"
+    },
+    {
+      "path": "scoring.winner.margin_over_runner_up",
+      "fmt": "num2",
+      "raw": 0.9100000000000001,
+      "rendered": "0.91"
+    },
+    {
+      "path": "scoring.score_gaps.willingness_to_pay",
+      "fmt": "num0",
+      "raw": 2,
+      "rendered": "2"
+    },
+    {
+      "path": "scoring.score_gaps.compliance_safety",
+      "fmt": "num0",
+      "raw": 0,
+      "rendered": "0"
+    },
+    {
+      "path": "scoring.score_gaps.demand_evidence",
+      "fmt": "num0",
+      "raw": 2,
+      "rendered": "2"
+    },
+    {
+      "path": "bp_plan.architecture.layers.0.zero_human_mechanism",
+      "fmt": "esc",
+      "raw": "Cron 拉取公开源；失败则标记源过期并在周报中降级该章节。",
+      "rendered": "Cron 拉取公开源；失败则标记源过期并在周报中降级该章节。"
+    },
+    {
+      "path": "bp_plan.architecture.layers.1.zero_human_mechanism",
+      "fmt": "esc",
+      "raw": "单源失败自动降级为「信号不完整」而非伪造趋势。",
+      "rendered": "单源失败自动降级为「信号不完整」而非伪造趋势。"
+    },
+    {
+      "path": "bp_plan.architecture.layers.2.zero_human_mechanism",
+      "fmt": "esc",
+      "raw": "模板渲染；生成失败回退纯条目列表。",
+      "rendered": "模板渲染；生成失败回退纯条目列表。"
+    },
+    {
+      "path": "bp_plan.architecture.layers.3.zero_human_mechanism",
+      "fmt": "esc",
+      "raw": "销售税主体外置；一键取消与退款策略预置。",
+      "rendered": "销售税主体外置；一键取消与退款策略预置。"
+    },
+    {
+      "path": "bp_plan.architecture.layers.4.zero_human_mechanism",
+      "fmt": "esc",
+      "raw": "事实字段不经模型改写；生成失败回退纯模板。",
+      "rendered": "事实字段不经模型改写；生成失败回退纯模板。"
+    },
+    {
+      "path": "bp_plan.architecture.layers.5.zero_human_mechanism",
+      "fmt": "esc",
+      "raw": "用有界现金换无界时间。",
+      "rendered": "用有界现金换无界时间。"
+    },
+    {
+      "path": "bp_plan.architecture.layers.5.honest_caveat",
+      "fmt": "esc",
+      "raw": "复杂数据争议会转化为流失；已计入流失区间。",
+      "rendered": "复杂数据争议会转化为流失；已计入流失区间。"
+    },
+    {
+      "path": "bp_plan.architecture.layers.6.zero_human_mechanism",
+      "fmt": "esc",
+      "raw": "源失败率超阈则自动收紧「实时」表述并暂停相关章节。",
+      "rendered": "源失败率超阈则自动收紧「实时」表述并暂停相关章节。"
+    },
+    {
+      "path": "bp_plan.gtm.channels.0.why",
+      "fmt": "esc",
+      "raw": "意图明确的本地词；公开样报页本身是产品表面。",
+      "rendered": "意图明确的本地词；公开样报页本身是产品表面。"
+    },
+    {
+      "path": "bp_plan.gtm.channels.0.failure_condition",
+      "fmt": "esc",
+      "raw": "AI 摘要与本地新闻站导致点击归零；模型已用低压 SEO 区间表达。",
+      "rendered": "AI 摘要与本地新闻站导致点击归零；模型已用低压 SEO 区间表达。"
+    },
+    {
+      "path": "bp_plan.gtm.channels.1.why",
+      "fmt": "esc",
+      "raw": "无登录可用的公共页，转化到完整周报订阅。",
+      "rendered": "无登录可用的公共页，转化到完整周报订阅。"
+    },
+    {
+      "path": "bp_plan.gtm.channels.1.failure_condition",
+      "fmt": "esc",
+      "raw": "样报被抄走且无回链。",
+      "rendered": "样报被抄走且无回链。"
+    },
+    {
+      "path": "bp_plan.gtm.channels.2.why",
+      "fmt": "esc",
+      "raw": "有限手工触达，用于验证文案、源覆盖与漏斗。",
+      "rendered": "有限手工触达，用于验证文案、源覆盖与漏斗。"
+    },
+    {
+      "path": "bp_plan.gtm.channels.2.honest_caveat",
+      "fmt": "esc",
+      "raw": "这是对零人工的显式例外，工时计入增长预算。",
+      "rendered": "这是对零人工的显式例外，工时计入增长预算。"
+    },
+    {
+      "path": "bp_plan.gtm.channels.3.why",
+      "fmt": "esc",
+      "raw": "在自助漏斗验证后再扩走廊，避免一上来维护过载。",
+      "rendered": "在自助漏斗验证后再扩走廊，避免一上来维护过载。"
+    },
+    {
+      "path": "bp_plan.gtm.channels.3.failure_condition",
+      "fmt": "esc",
+      "raw": "M2 未达付费门槛则永不启动。",
+      "rendered": "M2 未达付费门槛则永不启动。"
+    },
+    {
+      "path": "bp_plan.burn_ladder.0.customers",
+      "fmt": "num0",
+      "raw": 0,
+      "rendered": "0"
+    },
+    {
+      "path": "bp_plan.burn_ladder.0.platform_fee_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.0.infra_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.0.variable_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.0.total_cost_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.0.revenue_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.0.net_usd",
+      "fmt": "usd2",
+      "raw": -9.87,
+      "rendered": "-$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.1.customers",
+      "fmt": "num0",
+      "raw": 1,
+      "rendered": "1"
+    },
+    {
+      "path": "bp_plan.burn_ladder.1.platform_fee_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.1.infra_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.1.variable_usd",
+      "fmt": "usd2",
+      "raw": 2.8025,
+      "rendered": "$2.80"
+    },
+    {
+      "path": "bp_plan.burn_ladder.1.total_cost_usd",
+      "fmt": "usd2",
+      "raw": 12.6725,
+      "rendered": "$12.67"
+    },
+    {
+      "path": "bp_plan.burn_ladder.1.revenue_usd",
+      "fmt": "usd2",
+      "raw": 37.05,
+      "rendered": "$37.05"
+    },
+    {
+      "path": "bp_plan.burn_ladder.1.net_usd",
+      "fmt": "usd2",
+      "raw": 24.377499999999998,
+      "rendered": "$24.38"
+    },
+    {
+      "path": "bp_plan.burn_ladder.2.customers",
+      "fmt": "num0",
+      "raw": 5,
+      "rendered": "5"
+    },
+    {
+      "path": "bp_plan.burn_ladder.2.platform_fee_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.2.infra_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.2.variable_usd",
+      "fmt": "usd2",
+      "raw": 14.012500000000001,
+      "rendered": "$14.01"
+    },
+    {
+      "path": "bp_plan.burn_ladder.2.total_cost_usd",
+      "fmt": "usd2",
+      "raw": 23.8825,
+      "rendered": "$23.88"
+    },
+    {
+      "path": "bp_plan.burn_ladder.2.revenue_usd",
+      "fmt": "usd2",
+      "raw": 185.25,
+      "rendered": "$185.25"
+    },
+    {
+      "path": "bp_plan.burn_ladder.2.net_usd",
+      "fmt": "usd2",
+      "raw": 161.3675,
+      "rendered": "$161.37"
+    },
+    {
+      "path": "bp_plan.burn_ladder.3.customers",
+      "fmt": "num0",
+      "raw": 10,
+      "rendered": "10"
+    },
+    {
+      "path": "bp_plan.burn_ladder.3.platform_fee_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.3.infra_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.3.variable_usd",
+      "fmt": "usd2",
+      "raw": 28.025000000000002,
+      "rendered": "$28.03"
+    },
+    {
+      "path": "bp_plan.burn_ladder.3.total_cost_usd",
+      "fmt": "usd2",
+      "raw": 37.895,
+      "rendered": "$37.90"
+    },
+    {
+      "path": "bp_plan.burn_ladder.3.revenue_usd",
+      "fmt": "usd2",
+      "raw": 370.5,
+      "rendered": "$370.50"
+    },
+    {
+      "path": "bp_plan.burn_ladder.3.net_usd",
+      "fmt": "usd2",
+      "raw": 332.605,
+      "rendered": "$332.61"
+    },
+    {
+      "path": "bp_plan.burn_ladder.4.customers",
+      "fmt": "num0",
+      "raw": 25,
+      "rendered": "25"
+    },
+    {
+      "path": "bp_plan.burn_ladder.4.platform_fee_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.4.infra_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.4.variable_usd",
+      "fmt": "usd2",
+      "raw": 70.0625,
+      "rendered": "$70.06"
+    },
+    {
+      "path": "bp_plan.burn_ladder.4.total_cost_usd",
+      "fmt": "usd2",
+      "raw": 79.9325,
+      "rendered": "$79.93"
+    },
+    {
+      "path": "bp_plan.burn_ladder.4.revenue_usd",
+      "fmt": "usd2",
+      "raw": 926.2499999999999,
+      "rendered": "$926.25"
+    },
+    {
+      "path": "bp_plan.burn_ladder.4.net_usd",
+      "fmt": "usd2",
+      "raw": 846.3174999999999,
+      "rendered": "$846.32"
+    },
+    {
+      "path": "bp_plan.burn_ladder.5.customers",
+      "fmt": "num0",
+      "raw": 50,
+      "rendered": "50"
+    },
+    {
+      "path": "bp_plan.burn_ladder.5.platform_fee_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.5.infra_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.5.variable_usd",
+      "fmt": "usd2",
+      "raw": 140.125,
+      "rendered": "$140.12"
+    },
+    {
+      "path": "bp_plan.burn_ladder.5.total_cost_usd",
+      "fmt": "usd2",
+      "raw": 149.995,
+      "rendered": "$150.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.5.revenue_usd",
+      "fmt": "usd2",
+      "raw": 1852.4999999999998,
+      "rendered": "$1,852.50"
+    },
+    {
+      "path": "bp_plan.burn_ladder.5.net_usd",
+      "fmt": "usd2",
+      "raw": 1702.5049999999997,
+      "rendered": "$1,702.50"
+    },
+    {
+      "path": "bp_plan.burn_ladder.6.customers",
+      "fmt": "num0",
+      "raw": 100,
+      "rendered": "100"
+    },
+    {
+      "path": "bp_plan.burn_ladder.6.platform_fee_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.6.infra_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.6.variable_usd",
+      "fmt": "usd2",
+      "raw": 280.25,
+      "rendered": "$280.25"
+    },
+    {
+      "path": "bp_plan.burn_ladder.6.total_cost_usd",
+      "fmt": "usd2",
+      "raw": 290.12,
+      "rendered": "$290.12"
+    },
+    {
+      "path": "bp_plan.burn_ladder.6.revenue_usd",
+      "fmt": "usd2",
+      "raw": 3704.9999999999995,
+      "rendered": "$3,705.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.6.net_usd",
+      "fmt": "usd2",
+      "raw": 3414.8799999999997,
+      "rendered": "$3,414.88"
+    },
+    {
+      "path": "bp_plan.burn_ladder.7.customers",
+      "fmt": "num0",
+      "raw": 200,
+      "rendered": "200"
+    },
+    {
+      "path": "bp_plan.burn_ladder.7.platform_fee_usd",
+      "fmt": "usd2",
+      "raw": 0.0,
+      "rendered": "$0.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.7.infra_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.burn_ladder.7.variable_usd",
+      "fmt": "usd2",
+      "raw": 560.5,
+      "rendered": "$560.50"
+    },
+    {
+      "path": "bp_plan.burn_ladder.7.total_cost_usd",
+      "fmt": "usd2",
+      "raw": 570.37,
+      "rendered": "$570.37"
+    },
+    {
+      "path": "bp_plan.burn_ladder.7.revenue_usd",
+      "fmt": "usd2",
+      "raw": 7409.999999999999,
+      "rendered": "$7,410.00"
+    },
+    {
+      "path": "bp_plan.burn_ladder.7.net_usd",
+      "fmt": "usd2",
+      "raw": 6839.629999999999,
+      "rendered": "$6,839.63"
+    },
+    {
+      "path": "unit_economics.scenarios.pessimistic.inputs.visitor_to_trial",
+      "fmt": "pct",
+      "raw": 0.006,
+      "rendered": "0.6%"
+    },
+    {
+      "path": "unit_economics.scenarios.pessimistic.inputs.trial_to_paid",
+      "fmt": "pct",
+      "raw": 0.03,
+      "rendered": "3.0%"
+    },
+    {
+      "path": "unit_economics.scenarios.pessimistic.inputs.monthly_churn",
+      "fmt": "pct",
+      "raw": 0.1,
+      "rendered": "10.0%"
+    },
+    {
+      "path": "unit_economics.scenarios.pessimistic.per_customer.expected_lifetime_months",
+      "fmt": "num1",
+      "raw": 10.0,
+      "rendered": "10.0"
+    },
+    {
+      "path": "unit_economics.scenarios.pessimistic.per_customer.ltv_usd",
+      "fmt": "usd",
+      "raw": 343.6208333333333,
+      "rendered": "$344"
+    },
+    {
+      "path": "unit_economics.scenarios.pessimistic.acquisition_in_hours.hours_per_customer",
+      "fmt": "num1",
+      "raw": 235.08964072907884,
+      "rendered": "235.1"
+    },
+    {
+      "path": "unit_economics.scenarios.pessimistic.acquisition_in_hours.ltv_to_cac_time",
+      "fmt": "mult",
+      "raw": 0.036541469061298154,
+      "rendered": "0.04x"
+    },
+    {
+      "path": "unit_economics.scenarios.pessimistic.acquisition_in_hours.breakeven_shadow_hourly_usd",
+      "fmt": "usd2",
+      "raw": 1.461658762451926,
+      "rendered": "$1.46"
+    },
+    {
+      "path": "unit_economics.scenarios.base.inputs.visitor_to_trial",
+      "fmt": "pct",
+      "raw": 0.015,
+      "rendered": "1.5%"
+    },
+    {
+      "path": "unit_economics.scenarios.base.inputs.trial_to_paid",
+      "fmt": "pct",
+      "raw": 0.07,
+      "rendered": "7.0%"
+    },
+    {
+      "path": "unit_economics.scenarios.base.inputs.monthly_churn",
+      "fmt": "pct",
+      "raw": 0.065,
+      "rendered": "6.5%"
+    },
+    {
+      "path": "unit_economics.scenarios.base.per_customer.expected_lifetime_months",
+      "fmt": "num1",
+      "raw": 15.384615384615383,
+      "rendered": "15.4"
+    },
+    {
+      "path": "unit_economics.scenarios.base.per_customer.ltv_usd",
+      "fmt": "usd",
+      "raw": 528.6474358974358,
+      "rendered": "$529"
+    },
+    {
+      "path": "unit_economics.scenarios.base.acquisition_in_hours.hours_per_customer",
+      "fmt": "num1",
+      "raw": 10.075270316960522,
+      "rendered": "10.1"
+    },
+    {
+      "path": "unit_economics.scenarios.base.acquisition_in_hours.ltv_to_cac_time",
+      "fmt": "mult",
+      "raw": 1.3117450432260875,
+      "rendered": "1.31x"
+    },
+    {
+      "path": "unit_economics.scenarios.base.acquisition_in_hours.breakeven_shadow_hourly_usd",
+      "fmt": "usd2",
+      "raw": 52.469801729043496,
+      "rendered": "$52.47"
+    },
+    {
+      "path": "unit_economics.scenarios.optimistic.inputs.visitor_to_trial",
+      "fmt": "pct",
+      "raw": 0.028,
+      "rendered": "2.8%"
+    },
+    {
+      "path": "unit_economics.scenarios.optimistic.inputs.trial_to_paid",
+      "fmt": "pct",
+      "raw": 0.12,
+      "rendered": "12.0%"
+    },
+    {
+      "path": "unit_economics.scenarios.optimistic.inputs.monthly_churn",
+      "fmt": "pct",
+      "raw": 0.04,
+      "rendered": "4.0%"
+    },
+    {
+      "path": "unit_economics.scenarios.optimistic.per_customer.expected_lifetime_months",
+      "fmt": "num1",
+      "raw": 25.0,
+      "rendered": "25.0"
+    },
+    {
+      "path": "unit_economics.scenarios.optimistic.per_customer.ltv_usd",
+      "fmt": "usd",
+      "raw": 859.0520833333333,
+      "rendered": "$859"
+    },
+    {
+      "path": "unit_economics.scenarios.optimistic.acquisition_in_hours.hours_per_customer",
+      "fmt": "num1",
+      "raw": 1.1449170814727867,
+      "rendered": "1.1"
+    },
+    {
+      "path": "unit_economics.scenarios.optimistic.acquisition_in_hours.ltv_to_cac_time",
+      "fmt": "mult",
+      "raw": 18.757954118133046,
+      "rendered": "18.76x"
+    },
+    {
+      "path": "unit_economics.scenarios.optimistic.acquisition_in_hours.breakeven_shadow_hourly_usd",
+      "fmt": "usd2",
+      "raw": 750.3181647253219,
+      "rendered": "$750.32"
+    },
+    {
+      "path": "bp_plan.milestones.gates.0.derived.hours_allocated",
+      "fmt": "num0",
+      "raw": 100.0,
+      "rendered": "100"
+    },
+    {
+      "path": "bp_plan.milestones.gates.0.derived.share_of_90d_hours",
+      "fmt": "pct0",
+      "raw": 0.38888888888888884,
+      "rendered": "39%"
+    },
+    {
+      "path": "bp_plan.milestones.gates.0.derived.content_units_target",
+      "fmt": "num0",
+      "raw": 15.0,
+      "rendered": "15"
+    },
+    {
+      "path": "bp_plan.milestones.gates.0.falsifiable_by",
+      "fmt": "esc",
+      "raw": "任一条未达成即未通过",
+      "rendered": "任一条未达成即未通过"
+    },
+    {
+      "path": "bp_plan.milestones.gates.1.derived.customers_required",
+      "fmt": "num0",
+      "raw": 5.0,
+      "rendered": "5"
+    },
+    {
+      "path": "bp_plan.milestones.gates.1.derived.reason",
+      "fmt": "esc",
+      "raw": "M2 以 ≥5 个付费用户（或 ≥20 注册）作为漏斗与维护工时的最小可测样本",
+      "rendered": "M2 以 ≥5 个付费用户（或 ≥20 注册）作为漏斗与维护工时的最小可测样本"
+    },
+    {
+      "path": "bp_plan.milestones.gates.1.derived.maintenance_hours_at_target",
+      "fmt": "num1",
+      "raw": 5.25,
+      "rendered": "5.2"
+    },
+    {
+      "path": "bp_plan.milestones.gates.1.derived.maintenance_budget_hours",
+      "fmt": "num1",
+      "raw": 43.333333333333336,
+      "rendered": "43.3"
+    },
+    {
+      "path": "bp_plan.milestones.gates.1.falsifiable_by",
+      "fmt": "esc",
+      "raw": "维护工时显著高于假设则整体下修产能并重算",
+      "rendered": "维护工时显著高于假设则整体下修产能并重算"
+    },
+    {
+      "path": "bp_plan.milestones.gates.2.derived.mrr_threshold_usd",
+      "fmt": "usd",
+      "raw": 120.0,
+      "rendered": "$120"
+    },
+    {
+      "path": "bp_plan.milestones.gates.2.derived.customers_required",
+      "fmt": "num1",
+      "raw": 3.238866396761134,
+      "rendered": "3.2"
+    },
+    {
+      "path": "bp_plan.milestones.gates.2.derived.breakeven_customers",
+      "fmt": "num2",
+      "raw": 0.2872352035310238,
+      "rendered": "0.29"
+    },
+    {
+      "path": "bp_plan.milestones.gates.2.derived.kelly_implied_decision_months",
+      "fmt": "num1",
+      "raw": null,
+      "rendered": "n/a"
+    },
+    {
+      "path": "bp_plan.milestones.gates.2.derived.p_reaching_1k_mrr_ever",
+      "fmt": "pct",
+      "raw": 0.17374,
+      "rendered": "17.4%"
+    },
+    {
+      "path": "bp_plan.milestones.gates.2.falsifiable_by",
+      "fmt": "esc",
+      "raw": "未达成则执行关停协议，不延长观察期",
+      "rendered": "未达成则执行关停协议，不延长观察期"
+    },
+    {
+      "path": "bp_plan.exit_paths.0.derived.p_saleable_by_60m",
+      "fmt": "pct",
+      "raw": 0.17346,
+      "rendered": "17.3%"
+    },
+    {
+      "path": "bp_plan.exit_paths.0.derived.p_sale_by_60m",
+      "fmt": "pct",
+      "raw": 0.07642,
+      "rendered": "7.6%"
+    },
+    {
+      "path": "bp_plan.exit_paths.0.derived.median_trailing_profit_given_saleable_usd",
+      "fmt": "usd",
+      "raw": 18775.18937744143,
+      "rendered": "$18,775"
+    },
+    {
+      "path": "bp_plan.exit_paths.0.derived.median_sale_price_given_sale_usd",
+      "fmt": "usd",
+      "raw": 43545.127855224746,
+      "rendered": "$43,545"
+    },
+    {
+      "path": "bp_plan.exit_paths.0.derived.mean_effective_multiple_given_sale",
+      "fmt": "mult",
+      "raw": 2.3338502230678104,
+      "rendered": "2.33x"
+    },
+    {
+      "path": "bp_plan.exit_paths.0.derived.min_annual_profit_for_sale_usd",
+      "fmt": "usd",
+      "raw": 6000.0,
+      "rendered": "$6,000"
+    },
+    {
+      "path": "bp_plan.exit_paths.0.mechanism",
+      "fmt": "esc",
+      "raw": "按利润倍数在 Acquire.com 等挂牌；挂牌≠成交。",
+      "rendered": "按利润倍数在 Acquire.com 等挂牌；挂牌≠成交。"
+    },
+    {
+      "path": "bp_plan.exit_paths.1.derived.steady_state_mrr_usd",
+      "fmt": "usd",
+      "raw": 418.95,
+      "rendered": "$419"
+    },
+    {
+      "path": "bp_plan.exit_paths.1.derived.steady_state_monthly_profit_usd",
+      "fmt": "usd",
+      "raw": 378.6858653846154,
+      "rendered": "$379"
+    },
+    {
+      "path": "bp_plan.exit_paths.1.derived.steady_state_customers",
+      "fmt": "num1",
+      "raw": 11.307692307692308,
+      "rendered": "11.3"
+    },
+    {
+      "path": "bp_plan.exit_paths.1.derived.maintenance_hours_at_steady_state",
+      "fmt": "num1",
+      "raw": 6.826923076923077,
+      "rendered": "6.8"
+    },
+    {
+      "path": "bp_plan.exit_paths.1.mechanism",
+      "fmt": "esc",
+      "raw": "停止新走廊扩展，只做核心源与计费维护。",
+      "rendered": "停止新走廊扩展，只做核心源与计费维护。"
+    },
+    {
+      "path": "bp_plan.exit_paths.2.derived.notice_days",
+      "fmt": "num0",
+      "raw": 60,
+      "rendered": "60"
+    },
+    {
+      "path": "bp_plan.exit_paths.2.derived.refund_reserve_usd",
+      "fmt": "usd",
+      "raw": 555.75,
+      "rendered": "$556"
+    },
+    {
+      "path": "bp_plan.exit_paths.2.derived.p_abandoned",
+      "fmt": "pct",
+      "raw": 0.64378,
+      "rendered": "64.4%"
+    },
+    {
+      "path": "bp_plan.exit_paths.2.derived.median_months_active",
+      "fmt": "num0",
+      "raw": 12.0,
+      "rendered": "12"
+    },
+    {
+      "path": "bp_plan.exit_paths.2.mechanism",
+      "fmt": "esc",
+      "raw": "提前通知、按比例退款、导出归档、下线管道。",
+      "rendered": "提前通知、按比例退款、导出归档、下线管道。"
+    },
+    {
+      "path": "bp_plan.exit_paths.3.mechanism",
+      "fmt": "esc",
+      "raw": "开放源拉取脚本与周报模板，便于自托管。",
+      "rendered": "开放源拉取脚本与周报模板，便于自托管。"
+    },
+    {
+      "path": "bp_plan.risks.0.hedge",
+      "fmt": "esc",
+      "raw": "只卖结构化归档与 API，不卖「又能看本地消息」",
+      "rendered": "只卖结构化归档与 API，不卖「又能看本地消息」"
+    },
+    {
+      "path": "bp_plan.risks.1.hedge",
+      "fmt": "esc",
+      "raw": "多源冗余；默认降级；可一键退款",
+      "rendered": "多源冗余；默认降级；可一键退款"
+    },
+    {
+      "path": "bp_plan.risks.2.hedge",
+      "fmt": "esc",
+      "raw": "合规字段模板化；发布前禁止词表自动扫描",
+      "rendered": "合规字段模板化；发布前禁止词表自动扫描"
+    },
+    {
+      "path": "bp_plan.risks.3.hedge",
+      "fmt": "esc",
+      "raw": "可嵌入样报与交互式归档；模型已低压流量",
+      "rendered": "可嵌入样报与交互式归档；模型已低压流量"
+    },
+    {
+      "path": "bp_plan.risks.4.hedge",
+      "fmt": "esc",
+      "raw": "月度回顾与目录差分；年付折扣；否则承认 LTV 更短并降获客工时",
+      "rendered": "月度回顾与目录差分；年付折扣；否则承认 LTV 更短并降获客工时"
+    },
+    {
+      "path": "bp_plan.risks.5.hedge",
+      "fmt": "esc",
+      "raw": "关停脚本预置；向用户披露单人运营",
+      "rendered": "关停脚本预置；向用户披露单人运营"
+    },
+    {
+      "path": "bp_plan.risks.6.hedge",
+      "fmt": "esc",
+      "raw": "首页明确「公开信号，非位置面板」；样报即边界",
+      "rendered": "首页明确「公开信号，非位置面板」；样报即边界"
+    },
+    {
+      "path": "bp_plan.identity.one_liner",
+      "fmt": "esc",
+      "raw": "面向 Lake Houston / Deerbrook 走廊的独立零售与餐饮业主、小型经纪与本地研究者： 每周自动聚合 Census/许可/新闻/公开目录与 OSM 差分等合法公开信号， 生成带来源链接的结构化简报与只读 API——披露可核对事实，不作投资建议或销售预测保证。\n",
+      "rendered": "面向 Lake Houston / Deerbrook 走廊的独立零售与餐饮业主、小型经纪与本地研究者：每周自动聚合 Census/许可/新闻/公开目录与 OSM 差分等合法公开信号，生成带来源链接的结构化简报与只读 API——披露可核对事实，不作投资建议或销售预测保证。"
+    },
+    {
+      "path": "bp_plan.identity.scope_boundary",
+      "fmt": "esc",
+      "raw": "只做「公开信号聚合 + 结构化周报 + API 导出」。明确不做： mall 传感器/设备轨迹、投资建议或买卖推荐、与 Brookfield/GGP 官方合作背书、 未授权大规模抓取作为唯一数据源、付费广告烧钱冷启动、 「保证客流/销售额提升」类承诺。这条边界是把虚假广告与隐私风险挡在门外的结构设计。\n",
+      "rendered": "只做「公开信号聚合 + 结构化周报 + API 导出」。明确不做：mall 传感器/设备轨迹、投资建议或买卖推荐、与 Brookfield/GGP 官方合作背书、未授权大规模抓取作为唯一数据源、付费广告烧钱冷启动、「保证客流/销售额提升」类承诺。这条边界是把虚假广告与隐私风险挡在门外的结构设计。"
+    },
+    {
+      "path": "bp_plan.identity.codename_note",
+      "fmt": "esc",
+      "raw": "工作代号，非最终商标。正式采用前须做 USPTO 商标检索与域名核查。 本报告不对可注册性作任何主张。\n",
+      "rendered": "工作代号，非最终商标。正式采用前须做 USPTO 商标检索与域名核查。本报告不对可注册性作任何主张。"
+    },
+    {
+      "path": "bp_plan.differentiation.core",
+      "fmt": "esc",
+      "raw": "窄走廊公开信号结构化订阅，而不是又一个企业级人流面板或投顾报告",
+      "rendered": "窄走廊公开信号结构化订阅，而不是又一个企业级人流面板或投顾报告"
+    },
+    {
+      "path": "bp_plan.differentiation.why_platforms_wont",
+      "fmt": "esc",
+      "raw": "Placer/SafeGraph 优化企业席位与面板合同，不屑于 $39/月本地微买方； 本地报纸优化广告版面，不提供可机读 API 与许可差分； Facebook 群组信息密度高但不可检索、不可归档计费。 小工具可以把判断权交回客户，只承诺「来源可核、更新准时、一键退款」。\n",
+      "rendered": "Placer/SafeGraph 优化企业席位与面板合同，不屑于 $39/月本地微买方；本地报纸优化广告版面，不提供可机读 API 与许可差分；Facebook 群组信息密度高但不可检索、不可归档计费。小工具可以把判断权交回客户，只承诺「来源可核、更新准时、一键退款」。"
+    },
+    {
+      "path": "bp_plan.differentiation.moat_honest_assessment",
+      "fmt": "esc",
+      "raw": "这不是护城河。真实保护来自：(1) 走廊模板与源健康监控的琐碎工程； (2) 历史周报归档；(3) 多走廊复制时的运营诀窍。 任何「强护城河」表述都不诚实。免费社区新闻持续压低纯信息层 WTP。\n",
+      "rendered": "这不是护城河。真实保护来自：(1) 走廊模板与源健康监控的琐碎工程；(2) 历史周报归档；(3) 多走廊复制时的运营诀窍。任何「强护城河」表述都不诚实。免费社区新闻持续压低纯信息层 WTP。"
+    },
+    {
+      "path": "bp_plan.differentiation.beachhead_logic",
+      "fmt": "esc",
+      "raw": "滩头选「Deerbrook / FM 1960 / Lake Houston 走廊的独立零售·餐饮业主与小型经纪」， 先做好一条走廊的样报与付费闭环，再产品化走廊模板。不做「监控全美所有 mall」。\n",
+      "rendered": "滩头选「Deerbrook / FM 1960 / Lake Houston 走廊的独立零售·餐饮业主与小型经纪」，先做好一条走廊的样报与付费闭环，再产品化走廊模板。不做「监控全美所有 mall」。"
+    },
+    {
+      "path": "bp_plan.differentiation.determinism_rule",
+      "fmt": "esc",
+      "raw": "许可号、日期、地址、来源 URL 一律确定性展示，绝不交给语言模型「润色成更严重/更轻微」。 模型只负责摘要句与 FAQ；涉及事实字段的句子必须来自模板。\n",
+      "rendered": "许可号、日期、地址、来源 URL 一律确定性展示，绝不交给语言模型「润色成更严重/更轻微」。模型只负责摘要句与 FAQ；涉及事实字段的句子必须来自模板。"
+    },
+    {
+      "path": "bp_plan.architecture.principle",
+      "fmt": "esc",
+      "raw": "「无人公司」= 稳态运营不需要人介入。源失效时默认「标记数据陈旧 + 降级章节」， 而不是继续发出可能误导的确定性断言。\n",
+      "rendered": "「无人公司」= 稳态运营不需要人介入。源失效时默认「标记数据陈旧 + 降级章节」，而不是继续发出可能误导的确定性断言。"
+    },
+    {
+      "path": "bp_plan.gtm.honest_framing",
+      "fmt": "esc",
+      "raw": "分发是最大风险。不写多渠道并行，只写可执行的优先级与失效条件。 明确拒绝原稿式 Google Ads 烧钱冷启动。\n",
+      "rendered": "分发是最大风险。不写多渠道并行，只写可执行的优先级与失效条件。明确拒绝原稿式 Google Ads 烧钱冷启动。"
+    },
+    {
+      "path": "bp_plan.hour_budget.note",
+      "fmt": "esc",
+      "raw": "90 天日历折合 12.86 周、257 小时。扣除 MVP 的 100 小时与维护的 14 小时后，仅剩 143 小时用于全部获客动作。这个数字本身就是结论：单人 20 小时/周的真实可支配增长工时少到任何'多渠道并行'的计划都不可能执行。",
+      "rendered": "90 天日历折合 12.86 周、257 小时。扣除 MVP 的 100 小时与维护的 14 小时后，仅剩 143 小时用于全部获客动作。这个数字本身就是结论：单人 20 小时/周的真实可支配增长工时少到任何'多渠道并行'的计划都不可能执行。"
+    },
+    {
+      "path": "bp_plan.hour_budget.mvp_build_hours",
+      "fmt": "num0",
+      "raw": 100.0,
+      "rendered": "100"
+    },
+    {
+      "path": "bp_plan.hour_budget.maintenance_hours",
+      "fmt": "num0",
+      "raw": 13.875,
+      "rendered": "14"
+    },
+    {
+      "path": "bp_plan.constraints.maintenance_hours_base",
+      "fmt": "num0",
+      "raw": 4.0,
+      "rendered": "4"
+    },
+    {
+      "path": "bp_plan.constraints.maintenance_hours_per_customer",
+      "fmt": "num2",
+      "raw": 0.25,
+      "rendered": "0.25"
+    },
+    {
+      "path": "bp_plan.hour_budget.founder_led_sales_hours",
+      "fmt": "num0",
+      "raw": 57.30714285714287,
+      "rendered": "57"
+    },
+    {
+      "path": "bp_plan.hour_budget.content_hours",
+      "fmt": "num0",
+      "raw": 85.96071428571429,
+      "rendered": "86"
+    },
+    {
+      "path": "bp_plan.hour_budget.content_units_produced",
+      "fmt": "num1",
+      "raw": 34.38428571428572,
+      "rendered": "34.4"
+    },
+    {
+      "path": "bp_plan.hour_budget.hours_available",
+      "fmt": "num0",
+      "raw": 257.14285714285717,
+      "rendered": "257"
+    },
+    {
+      "path": "bp_plan.hour_budget.slack_hours",
+      "fmt": "num1",
+      "raw": 0.0,
+      "rendered": "0.0"
+    },
+    {
+      "path": "bp_plan.pricing_plan.monthly_usd",
+      "fmt": "usd",
+      "raw": 39.0,
+      "rendered": "$39"
+    },
+    {
+      "path": "bp_plan.pricing_plan.blended_effective_usd",
+      "fmt": "usd2",
+      "raw": 37.05,
+      "rendered": "$37.05"
+    },
+    {
+      "path": "bp_plan.pricing_plan.annual_plan_share_assumed",
+      "fmt": "pct0",
+      "raw": 0.25,
+      "rendered": "25%"
+    },
+    {
+      "path": "bp_plan.pricing_plan.contribution_per_customer_usd",
+      "fmt": "usd2",
+      "raw": 34.36208333333333,
+      "rendered": "$34.36"
+    },
+    {
+      "path": "bp_plan.pricing_plan.contribution_margin",
+      "fmt": "pct",
+      "raw": 0.9274516419253261,
+      "rendered": "92.7%"
+    },
+    {
+      "path": "bp_plan.pricing_plan.customers_to_cover_fixed_costs",
+      "fmt": "num2",
+      "raw": 0.2872352035310238,
+      "rendered": "0.29"
+    },
+    {
+      "path": "unit_economics.cost_stack.declared_fixed_monthly_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.pricing_plan.why_not_cheaper",
+      "fmt": "esc",
+      "raw": "低价不是更容易卖，而是更快漏光：低 ARPA 分段流失通常更高。本产品取 $39/月，落在本地情报/付费简报可观察带（约 $19–$79）的中段，避免跌入纯消费者 newsletter 死亡区，同时不假装企业 location intelligence 合同价。",
+      "rendered": "低价不是更容易卖，而是更快漏光：低 ARPA 分段流失通常更高。本产品取 $39/月，落在本地情报/付费简报可观察带（约 $19–$79）的中段，避免跌入纯消费者 newsletter 死亡区，同时不假装企业 location intelligence 合同价。"
+    },
+    {
+      "path": "bp_plan.pricing_plan.why_not_dearer",
+      "fmt": "esc",
+      "raw": "企业人流面板与 CRE 研究合同价远高于本产品，但那是另一类交付与销售。本产品功能窄于 Placer 类面板，亦无投顾牌照；高于约 $79/月缺少可辩护价值叙事。",
+      "rendered": "企业人流面板与 CRE 研究合同价远高于本产品，但那是另一类交付与销售。本产品功能窄于 Placer 类面板，亦无投顾牌照；高于约 $79/月缺少可辩护价值叙事。"
+    },
+    {
+      "path": "unit_economics.pricing.note",
+      "fmt": "esc",
+      "raw": "本地情报/付费简报常见 $19–$79/月；B2B 轻量情报 $29–$99。 取 $39/月：高于纯消费者 newsletter，低于企业 location intelligence， 落在可辩护 SMB 情报带。禁止沿用原稿 ARPU=$300（无竞品锚点）。\n",
+      "rendered": "本地情报/付费简报常见 $19–$79/月；B2B 轻量情报 $29–$99。取 $39/月：高于纯消费者 newsletter，低于企业 location intelligence，落在可辩护 SMB 情报带。禁止沿用原稿 ARPU=$300（无竞品锚点）。"
+    },
+    {
+      "path": "unit_economics.scenarios.pessimistic.acquisition_in_hours.ltv_to_cac_time",
+      "fmt": "mult",
+      "raw": 0.036541469061298154,
+      "rendered": "0.04x"
+    },
+    {
+      "path": "unit_economics.scenarios.optimistic.acquisition_in_hours.ltv_to_cac_time",
+      "fmt": "mult",
+      "raw": 18.757954118133046,
+      "rendered": "18.76x"
+    },
+    {
+      "path": "unit_economics.scenarios.base.acquisition_in_hours.ltv_to_cac_time",
+      "fmt": "mult",
+      "raw": 1.3117450432260875,
+      "rendered": "1.31x"
+    },
+    {
+      "path": "unit_economics.scenarios.base.acquisition_in_hours.niche_topic_capacity",
+      "fmt": "num0",
+      "raw": 60.0,
+      "rendered": "60"
+    },
+    {
+      "path": "unit_economics.scenarios.base.acquisition_in_hours.marginal_productivity_at_capacity",
+      "fmt": "pct0",
+      "raw": 0.25,
+      "rendered": "25%"
+    },
+    {
+      "path": "unit_economics.scenarios.base.acquisition_in_hours.hours_per_customer_at_capacity",
+      "fmt": "num1",
+      "raw": 40.301081267842086,
+      "rendered": "40.3"
+    },
+    {
+      "path": "unit_economics.headline.ltv_to_cac_time_at_capacity",
+      "fmt": "mult",
+      "raw": 0.3279362608065219,
+      "rendered": "0.33x"
+    },
+    {
+      "path": "bp_plan.capital_plan.burn_at_zero_revenue_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "bp_plan.capital_plan.monthly_burn_cap_usd",
+      "fmt": "usd",
+      "raw": 100.0,
+      "rendered": "$100"
+    },
+    {
+      "path": "bp_plan.capital_plan.reserve_for_runway_usd",
+      "fmt": "usd2",
+      "raw": 88.83,
+      "rendered": "$88.83"
+    },
+    {
+      "path": "bp_plan.capital_plan.months_to_decision_point",
+      "fmt": "num0",
+      "raw": 9.0,
+      "rendered": "9"
+    },
+    {
+      "path": "bp_plan.capital_plan.refund_reserve_usd",
+      "fmt": "usd",
+      "raw": 555.75,
+      "rendered": "$556"
+    },
+    {
+      "path": "bp_plan.capital_plan.unallocated_usd",
+      "fmt": "usd",
+      "raw": 1344.98,
+      "rendered": "$1,345"
+    },
+    {
+      "path": "bp_plan.capital_plan.note",
+      "fmt": "esc",
+      "raw": "月零收入烧钱仅 $9.87，是月烧上限 $100 的10%。走到判定点只需 $89，加上退款准备金 $556 与一次性支出后仍剩 $1,345 未分配。结论不是'资本充裕'，而是'资本从来不是这个方案的约束'——真正被消耗的是 5,200 小时。任何把重点放在预算表上的商业计划书都在讨论错误的稀缺资源。",
+      "rendered": "月零收入烧钱仅 $9.87，是月烧上限 $100 的10%。走到判定点只需 $89，加上退款准备金 $556 与一次性支出后仍剩 $1,345 未分配。结论不是'资本充裕'，而是'资本从来不是这个方案的约束'——真正被消耗的是 5,200 小时。任何把重点放在预算表上的商业计划书都在讨论错误的稀缺资源。"
+    },
+    {
+      "path": "unit_economics.cost_stack.declared_fixed_monthly_usd",
+      "fmt": "usd2",
+      "raw": 9.87,
+      "rendered": "$9.87"
+    },
+    {
+      "path": "unit_economics.binding_constraint",
+      "fmt": "esc",
+      "raw": "双重天花板，按先后顺序绑定。第一，现金不是约束：月固定成本栈仅 $9.87，$2,000 可支撑 203 个月，而只需 0.29 个付费客户即可覆盖——即极少付费客户即可使项目现金流转正。第二，真正绑定的是单人维护工时与 SEO 选题容量：维护占用上限反解出一个人最多服务 157 个客户，对应 MRR 约 $5,829；平台连接数上限被有意设得极高，不再是冷启动瓶颈。最先绑定的约束类型：单人维护工时。",
+      "rendered": "双重天花板，按先后顺序绑定。第一，现金不是约束：月固定成本栈仅 $9.87，$2,000 可支撑 203 个月，而只需 0.29 个付费客户即可覆盖——即极少付费客户即可使项目现金流转正。第二，真正绑定的是单人维护工时与 SEO 选题容量：维护占用上限反解出一个人最多服务 157 个客户，对应 MRR 约 $5,829；平台连接数上限被有意设得极高，不再是冷启动瓶颈。最先绑定的约束类型：单人维护工时。"
+    },
+    {
+      "path": "bp_plan.growth_path.plateau_note",
+      "fmt": "esc",
+      "raw": "本产品不依赖应用商店认证闸门；增长平台主要来自 SEO 选题饱和与维护工时上限。单人维护上限约 157 个客户、MRR 约 $5,829。任何假设「内容无限线性带客」的预测都会在选题耗尽处虚增增长。",
+      "rendered": "本产品不依赖应用商店认证闸门；增长平台主要来自 SEO 选题饱和与维护工时上限。单人维护上限约 157 个客户、MRR 约 $5,829。任何假设「内容无限线性带客」的预测都会在选题耗尽处虚增增长。"
+    },
+    {
+      "path": "bp_plan.growth_path.hours_ceiling_customers",
+      "fmt": "num0",
+      "raw": 157.33333333333331,
+      "rendered": "157"
+    },
+    {
+      "path": "bp_plan.growth_path.hours_ceiling_mrr_usd",
+      "fmt": "usd",
+      "raw": 5829.199999999999,
+      "rendered": "$5,829"
+    },
+    {
+      "path": "bp_plan.growth_path.hours_ceiling_annual_profit_usd",
+      "fmt": "usd",
+      "raw": 64757.17333333332,
+      "rendered": "$64,757"
+    },
+    {
+      "path": "bp_plan.constraints.hours_per_week",
+      "fmt": "num0",
+      "raw": 20.0,
+      "rendered": "20"
+    },
+    {
+      "path": "bp_plan.milestones.rationale",
+      "fmt": "esc",
+      "raw": "90 天判定点对齐时间 Kelly 纪律：可操作近似，而非数学最优的精确月数。\n",
+      "rendered": "90 天判定点对齐时间 Kelly 纪律：可操作近似，而非数学最优的精确月数。"
+    },
+    {
+      "path": "bp_plan.milestones.stop_discipline",
+      "fmt": "esc",
+      "raw": "口头承诺的流量、「再投点广告就会起量」、沉没成本论证，均不构成继续理由。\n",
+      "rendered": "口头承诺的流量、「再投点广告就会起量」、沉没成本论证，均不构成继续理由。"
+    },
+    {
+      "path": "bp_plan.reach.beachhead_addressable_parents",
+      "fmt": "int",
+      "raw": 20000.0,
+      "rendered": "20,000"
+    },
+    {
+      "path": "bp_plan.reach.customers_needed_for_gate",
+      "fmt": "num1",
+      "raw": 3.238866396761134,
+      "rendered": "3.2"
+    },
+    {
+      "path": "bp_plan.reach.share_of_base_for_gate",
+      "fmt": "pct2",
+      "raw": 0.0001619433198380567,
+      "rendered": "0.02%"
+    },
+    {
+      "path": "bp_plan.reach.customers_at_hours_ceiling",
+      "fmt": "num0",
+      "raw": 157.33333333333331,
+      "rendered": "157"
+    },
+    {
+      "path": "bp_plan.reach.share_of_base_at_hours_ceiling",
+      "fmt": "pct2",
+      "raw": 0.007866666666666666,
+      "rendered": "0.79%"
+    },
+    {
+      "path": "bp_plan.reach.framing",
+      "fmt": "esc",
+      "raw": "这不是市场规模测算，而是量级对照。可复制走廊上的商户很多不等于能被触达——首条走廊更窄。把需求侧充裕当作分发已解决，是偷换。本方案最可能败在本地 SEO/转化与免费社区替代，而非没有潜在用户。",
+      "rendered": "这不是市场规模测算，而是量级对照。可复制走廊上的商户很多不等于能被触达——首条走廊更窄。把需求侧充裕当作分发已解决，是偷换。本方案最可能败在本地 SEO/转化与免费社区替代，而非没有潜在用户。"
+    },
+    {
+      "path": "risk_metrics.moic_bands.0.probability",
+      "fmt": "pct",
+      "raw": 0.11234,
+      "rendered": "11.2%"
+    },
+    {
+      "path": "risk_metrics.moic_bands.1.probability",
+      "fmt": "pct",
+      "raw": 0.64538,
+      "rendered": "64.5%"
+    },
+    {
+      "path": "risk_metrics.moic_bands.2.probability",
+      "fmt": "pct",
+      "raw": 0.18774,
+      "rendered": "18.8%"
+    },
+    {
+      "path": "risk_metrics.moic_bands.3.probability",
+      "fmt": "pct",
+      "raw": 0.04412,
+      "rendered": "4.4%"
+    },
+    {
+      "path": "risk_metrics.moic_bands.4.probability",
+      "fmt": "pct",
+      "raw": 0.00982,
+      "rendered": "1.0%"
+    },
+    {
+      "path": "risk_metrics.moic_bands.5.probability",
+      "fmt": "pct",
+      "raw": 0.0006,
+      "rendered": "0.1%"
+    },
+    {
+      "path": "risk_metrics.moic_bands.6.probability",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "monte_carlo.milestones.p_first_dollar",
+      "fmt": "pct",
+      "raw": 0.9961,
+      "rendered": "99.6%"
+    },
+    {
+      "path": "monte_carlo.milestones.p_mrr_1k_by_18m",
+      "fmt": "pct",
+      "raw": 0.0579,
+      "rendered": "5.8%"
+    },
+    {
+      "path": "monte_carlo.milestones.p_mrr_1k_ever",
+      "fmt": "pct",
+      "raw": 0.17374,
+      "rendered": "17.4%"
+    },
+    {
+      "path": "monte_carlo.milestones.p_mrr_5k_ever",
+      "fmt": "pct",
+      "raw": 0.00772,
+      "rendered": "0.8%"
+    },
+    {
+      "path": "monte_carlo.milestones.p_mrr_10k_ever",
+      "fmt": "pct",
+      "raw": 0.0001,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "monte_carlo.milestones.p_final_under_500",
+      "fmt": "pct",
+      "raw": 0.73352,
+      "rendered": "73.4%"
+    },
+    {
+      "path": "monte_carlo.final_mrr_summary.p5",
+      "fmt": "usd",
+      "raw": 9.72603014878438,
+      "rendered": "$10"
+    },
+    {
+      "path": "monte_carlo.total_return_summary.p5",
+      "fmt": "usd",
+      "raw": -19.45860577464582,
+      "rendered": "-$19"
+    },
+    {
+      "path": "monte_carlo.trailing_profit_summary.p5",
+      "fmt": "usd",
+      "raw": -33.198983922399805,
+      "rendered": "-$33"
+    },
+    {
+      "path": "monte_carlo.final_mrr_summary.p25",
+      "fmt": "usd",
+      "raw": 39.13943202700894,
+      "rendered": "$39"
+    },
+    {
+      "path": "monte_carlo.total_return_summary.p25",
+      "fmt": "usd",
+      "raw": 66.9362282987637,
+      "rendered": "$67"
+    },
+    {
+      "path": "monte_carlo.trailing_profit_summary.p25",
+      "fmt": "usd",
+      "raw": 83.53083337158874,
+      "rendered": "$84"
+    },
+    {
+      "path": "monte_carlo.final_mrr_summary.p50",
+      "fmt": "usd",
+      "raw": 94.40057348883715,
+      "rendered": "$94"
+    },
+    {
+      "path": "monte_carlo.total_return_summary.p50",
+      "fmt": "usd",
+      "raw": 282.3456249009871,
+      "rendered": "$282"
+    },
+    {
+      "path": "monte_carlo.trailing_profit_summary.p50",
+      "fmt": "usd",
+      "raw": 321.37569302013054,
+      "rendered": "$321"
+    },
+    {
+      "path": "monte_carlo.final_mrr_summary.p75",
+      "fmt": "usd",
+      "raw": 581.8035330355337,
+      "rendered": "$582"
+    },
+    {
+      "path": "monte_carlo.total_return_summary.p75",
+      "fmt": "usd",
+      "raw": 18093.40092431511,
+      "rendered": "$18,093"
+    },
+    {
+      "path": "monte_carlo.trailing_profit_summary.p75",
+      "fmt": "usd",
+      "raw": 5981.8211395906455,
+      "rendered": "$5,982"
+    },
+    {
+      "path": "monte_carlo.final_mrr_summary.p90",
+      "fmt": "usd",
+      "raw": 1606.4431646607231,
+      "rendered": "$1,606"
+    },
+    {
+      "path": "monte_carlo.total_return_summary.p90",
+      "fmt": "usd",
+      "raw": 68967.25857550389,
+      "rendered": "$68,967"
+    },
+    {
+      "path": "monte_carlo.trailing_profit_summary.p90",
+      "fmt": "usd",
+      "raw": 17013.994217195435,
+      "rendered": "$17,014"
+    },
+    {
+      "path": "monte_carlo.final_mrr_summary.p99",
+      "fmt": "usd",
+      "raw": 4580.299857647488,
+      "rendered": "$4,580"
+    },
+    {
+      "path": "monte_carlo.total_return_summary.p99",
+      "fmt": "usd",
+      "raw": 209021.2129457938,
+      "rendered": "$209,021"
+    },
+    {
+      "path": "monte_carlo.trailing_profit_summary.p99",
+      "fmt": "usd",
+      "raw": 48624.91290025768,
+      "rendered": "$48,625"
+    },
+    {
+      "path": "monte_carlo.outcomes.stop_reason_shares.reached_horizon",
+      "fmt": "pct",
+      "raw": 0.25974,
+      "rendered": "26.0%"
+    },
+    {
+      "path": "monte_carlo.outcomes.stop_reason_shares.abandoned",
+      "fmt": "pct",
+      "raw": 0.64378,
+      "rendered": "64.4%"
+    },
+    {
+      "path": "monte_carlo.outcomes.stop_reason_shares.interrupted",
+      "fmt": "pct",
+      "raw": 0.09648,
+      "rendered": "9.6%"
+    },
+    {
+      "path": "monte_carlo.outcomes.stop_reason_shares.cash_ruin",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.0.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.0.win_rate",
+      "fmt": "pct",
+      "raw": 0.31032,
+      "rendered": "31.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.0.aggregate_moic",
+      "fmt": "mult",
+      "raw": 9.576984244764757,
+      "rendered": "9.58x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.0.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": 0.5712516783519401,
+      "rendered": "57.1%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.0.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.294815463117748,
+      "rendered": "29.5%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.1.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 5.0,
+      "rendered": "$5"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.1.win_rate",
+      "fmt": "pct",
+      "raw": 0.2031,
+      "rendered": "20.3%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.1.aggregate_moic",
+      "fmt": "mult",
+      "raw": 1.4951321472047094,
+      "rendered": "1.50x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.1.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": 0.08376698252855497,
+      "rendered": "8.4%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.1.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.2.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 10.0,
+      "rendered": "$10"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.2.win_rate",
+      "fmt": "pct",
+      "raw": 0.1316,
+      "rendered": "13.2%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.2.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.8108607351041179,
+      "rendered": "0.81x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.2.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.04106481452691957,
+      "rendered": "-4.1%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.2.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.3.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 15.0,
+      "rendered": "$15"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.3.win_rate",
+      "fmt": "pct",
+      "raw": 0.08426,
+      "rendered": "8.4%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.3.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.5562732733843251,
+      "rendered": "0.56x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.3.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.11068086093792362,
+      "rendered": "-11.1%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.3.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.4.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 20.0,
+      "rendered": "$20"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.4.win_rate",
+      "fmt": "pct",
+      "raw": 0.05338,
+      "rendered": "5.3%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.4.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.4233524977749206,
+      "rendered": "0.42x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.4.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.15794506531781272,
+      "rendered": "-15.8%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.4.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.5.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 25.0,
+      "rendered": "$25"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.5.win_rate",
+      "fmt": "pct",
+      "raw": 0.0344,
+      "rendered": "3.4%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.5.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.34170300813904436,
+      "rendered": "0.34x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.5.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.193267115213122,
+      "rendered": "-19.3%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.5.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.6.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 30.0,
+      "rendered": "$30"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.6.win_rate",
+      "fmt": "pct",
+      "raw": 0.02258,
+      "rendered": "2.3%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.6.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.28645594591530427,
+      "rendered": "0.29x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.6.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.22122577686727163,
+      "rendered": "-22.1%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.6.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.7.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 40.0,
+      "rendered": "$40"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.7.win_rate",
+      "fmt": "pct",
+      "raw": 0.01042,
+      "rendered": "1.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.7.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.21646059066914974,
+      "rendered": "0.22x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.7.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.2636644512130656,
+      "rendered": "-26.4%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.7.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.8.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 50.0,
+      "rendered": "$50"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.8.win_rate",
+      "fmt": "pct",
+      "raw": 0.00482,
+      "rendered": "0.5%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.8.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.17395482370656362,
+      "rendered": "0.17x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.8.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.295165270201572,
+      "rendered": "-29.5%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.8.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.9.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 60.0,
+      "rendered": "$60"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.9.win_rate",
+      "fmt": "pct",
+      "raw": 0.00258,
+      "rendered": "0.3%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.9.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.14540253117672178,
+      "rendered": "0.15x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.9.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.31999141856429836,
+      "rendered": "-32.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.9.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.10.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 80.0,
+      "rendered": "$80"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.10.win_rate",
+      "fmt": "pct",
+      "raw": 0.00062,
+      "rendered": "0.1%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.10.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.10946739547370292,
+      "rendered": "0.11x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.10.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.3575239289826465,
+      "rendered": "-35.8%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.10.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.11.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 100.0,
+      "rendered": "$100"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.11.win_rate",
+      "fmt": "pct",
+      "raw": 0.0001,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.11.aggregate_moic",
+      "fmt": "mult",
+      "raw": 0.08777457357359371,
+      "rendered": "0.09x"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.11.risk_adjusted_annualised",
+      "fmt": "pct",
+      "raw": -0.38528509208650974,
+      "rendered": "-38.5%"
+    },
+    {
+      "path": "risk_metrics.shadow_rate_sweep.11.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.0.spearman_rho",
+      "fmt": "num2",
+      "raw": 0.688691881611065,
+      "rendered": "0.69"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.1.spearman_rho",
+      "fmt": "num2",
+      "raw": -0.3296878051811616,
+      "rendered": "-0.33"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.2.spearman_rho",
+      "fmt": "num2",
+      "raw": 0.3215677777325399,
+      "rendered": "0.32"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.3.spearman_rho",
+      "fmt": "num2",
+      "raw": 0.29142421686780706,
+      "rendered": "0.29"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.4.spearman_rho",
+      "fmt": "num2",
+      "raw": -0.08074365197464059,
+      "rendered": "-0.08"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.5.spearman_rho",
+      "fmt": "num2",
+      "raw": 0.050568148821837855,
+      "rendered": "0.05"
+    },
+    {
+      "path": "monte_carlo.external_validation.checks.0.published_value",
+      "fmt": "pct",
+      "raw": 0.251,
+      "rendered": "25.1%"
+    },
+    {
+      "path": "monte_carlo.external_validation.checks.0.model_value",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "monte_carlo.external_validation.checks.0.comparability",
+      "fmt": "esc",
+      "raw": "ChartMogul 样本为已变现软件公司；本模型为单人兼职本地情报工具，显著低于此基准是预期。\n",
+      "rendered": "ChartMogul 样本为已变现软件公司；本模型为单人兼职本地情报工具，显著低于此基准是预期。"
+    },
+    {
+      "path": "monte_carlo.external_validation.checks.1.model_value",
+      "fmt": "pct",
+      "raw": 0.17374,
+      "rendered": "17.4%"
+    },
+    {
+      "path": "monte_carlo.external_validation.checks.1.comparability",
+      "fmt": "esc",
+      "raw": "无直接可比一手概率；只报模型值。",
+      "rendered": "无直接可比一手概率；只报模型值。"
+    },
+    {
+      "path": "monte_carlo.external_validation.checks.2.published_value",
+      "fmt": "pct",
+      "raw": 0.244,
+      "rendered": "24.4%"
+    },
+    {
+      "path": "monte_carlo.external_validation.checks.2.model_value",
+      "fmt": "pct",
+      "raw": 0.73936,
+      "rendered": "73.9%"
+    },
+    {
+      "path": "monte_carlo.external_validation.checks.2.comparability",
+      "fmt": "esc",
+      "raw": "域名死亡口径低估经济失败；读作下界。",
+      "rendered": "域名死亡口径低估经济失败；读作下界。"
+    },
+    {
+      "path": "monte_carlo.external_validation.value_checks.0.published_value",
+      "fmt": "usd",
+      "raw": 169.0,
+      "rendered": "$169"
+    },
+    {
+      "path": "monte_carlo.external_validation.value_checks.0.model_value",
+      "fmt": "usd",
+      "raw": 94.40057348883715,
+      "rendered": "$94"
+    },
+    {
+      "path": "monte_carlo.external_validation.value_checks.0.comparability",
+      "fmt": "esc",
+      "raw": "量级对照；样本自愿加入有上偏。",
+      "rendered": "量级对照；样本自愿加入有上偏。"
+    },
+    {
+      "path": "monte_carlo.external_validation.interpretation_rules.0",
+      "fmt": "esc",
+      "raw": "模型不向任何目标成功率标定。",
+      "rendered": "模型不向任何目标成功率标定。"
+    },
+    {
+      "path": "monte_carlo.external_validation.interpretation_rules.1",
+      "fmt": "esc",
+      "raw": "涌现结果与外部基准差异较大时如实披露，不回头调参。",
+      "rendered": "涌现结果与外部基准差异较大时如实披露，不回头调参。"
+    },
+    {
+      "path": "monte_carlo.external_validation.interpretation_rules.2",
+      "fmt": "esc",
+      "raw": "原稿 CAC=$50、ARPU=$300、SOM=50、把购物中心零售体量当软件 TAM 等主张不进入本模型基线。",
+      "rendered": "原稿 CAC=$50、ARPU=$300、SOM=50、把购物中心零售体量当软件 TAM 等主张不进入本模型基线。"
+    },
+    {
+      "path": "risk_metrics.kelly_caveats.0",
+      "fmt": "esc",
+      "raw": "Kelly 公式的前提是赌局可重复、可分割、赔率已知且各次独立。单次创业同时违反前三项：它不可分割（不能只做 40% 的产品）、样本量为一、且赔率分布本身是估计出来的。",
+      "rendered": "Kelly 公式的前提是赌局可重复、可分割、赔率已知且各次独立。单次创业同时违反前三项：它不可分割（不能只做 40% 的产品）、样本量为一、且赔率分布本身是估计出来的。"
+    },
+    {
+      "path": "risk_metrics.kelly_caveats.1",
+      "fmt": "esc",
+      "raw": "因此本报告把 Kelly 当作仓位纪律工具，而非最优解定理。凡涉及下注比例的结论，同时给出 1/2 与 1/4 分数 Kelly，作为对参数估计误差的缓冲。",
+      "rendered": "因此本报告把 Kelly 当作仓位纪律工具，而非最优解定理。凡涉及下注比例的结论，同时给出 1/2 与 1/4 分数 Kelly，作为对参数估计误差的缓冲。"
+    },
+    {
+      "path": "risk_metrics.kelly_caveats.2",
+      "fmt": "esc",
+      "raw": "分数 Kelly 的依据：当赔率分布存在估计误差时，全额 Kelly 的实际增长率会低于名义值，而 1/2 Kelly 可保留约 3/4 的增长率、把波动降低一半，是工程上更稳健的选择。",
+      "rendered": "分数 Kelly 的依据：当赔率分布存在估计误差时，全额 Kelly 的实际增长率会低于名义值，而 1/2 Kelly 可保留约 3/4 的增长率、把波动降低一半，是工程上更稳健的选择。"
+    },
+    {
+      "path": "risk_metrics.kelly_caveats.3",
+      "fmt": "esc",
+      "raw": "胜率与盈亏比来自本模型的输出，而模型输入（尤其分发效率）不确定性很大。这些指标应读作'在所声明假设下的量级'，而不是可交易的精确概率。",
+      "rendered": "胜率与盈亏比来自本模型的输出，而模型输入（尤其分发效率）不确定性很大。这些指标应读作'在所声明假设下的量级'，而不是可交易的精确概率。"
+    },
+    {
+      "path": "monte_carlo.simulation.runs",
+      "fmt": "int",
+      "raw": 50000,
+      "rendered": "50,000"
+    },
+    {
+      "path": "monte_carlo.simulation.seed",
+      "fmt": "int",
+      "raw": 20260802,
+      "rendered": "20,260,802"
+    },
+    {
+      "path": "monte_carlo.survival_by_month.note",
+      "fmt": "esc",
+      "raw": "无条件分位数把已停止的路径记为 0（决策口径）；条件分位数只统计仍在运营者（幸存者口径）。两者并列以免任一口径被误读为全貌。",
+      "rendered": "无条件分位数把已停止的路径记为 0（决策口径）；条件分位数只统计仍在运营者（幸存者口径）。两者并列以免任一口径被误读为全貌。"
+    },
+    {
+      "path": "monte_carlo.final_mrr_summary.p50",
+      "fmt": "usd",
+      "raw": 94.40057348883715,
+      "rendered": "$94"
+    },
+    {
+      "path": "monte_carlo.final_mrr_summary.p90",
+      "fmt": "usd",
+      "raw": 1606.4431646607231,
+      "rendered": "$1,606"
+    },
+    {
+      "path": "risk_metrics.primary.expected_return_usd",
+      "fmt": "usd",
+      "raw": 19153.968489529514,
+      "rendered": "$19,154"
+    },
+    {
+      "path": "risk_metrics.primary.median_return_usd",
+      "fmt": "usd",
+      "raw": 282.3456249009871,
+      "rendered": "$282"
+    },
+    {
+      "path": "monte_carlo.outcomes.median_months_active",
+      "fmt": "num0",
+      "raw": 12.0,
+      "rendered": "12"
+    },
+    {
+      "path": "monte_carlo.milestones.p_stopped_before_horizon",
+      "fmt": "pct",
+      "raw": 0.73936,
+      "rendered": "73.9%"
+    },
+    {
+      "path": "risk_metrics.primary.expected_return_usd",
+      "fmt": "usd",
+      "raw": 19153.968489529514,
+      "rendered": "$19,154"
+    },
+    {
+      "path": "risk_metrics.primary.median_return_usd",
+      "fmt": "usd",
+      "raw": 282.3456249009871,
+      "rendered": "$282"
+    },
+    {
+      "path": "monte_carlo.outcomes.p_profitable_at_stop",
+      "fmt": "pct",
+      "raw": 0.8907,
+      "rendered": "89.1%"
+    },
+    {
+      "path": "risk_metrics.primary.median_moic",
+      "fmt": "mult",
+      "raw": 0.0067420141414156,
+      "rendered": "0.01x"
+    },
+    {
+      "path": "risk_metrics.primary.moic_p05",
+      "fmt": "mult",
+      "raw": -0.0007561153879739044,
+      "rendered": "-0.00x"
+    },
+    {
+      "path": "risk_metrics.primary.median_moic",
+      "fmt": "mult",
+      "raw": 0.0067420141414156,
+      "rendered": "0.01x"
+    },
+    {
+      "path": "risk_metrics.primary.moic_p95",
+      "fmt": "mult",
+      "raw": 0.5204540429959853,
+      "rendered": "0.52x"
+    },
+    {
+      "path": "risk_metrics.primary.p_total_loss",
+      "fmt": "pct",
+      "raw": 0.11234,
+      "rendered": "11.2%"
+    },
+    {
+      "path": "monte_carlo.milestones.p_arr_1m_by_60m",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "monte_carlo.milestones.p_mrr_50k_ever",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "bp_plan.constraints.hours_per_week",
+      "fmt": "num0",
+      "raw": 20.0,
+      "rendered": "20"
+    },
+    {
+      "path": "risk_metrics.primary.win_rate",
+      "fmt": "pct",
+      "raw": 0.01042,
+      "rendered": "1.0%"
+    },
+    {
+      "path": "risk_metrics.primary.avg_win_usd",
+      "fmt": "usd",
+      "raw": 69084.97890980516,
+      "rendered": "$69,085"
+    },
+    {
+      "path": "risk_metrics.primary.avg_loss_usd",
+      "fmt": "usd",
+      "raw": 70790.62867483577,
+      "rendered": "$70,791"
+    },
+    {
+      "path": "risk_metrics.primary.payoff_ratio",
+      "fmt": "ratio",
+      "raw": 0.9759057124232473,
+      "rendered": "0.98 : 1"
+    },
+    {
+      "path": "risk_metrics.primary.win_rate",
+      "fmt": "pct",
+      "raw": 0.01042,
+      "rendered": "1.0%"
+    },
+    {
+      "path": "risk_metrics.primary.payoff_ratio",
+      "fmt": "num2",
+      "raw": 0.9759057124232473,
+      "rendered": "0.98"
+    },
+    {
+      "path": "risk_metrics.primary.kelly_fraction_binary_formula",
+      "fmt": "pct",
+      "raw": -1.0035918941847346,
+      "rendered": "-100.4%"
+    },
+    {
+      "path": "risk_metrics.primary.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 40.0,
+      "rendered": "$40"
+    },
+    {
+      "path": "risk_metrics.primary.risk_adjusted_annualised_probweighted",
+      "fmt": "pct",
+      "raw": -0.2636644512130656,
+      "rendered": "-26.4%"
+    },
+    {
+      "path": "bp_plan.constraints.risk_capital_usd",
+      "fmt": "usd",
+      "raw": 2000.0,
+      "rendered": "$2,000"
+    },
+    {
+      "path": "risk_metrics.per_hour.mean_hours_invested",
+      "fmt": "num0",
+      "raw": 2162.177333333333,
+      "rendered": "2,162"
+    },
+    {
+      "path": "risk_metrics.primary.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 40.0,
+      "rendered": "$40"
+    },
+    {
+      "path": "risk_metrics.cash_only_basis.risk_adjusted_annualised_cash_basis",
+      "fmt": "pct",
+      "raw": 0.5712516783519401,
+      "rendered": "57.1%"
+    },
+    {
+      "path": "risk_metrics.cash_only_basis.cash_stake_usd",
+      "fmt": "usd",
+      "raw": 2000.0,
+      "rendered": "$2,000"
+    },
+    {
+      "path": "risk_metrics.time_kelly.total_hours_budget",
+      "fmt": "int",
+      "raw": 5200.0,
+      "rendered": "5,200"
+    },
+    {
+      "path": "risk_metrics.cash_only_basis.win_rate_cash_basis",
+      "fmt": "pct",
+      "raw": 0.31032,
+      "rendered": "31.0%"
+    },
+    {
+      "path": "risk_metrics.cash_only_basis.note",
+      "fmt": "esc",
+      "raw": "以 $2,000 现金为唯一分母、把 5,200 小时的时间投入记为零成本时，风险调整年化会显示为 57.1%。这个数字不是错误，而是一个特定口径的必然结果——它正是「把创始人的时间当作免费资源」时会得到的答案。本报告并列呈现它，是为了说明原稿那类两位数至三位数的年化收益率并非凭空捏造，而是源于一个未被声明的口径选择。指出口径比指出数字更重要。",
+      "rendered": "以 $2,000 现金为唯一分母、把 5,200 小时的时间投入记为零成本时，风险调整年化会显示为 57.1%。这个数字不是错误，而是一个特定口径的必然结果——它正是「把创始人的时间当作免费资源」时会得到的答案。本报告并列呈现它，是为了说明原稿那类两位数至三位数的年化收益率并非凭空捏造，而是源于一个未被声明的口径选择。指出口径比指出数字更重要。"
+    },
+    {
+      "path": "risk_metrics.primary.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 40.0,
+      "rendered": "$40"
+    },
+    {
+      "path": "risk_metrics.per_hour.breakeven_shadow_hourly_usd",
+      "fmt": "usd2",
+      "raw": 7.933654758596512,
+      "rendered": "$7.93"
+    },
+    {
+      "path": "risk_metrics.per_hour.breakeven_note",
+      "fmt": "esc",
+      "raw": "期望经济利润为零处的影子时薪为 $7.93/小时。读者若自认时薪低于此值，本方案在纯经济口径上为正期望；高于此值则为负期望。这是本报告最重要的一条个人化判据——它把一个无法客观确定的输入转交给唯一有资格判断它的人。",
+      "rendered": "期望经济利润为零处的影子时薪为 $7.93/小时。读者若自认时薪低于此值，本方案在纯经济口径上为正期望；高于此值则为负期望。这是本报告最重要的一条个人化判据——它把一个无法客观确定的输入转交给唯一有资格判断它的人。"
+    },
+    {
+      "path": "risk_metrics.per_hour.definition",
+      "fmt": "esc",
+      "raw": "期望时薪 =（期望总回报 − 期望现金投入）÷ 期望工时，即扣除现金成本后每投入一小时所换回的期望美元。它与影子时薪临界值在定义上是同一个数。",
+      "rendered": "期望时薪 =（期望总回报 − 期望现金投入）÷ 期望工时，即扣除现金成本后每投入一小时所换回的期望美元。它与影子时薪临界值在定义上是同一个数。"
+    },
+    {
+      "path": "risk_metrics.per_hour.expected_usd_per_hour",
+      "fmt": "usd2",
+      "raw": 7.933654758596512,
+      "rendered": "$7.93"
+    },
+    {
+      "path": "risk_metrics.per_hour.ratio_to_shadow_wage",
+      "fmt": "pct",
+      "raw": 0.19834136896491278,
+      "rendered": "19.8%"
+    },
+    {
+      "path": "risk_metrics.per_hour.verdict",
+      "fmt": "esc",
+      "raw": "期望时薪低于影子时薪，纯经济上不划算，须依靠非经济回报（能力累积、期权价值）才成立",
+      "rendered": "期望时薪低于影子时薪，纯经济上不划算，须依靠非经济回报（能力累积、期权价值）才成立"
+    },
+    {
+      "path": "risk_metrics.primary.kelly_fraction_numeric",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.base.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.base.committed_stake_usd",
+      "fmt": "usd",
+      "raw": 33200.0,
+      "rendered": "$33,200"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.base.hours_committed",
+      "fmt": "num0",
+      "raw": 780.0,
+      "rendered": "780"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.base.win_rate",
+      "fmt": "pct",
+      "raw": 0.17534,
+      "rendered": "17.5%"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.base.payoff_ratio",
+      "fmt": "ratio",
+      "raw": 2.024636178533611,
+      "rendered": "2.02 : 1"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.base.kelly_growth_rate_log",
+      "fmt": "num2",
+      "raw": 0.0,
+      "rendered": "0.00"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.base.fractional_kelly_half",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.base.fractional_kelly_quarter",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.basis",
+      "fmt": "esc",
+      "raw": "注 = $2,000 现金 + 判定点前工时 × 影子时薪，事前已知且固定，符合 Kelly 对「注为事前选定」的前提。判定点后的继续投入视为另一次决策。",
+      "rendered": "注 = $2,000 现金 + 判定点前工时 × 影子时薪，事前已知且固定，符合 Kelly 对「注为事前选定」的前提。判定点后的继续投入视为另一次决策。"
+    },
+    {
+      "path": "risk_metrics.kelly_curve_basis",
+      "fmt": "esc",
+      "raw": "事前承诺口径（注 = 现金 + 判定点前工时 × 影子时薪）",
+      "rendered": "事前承诺口径（注 = 现金 + 判定点前工时 × 影子时薪）"
+    },
+    {
+      "path": "risk_metrics.kelly_committed_stake.base.bankroll_required_for_kelly_usd",
+      "fmt": "usd",
+      "raw": null,
+      "rendered": "n/a"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.bankroll_usd",
+      "fmt": "usd",
+      "raw": 1000000.0,
+      "rendered": "$1,000,000"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.lean_risk_capital_cap_usd",
+      "fmt": "usd",
+      "raw": 2000.0,
+      "rendered": "$2,000"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.quarter_kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.kelly_stake_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.half_kelly_stake_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.recommended_cash_under_lean_discipline_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.note",
+      "fmt": "esc",
+      "raw": "本情景回答：『若总资金池真为 US$1,000,000，按事前承诺口径的 Kelly 比例，理论上应投入多少现金』。它不改变精益主约束：实际可动用风险资本上限仍为 $2,000。当 f*×$1M 超过该上限时，精益纪律下的建议投入取上限，并如实说明『Kelly 金额被精益硬约束截断』。若 f*=0，则对照情景的建议投入为 0——不应仅因账户里有 $1M 就放大注码。",
+      "rendered": "本情景回答：『若总资金池真为 US$1,000,000，按事前承诺口径的 Kelly 比例，理论上应投入多少现金』。它不改变精益主约束：实际可动用风险资本上限仍为 $2,000。当 f*×$1M 超过该上限时，精益纪律下的建议投入取上限，并如实说明『Kelly 金额被精益硬约束截断』。若 f*=0，则对照情景的建议投入为 0——不应仅因账户里有 $1M 就放大注码。"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.bankroll_usd",
+      "fmt": "usd",
+      "raw": 1000000.0,
+      "rendered": "$1,000,000"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.half_kelly_fraction",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.kelly_stake_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.half_kelly_stake_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.recommended_cash_under_lean_discipline_usd",
+      "fmt": "usd",
+      "raw": 0.0,
+      "rendered": "$0"
+    },
+    {
+      "path": "risk_metrics.bankroll_1m_scenario.lean_risk_capital_cap_usd",
+      "fmt": "usd",
+      "raw": 2000.0,
+      "rendered": "$2,000"
+    },
+    {
+      "path": "risk_metrics.time_kelly.total_hours_budget",
+      "fmt": "int",
+      "raw": 5200.0,
+      "rendered": "5,200"
+    },
+    {
+      "path": "risk_metrics.time_kelly.hours_to_decision_point",
+      "fmt": "int",
+      "raw": 780.0,
+      "rendered": "780"
+    },
+    {
+      "path": "risk_metrics.time_kelly.share_of_time_budget_per_attempt",
+      "fmt": "pct",
+      "raw": 0.15,
+      "rendered": "15.0%"
+    },
+    {
+      "path": "risk_metrics.time_kelly.kelly_fraction_of_time",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.time_kelly.half_kelly_fraction_of_time",
+      "fmt": "pct",
+      "raw": 0.0,
+      "rendered": "0.0%"
+    },
+    {
+      "path": "risk_metrics.time_kelly.overbet_multiple",
+      "fmt": "mult1",
+      "raw": null,
+      "rendered": "n/a"
+    },
+    {
+      "path": "risk_metrics.time_kelly.kelly_implied_decision_months",
+      "fmt": "num1",
+      "raw": null,
+      "rendered": "n/a"
+    },
+    {
+      "path": "risk_metrics.time_kelly.half_kelly_implied_decision_months",
+      "fmt": "num1",
+      "raw": null,
+      "rendered": "n/a"
+    },
+    {
+      "path": "risk_metrics.time_kelly.interpretation",
+      "fmt": "esc",
+      "raw": "把 5 年工时预算视为 bankroll、走到判定点所需的工时视为注：单次尝试占时间预算的 15.0%，而事前承诺口径的 Kelly 最优比例为 0.0%（半 Kelly 0.0%）。Kelly 比例为零，意味着在该影子时薪下不应下注；若仍要尝试，唯一符合纪律的做法是把判定点压到最短并大幅降低每周投入。",
+      "rendered": "把 5 年工时预算视为 bankroll、走到判定点所需的工时视为注：单次尝试占时间预算的 15.0%，而事前承诺口径的 Kelly 最优比例为 0.0%（半 Kelly 0.0%）。Kelly 比例为零，意味着在该影子时薪下不应下注；若仍要尝试，唯一符合纪律的做法是把判定点压到最短并大幅降低每周投入。"
+    },
+    {
+      "path": "risk_metrics.time_kelly.max_sequential_attempts",
+      "fmt": "num1",
+      "raw": 6.666666666666667,
+      "rendered": "6.7"
+    },
+    {
+      "path": "risk_metrics.time_kelly.attempts_used",
+      "fmt": "int",
+      "raw": 6,
+      "rendered": "6"
+    },
+    {
+      "path": "risk_metrics.time_kelly.p_success_single_attempt",
+      "fmt": "pct",
+      "raw": 0.01042,
+      "rendered": "1.0%"
+    },
+    {
+      "path": "risk_metrics.time_kelly.p_at_least_one_success",
+      "fmt": "pct",
+      "raw": 0.06091380522499834,
+      "rendered": "6.1%"
+    },
+    {
+      "path": "risk_metrics.time_kelly.sequential_caveat",
+      "fmt": "esc",
+      "raw": "6 次是上界而非计划值：一旦某次成功，剩余时间预算会被这次成功占用，不再用于新的尝试；且连续失败会消耗掉本模型未计入的心理与声誉资本。此外各次尝试并不真正独立——同一个人在相邻赛道上的分发能力高度相关，因此实际的「至少成功一次」概率应低于独立假设下的计算值。",
+      "rendered": "6 次是上界而非计划值：一旦某次成功，剩余时间预算会被这次成功占用，不再用于新的尝试；且连续失败会消耗掉本模型未计入的心理与声誉资本。此外各次尝试并不真正独立——同一个人在相邻赛道上的分发能力高度相关，因此实际的「至少成功一次」概率应低于独立假设下的计算值。"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.0.spearman_rho",
+      "fmt": "num2",
+      "raw": 0.688691881611065,
+      "rendered": "0.69"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.1.spearman_rho",
+      "fmt": "num2",
+      "raw": -0.3296878051811616,
+      "rendered": "-0.33"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.2.spearman_rho",
+      "fmt": "num2",
+      "raw": 0.3215677777325399,
+      "rendered": "0.32"
+    },
+    {
+      "path": "monte_carlo.fit_diagnostics.trial_to_paid.max_rel_error",
+      "fmt": "pct",
+      "raw": 0.12256227138643382,
+      "rendered": "12.3%"
+    },
+    {
+      "path": "monte_carlo.fit_diagnostics.monthly_churn.max_rel_error",
+      "fmt": "pct",
+      "raw": 0.03918409891685114,
+      "rendered": "3.9%"
+    },
+    {
+      "path": "audit_original.findings.0.claimed",
+      "fmt": "esc",
+      "raw": "年化（账面）70%；ROI5=1000%",
+      "rendered": "年化（账面）70%；ROI5=1000%"
+    },
+    {
+      "path": "audit_original.findings.0.recomputed",
+      "fmt": "esc",
+      "raw": "按 ROI5=1000%（期末 11.00x）→ 年化 61.5%；要支撑 70% 账面年化，期末倍数须达 14.20x",
+      "rendered": "按 ROI5=1000%（期末 11.00x）→ 年化 61.5%；要支撑 70% 账面年化，期末倍数须达 14.20x"
+    },
+    {
+      "path": "audit_original.findings.0.formula",
+      "fmt": "esc",
+      "raw": "年化 = M^(1/5) - 1；反解 M = 1.70^5",
+      "rendered": "年化 = M^(1/5) - 1；反解 M = 1.70^5"
+    },
+    {
+      "path": "audit_original.findings.0.note",
+      "fmt": "esc",
+      "raw": "原文末尾复算校准已指出应按约 61.54% 审慎解读；自报 70% 不可与 ROI5=1000% 同时采信。本重建一律以公式复算为准。",
+      "rendered": "原文末尾复算校准已指出应按约 61.54% 审慎解读；自报 70% 不可与 ROI5=1000% 同时采信。本重建一律以公式复算为准。"
+    },
+    {
+      "path": "audit_original.findings.1.claimed",
+      "fmt": "esc",
+      "raw": "TAM $500,000,000,000（购物中心零售/物业体量叙事）",
+      "rendered": "TAM $500,000,000,000（购物中心零售/物业体量叙事）"
+    },
+    {
+      "path": "audit_original.findings.1.recomputed",
+      "fmt": "esc",
+      "raw": "零售 GMV/物业体量不是可服务的软件预算池。更接近的对照是 US retail analytics / location intelligence 软件市场约 $1.7–3.1B（2025，多源区间），且其中企业面板份额与单人精益产品无关",
+      "rendered": "零售 GMV/物业体量不是可服务的软件预算池。更接近的对照是 US retail analytics / location intelligence 软件市场约 $1.7–3.1B（2025，多源区间），且其中企业面板份额与单人精益产品无关"
+    },
+    {
+      "path": "audit_original.findings.1.formula",
+      "fmt": "esc",
+      "raw": "TAM = 可服务客户数 × 该类软件年度客单价（须先定义『服务』）",
+      "rendered": "TAM = 可服务客户数 × 该类软件年度客单价（须先定义『服务』）"
+    },
+    {
+      "path": "audit_original.findings.1.note",
+      "fmt": "esc",
+      "raw": "见 sources：MKT-RETAIL-ANALYTICS-IMARC / MKT-RETAIL-ANALYTICS-EMR / MKT-RETAIL-ANALYTICS-HPC。以购物中心总规模支撑的『市场空间巨大』叙事不能进入投资结论。",
+      "rendered": "见 sources：MKT-RETAIL-ANALYTICS-IMARC / MKT-RETAIL-ANALYTICS-EMR / MKT-RETAIL-ANALYTICS-HPC。以购物中心总规模支撑的『市场空间巨大』叙事不能进入投资结论。"
+    },
+    {
+      "path": "audit_original.findings.2.claimed",
+      "fmt": "esc",
+      "raw": "自称覆盖约 1,000,000 人口；SAM 200 家企业",
+      "rendered": "自称覆盖约 1,000,000 人口；SAM 200 家企业"
+    },
+    {
+      "path": "audit_original.findings.2.recomputed",
+      "fmt": "esc",
+      "raw": "Community Impact 引述的 Lake Houston（Humble/Kingwood/Atascocita 等 ZIP）2024 年人口约 32 万，不是 100 万；SAM『200 家企业』未给出名录或业态边界",
+      "rendered": "Community Impact 引述的 Lake Houston（Humble/Kingwood/Atascocita 等 ZIP）2024 年人口约 32 万，不是 100 万；SAM『200 家企业』未给出名录或业态边界"
+    },
+    {
+      "path": "audit_original.findings.2.formula",
+      "fmt": "esc",
+      "raw": "地理 SAM 须锚定可引用 ACS/官方统计，再用可观察买方过滤",
+      "rendered": "地理 SAM 须锚定可引用 ACS/官方统计，再用可观察买方过滤"
+    },
+    {
+      "path": "audit_original.findings.2.note",
+      "fmt": "esc",
+      "raw": "见 GEO-LAKE-HOUSTON-POP。口号人口不能当渗透率分母。",
+      "rendered": "见 GEO-LAKE-HOUSTON-POP。口号人口不能当渗透率分母。"
+    },
+    {
+      "path": "audit_original.findings.3.claimed",
+      "fmt": "esc",
+      "raw": "Y1 营收 $50,000，SOM 50 客户，ARPU $300/月，CAC $50",
+      "rendered": "Y1 营收 $50,000，SOM 50 客户，ARPU $300/月，CAC $50"
+    },
+    {
+      "path": "audit_original.findings.3.recomputed",
+      "fmt": "esc",
+      "raw": "由 Y1 营收反推平均付费客户约 13.9 人，仅获客现金约 $694；若按 SOM 50 人满员年营收约 $180,000（与表内 Y1 不一致），获客现金约 $2,500；相对 $2,000 风险资本分别为 0.3 倍与 1.2 倍量级",
+      "rendered": "由 Y1 营收反推平均付费客户约 13.9 人，仅获客现金约 $694；若按 SOM 50 人满员年营收约 $180,000（与表内 Y1 不一致），获客现金约 $2,500；相对 $2,000 风险资本分别为 0.3 倍与 1.2 倍量级"
+    },
+    {
+      "path": "audit_original.findings.3.formula",
+      "fmt": "esc",
+      "raw": "用户数 ≈ 年营收 ÷ (ARPU×12)；获客支出 ≈ 用户数 × CAC",
+      "rendered": "用户数 ≈ 年营收 ÷ (ARPU×12)；获客支出 ≈ 用户数 × CAC"
+    },
+    {
+      "path": "audit_original.findings.3.note",
+      "fmt": "esc",
+      "raw": "CAC=$50 叠加转化率 5% 缺乏可核查漏斗来源；Google/LinkedIn Ads 冷启动与无人公司纪律冲突。ARPU=$300 无公开竞品锚点（本地情报带更接近 $19–$79）。",
+      "rendered": "CAC=$50 叠加转化率 5% 缺乏可核查漏斗来源；Google/LinkedIn Ads 冷启动与无人公司纪律冲突。ARPU=$300 无公开竞品锚点（本地情报带更接近 $19–$79）。"
+    },
+    {
+      "path": "audit_original.findings.4.claimed",
+      "fmt": "esc",
+      "raw": "第1年 EBITDA $35,000（占营收 70.0%）",
+      "rendered": "第1年 EBITDA $35,000（占营收 70.0%）"
+    },
+    {
+      "path": "audit_original.findings.4.recomputed",
+      "fmt": "esc",
+      "raw": "恰好等于 $50,000 × 70% = $35,000，未扣 CAC、数据、退款与内容成本",
+      "rendered": "恰好等于 $50,000 × 70% = $35,000，未扣 CAC、数据、退款与内容成本"
+    },
+    {
+      "path": "audit_original.findings.4.formula",
+      "fmt": "esc",
+      "raw": "EBITDA ≠ Revenue × 毛利率（漏计销售与运营费用）",
+      "rendered": "EBITDA ≠ Revenue × 毛利率（漏计销售与运营费用）"
+    },
+    {
+      "path": "audit_original.findings.4.note",
+      "fmt": "esc",
+      "raw": "『近零人力』不能推出『近零全部运营成本』。",
+      "rendered": "『近零人力』不能推出『近零全部运营成本』。"
+    },
+    {
+      "path": "audit_original.findings.5.claimed",
+      "fmt": "esc",
+      "raw": "传感器/实时人流…投资建议…Google Ads 与 LinkedIn…所有环节近零人力",
+      "rendered": "传感器/实时人流…投资建议…Google Ads 与 LinkedIn…所有环节近零人力"
+    },
+    {
+      "path": "audit_original.findings.5.recomputed",
+      "fmt": "esc",
+      "raw": "Deerbrook 为 Brookfield/GGP 物业，传感器与专有轨迹属业主/厂商资产；投资建议触碰无牌投顾边界；Ads 烧钱破坏 $2k/20h 无人约束；Placer 等企业面板已占位",
+      "rendered": "Deerbrook 为 Brookfield/GGP 物业，传感器与专有轨迹属业主/厂商资产；投资建议触碰无牌投顾边界；Ads 烧钱破坏 $2k/20h 无人约束；Placer 等企业面板已占位"
+    },
+    {
+      "path": "audit_original.findings.5.formula",
+      "fmt": "esc",
+      "raw": "见 NEED-TXT-REJECT-SENSORS / LAW-NO-INVESTMENT-ADVICE / COMP-PLACER / MALL-DEERBROOK-GGP",
+      "rendered": "见 NEED-TXT-REJECT-SENSORS / LAW-NO-INVESTMENT-ADVICE / COMP-PLACER / MALL-DEERBROOK-GGP"
+    },
+    {
+      "path": "audit_original.findings.5.note",
+      "fmt": "esc",
+      "raw": "可执行替代是窄走廊公开信号周报+API（CorridorSignal），而非传感器洞察或投顾平台。",
+      "rendered": "可执行替代是窄走廊公开信号周报+API（CorridorSignal），而非传感器洞察或投顾平台。"
+    },
+    {
+      "path": "audit_original.findings.6.claimed",
+      "fmt": "esc",
+      "raw": "期望值（MOIC）1.40x；胜率 9%-12%；又写 800,000×12%=$96,000→MOIC=0.96x，再改口 1.4x",
+      "rendered": "期望值（MOIC）1.40x；胜率 9%-12%；又写 800,000×12%=$96,000→MOIC=0.96x，再改口 1.4x"
+    },
+    {
+      "path": "audit_original.findings.6.recomputed",
+      "fmt": "esc",
+      "raw": "取胜率中值 10.5%：若成功期末 11x 且失败全损 → EV=1.16x；失败保本 → EV=2.05x；若按 6:1 反解失败期末 → EV=1.16x；若误用『胜率×盈亏比』→ 0.63（无倍数单位）",
+      "rendered": "取胜率中值 10.5%：若成功期末 11x 且失败全损 → EV=1.16x；失败保本 → EV=2.05x；若按 6:1 反解失败期末 → EV=1.16x；若误用『胜率×盈亏比』→ 0.63（无倍数单位）"
+    },
+    {
+      "path": "audit_original.findings.6.formula",
+      "fmt": "esc",
+      "raw": "EV = p×M_win + (1-p)×M_lose；现金退出×胜率÷本金 ≠ 可任意改口的 MOIC",
+      "rendered": "EV = p×M_win + (1-p)×M_lose；现金退出×胜率÷本金 ≠ 可任意改口的 MOIC"
+    },
+    {
+      "path": "audit_original.findings.6.note",
+      "fmt": "esc",
+      "raw": "原文同时给出 0.96x 与 1.4x，未说明失败损失假设如何从全损跳到保本以上。『胜率×盈亏比』量纲错误，不能当作期望倍数。",
+      "rendered": "原文同时给出 0.96x 与 1.4x，未说明失败损失假设如何从全损跳到保本以上。『胜率×盈亏比』量纲错误，不能当作期望倍数。"
+    },
+    {
+      "path": "audit_original.findings.7.claimed",
+      "fmt": "esc",
+      "raw": "风险调整年化 15%",
+      "rendered": "风险调整年化 15%"
+    },
+    {
+      "path": "audit_original.findings.7.recomputed",
+      "fmt": "esc",
+      "raw": "按成功 11x、失败全损 → 2.9%；失败保本 → 15.4%；要稳定达到 15% 需 EV≈2.01x。全损口径年化远高于 15%，保本口径亦高于 15%，但二者依赖『成功即 11x』的账面故事——该故事本身已被 F1/F4/F6 否决",
+      "rendered": "按成功 11x、失败全损 → 2.9%；失败保本 → 15.4%；要稳定达到 15% 需 EV≈2.01x。全损口径年化远高于 15%，保本口径亦高于 15%，但二者依赖『成功即 11x』的账面故事——该故事本身已被 F1/F4/F6 否决"
+    },
+    {
+      "path": "audit_original.findings.7.formula",
+      "fmt": "esc",
+      "raw": "风险调整年化 = EV^(1/5) − 1；输入 M 必须来自可执行退出，而非口号 ROI",
+      "rendered": "风险调整年化 = EV^(1/5) − 1；输入 M 必须来自可执行退出，而非口号 ROI"
+    },
+    {
+      "path": "audit_original.findings.7.note",
+      "fmt": "esc",
+      "raw": "在不可执行的成功倍数上算出漂亮的风险调整年化，属于精算幻觉。",
+      "rendered": "在不可执行的成功倍数上算出漂亮的风险调整年化，属于精算幻觉。"
+    },
+    {
+      "path": "audit_original.findings.8.claimed",
+      "fmt": "esc",
+      "raw": "胜率 9%-12%，盈亏比 6:1",
+      "rendered": "胜率 9%-12%，盈亏比 6:1"
+    },
+    {
+      "path": "audit_original.findings.8.recomputed",
+      "fmt": "esc",
+      "raw": "f* 在 p=9% 时为 -6.2%，p=10.5% 时为 -4.4%，p=12% 时为 -2.7%；使 f*=0 的临界胜率为 14.3%",
+      "rendered": "f* 在 p=9% 时为 -6.2%，p=10.5% 时为 -4.4%，p=12% 时为 -2.7%；使 f*=0 的临界胜率为 14.3%"
+    },
+    {
+      "path": "audit_original.findings.8.formula",
+      "fmt": "esc",
+      "raw": "f* = (p×b − q) ÷ b",
+      "rendered": "f* = (p×b − q) ÷ b"
+    },
+    {
+      "path": "audit_original.findings.8.note",
+      "fmt": "esc",
+      "raw": "临界胜率约 14.3%。原文胜率下沿低于临界、上沿仅极小正仓，却同时宣传 10 万美元投入与 70% 年化。即便参照 $1M 资金池，也应先满足精益 $2,000 截断。",
+      "rendered": "临界胜率约 14.3%。原文胜率下沿低于临界、上沿仅极小正仓，却同时宣传 10 万美元投入与 70% 年化。即便参照 $1M 资金池，也应先满足精益 $2,000 截断。"
+    },
+    {
+      "path": "audit_original.findings.9.claimed",
+      "fmt": "esc",
+      "raw": "『可用 scripts/verify_bp_math.py 复现』",
+      "rendered": "『可用 scripts/verify_bp_math.py 复现』"
+    },
+    {
+      "path": "audit_original.findings.9.recomputed",
+      "fmt": "esc",
+      "raw": "重建后 scripts/verify_bp_math.py 已存在；完整闸门为 scripts/verify_all.py",
+      "rendered": "重建后 scripts/verify_bp_math.py 已存在；完整闸门为 scripts/verify_all.py"
+    },
+    {
+      "path": "audit_original.findings.9.formula",
+      "fmt": "esc",
+      "raw": "文件系统检查 + 流水线替代",
+      "rendered": "文件系统检查 + 流水线替代"
+    },
+    {
+      "path": "audit_original.findings.9.note",
+      "fmt": "esc",
+      "raw": "种子交付物仅有 need/google 时，承诺可复现却不可查证。本报告以 outputs/*.json 为唯一数字源。",
+      "rendered": "种子交付物仅有 need/google 时，承诺可复现却不可查证。本报告以 outputs/*.json 为唯一数字源。"
+    },
+    {
+      "path": "audit_original.verdict_counts.矛盾",
+      "fmt": "int",
+      "raw": 4,
+      "rendered": "4"
+    },
+    {
+      "path": "audit_original.verdict_counts.口径错误",
+      "fmt": "int",
+      "raw": 3,
+      "rendered": "3"
+    },
+    {
+      "path": "audit_original.verdict_counts.无法核实",
+      "fmt": "int",
+      "raw": 1,
+      "rendered": "1"
+    },
+    {
+      "path": "audit_original.verdict_counts.不可行",
+      "fmt": "int",
+      "raw": 2,
+      "rendered": "2"
+    },
+    {
+      "path": "audit_original.n_findings",
+      "fmt": "int",
+      "raw": 10,
+      "rendered": "10"
+    },
+    {
+      "path": "audit_original.conclusion",
+      "fmt": "esc",
+      "raw": "共 10 项发现，其中矛盾 4 项、不可行 2 项、口径错误 3 项、无法核实 1 项。原稿问题不在个别数字偏乐观，而在于：(1) 传感器/投顾/Ads 模式不可在精益无人约束下执行；(2) 购物中心零售体量被误当作软件 TAM，人口口径不可核；(3) ROI/年化/MOIC/风险调整与 Kelly 叙事内部互斥。因此本报告不对原稿做参数微调，而是重新挖掘机会、重建模型。",
+      "rendered": "共 10 项发现，其中矛盾 4 项、不可行 2 项、口径错误 3 项、无法核实 1 项。原稿问题不在个别数字偏乐观，而在于：(1) 传感器/投顾/Ads 模式不可在精益无人约束下执行；(2) 购物中心零售体量被误当作软件 TAM，人口口径不可核；(3) ROI/年化/MOIC/风险调整与 Kelly 叙事内部互斥。因此本报告不对原稿做参数微调，而是重新挖掘机会、重建模型。"
+    },
+    {
+      "path": "audit_original.claimed.tam_usd",
+      "fmt": "usd",
+      "raw": 500000000000.0,
+      "rendered": "$500,000,000,000"
+    },
+    {
+      "path": "audit_original.claimed.cac_usd",
+      "fmt": "usd",
+      "raw": 50.0,
+      "rendered": "$50"
+    },
+    {
+      "path": "audit_original.claimed.arpu_monthly_usd",
+      "fmt": "usd",
+      "raw": 300.0,
+      "rendered": "$300"
+    },
+    {
+      "path": "audit_original.findings.5.recomputed",
+      "fmt": "esc",
+      "raw": "Deerbrook 为 Brookfield/GGP 物业，传感器与专有轨迹属业主/厂商资产；投资建议触碰无牌投顾边界；Ads 烧钱破坏 $2k/20h 无人约束；Placer 等企业面板已占位",
+      "rendered": "Deerbrook 为 Brookfield/GGP 物业，传感器与专有轨迹属业主/厂商资产；投资建议触碰无牌投顾边界；Ads 烧钱破坏 $2k/20h 无人约束；Placer 等企业面板已占位"
+    },
+    {
+      "path": "audit_original.derived.kelly_breakeven_win_rate",
+      "fmt": "pct",
+      "raw": 0.14285714285714285,
+      "rendered": "14.3%"
+    },
+    {
+      "path": "audit_original.claimed.annualised_book",
+      "fmt": "pct0",
+      "raw": 0.7,
+      "rendered": "70%"
+    },
+    {
+      "path": "audit_original.derived.annualised_if_roi5_1000",
+      "fmt": "pct",
+      "raw": 0.6153942662021781,
+      "rendered": "61.5%"
+    },
+    {
+      "path": "audit_original.derived.multiple_implied_by_70pct",
+      "fmt": "mult",
+      "raw": 14.198569999999998,
+      "rendered": "14.20x"
+    },
+    {
+      "path": "audit_original.derived.win_rate_mid",
+      "fmt": "pct",
+      "raw": 0.105,
+      "rendered": "10.5%"
+    },
+    {
+      "path": "audit_original.claimed.payoff_ratio",
+      "fmt": "num2",
+      "raw": 6.0,
+      "rendered": "6.00"
+    },
+    {
+      "path": "audit_original.derived.bogus_moic_from_cash_ev",
+      "fmt": "mult",
+      "raw": 0.96,
+      "rendered": "0.96x"
+    },
+    {
+      "path": "audit_original.claimed.moic",
+      "fmt": "mult",
+      "raw": 1.4,
+      "rendered": "1.40x"
+    },
+    {
+      "path": "audit_original.derived.ev_loss_zero_roi1000",
+      "fmt": "mult",
+      "raw": 1.155,
+      "rendered": "1.16x"
+    },
+    {
+      "path": "audit_original.derived.risk_adjusted_from_zero_roi1000",
+      "fmt": "pct",
+      "raw": 0.02923938553006833,
+      "rendered": "2.9%"
+    },
+    {
+      "path": "audit_original.claimed.payoff_ratio",
+      "fmt": "num0",
+      "raw": 6.0,
+      "rendered": "6"
+    },
+    {
+      "path": "audit_original.derived.kelly_at_p_mid",
+      "fmt": "pct",
+      "raw": -0.04416666666666667,
+      "rendered": "-4.4%"
+    },
+    {
+      "path": "audit_original.derived.kelly_breakeven_win_rate",
+      "fmt": "pct",
+      "raw": 0.14285714285714285,
+      "rendered": "14.3%"
+    },
+    {
+      "path": "audit_original.derived.log_utility_ce_roi1000_zero",
+      "fmt": "mult",
+      "raw": 5.487142412286912e-06,
+      "rendered": "0.00x"
+    },
+    {
+      "path": "audit_original.claimed.tam_usd",
+      "fmt": "usd",
+      "raw": 500000000000.0,
+      "rendered": "$500,000,000,000"
+    },
+    {
+      "path": "audit_original.n_findings",
+      "fmt": "int",
+      "raw": 10,
+      "rendered": "10"
+    },
+    {
+      "path": "monte_carlo.external_validation.interpretation_rules.2",
+      "fmt": "esc",
+      "raw": "原稿 CAC=$50、ARPU=$300、SOM=50、把购物中心零售体量当软件 TAM 等主张不进入本模型基线。",
+      "rendered": "原稿 CAC=$50、ARPU=$300、SOM=50、把购物中心零售体量当软件 TAM 等主张不进入本模型基线。"
+    },
+    {
+      "path": "risk_metrics.definitions.years",
+      "fmt": "num0",
+      "raw": 5.0,
+      "rendered": "5"
+    },
+    {
+      "path": "risk_metrics.primary.win_rate",
+      "fmt": "pct",
+      "raw": 0.01042,
+      "rendered": "1.0%"
+    },
+    {
+      "path": "scoring.n_sources_available",
+      "fmt": "int",
+      "raw": 38,
+      "rendered": "38"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.0.spearman_rho",
+      "fmt": "num2",
+      "raw": 0.688691881611065,
+      "rendered": "0.69"
+    },
+    {
+      "path": "monte_carlo.sensitivity_spearman.1.spearman_rho",
+      "fmt": "num2",
+      "raw": -0.3296878051811616,
+      "rendered": "-0.33"
+    },
+    {
+      "path": "risk_metrics.primary.shadow_hourly_usd",
+      "fmt": "usd",
+      "raw": 40.0,
+      "rendered": "$40"
+    },
+    {
+      "path": "risk_metrics.per_hour.breakeven_shadow_hourly_usd",
+      "fmt": "usd2",
+      "raw": 7.933654758596512,
+      "rendered": "$7.93"
+    },
+    {
+      "path": "monte_carlo.exit_assumptions.prob_sale_if_saleable",
+      "fmt": "pct",
+      "raw": 0.448,
+      "rendered": "44.8%"
+    },
+    {
+      "path": "monte_carlo.exit_assumptions.multiple_annual_compression",
+      "fmt": "pct",
+      "raw": 0.05,
+      "rendered": "5.0%"
+    }
+  ]
+}

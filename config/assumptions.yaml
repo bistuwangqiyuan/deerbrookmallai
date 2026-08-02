@@ -1,0 +1,235 @@
+# 全部建模假设集中于此。每一项都带 source 字段。
+# 原则：宁可写宽区间并声明不确定，也不写一个看起来精确却无出处的点值。
+
+meta:
+  as_of: "2026-08-02"
+  currency: "USD"
+  seed_keyword: "deerbrook mall"
+  note: >
+    硬约束来自用户给定：单人、每周 ≤20 小时、风险资本 ≤ US$2,000、月净烧 ≤ US$100、
+    全 AI 无人运营。另单独报告「若总资金池 = US$1,000,000」的 Kelly 对照情景。
+    产品定位为 Lake Houston / Deerbrook 走廊公开信号周报+API（CorridorSignal），
+    而非 mall 传感器洞察、投顾报告或 Placer 类人流面板。
+
+capital:
+  risk_capital_usd: 2000.0
+  monthly_burn_cap_usd: 100.0
+  bankroll_1m_usd: 1000000.0
+  source: "政策参数"
+  note: >
+    risk_capital_usd 与 monthly_burn_cap 为精益主情景硬约束。
+    bankroll_1m_usd 仅用于 Kelly 对照情景，不改变实际可动用现金上限。
+
+operating:
+  hours_per_week: 20.0
+  mvp_build_hours: 100.0
+  maintenance_hours_base: 4.0
+  maintenance_hours_per_customer: 0.25
+  maintenance_cap_share: 0.50
+  overload_churn_multiplier: 1.15
+  source: "政策参数 / 待测量"
+  note: >
+    mvp_build_hours=100：公开源 ingest 管道 + 周报模板 + MoR 订阅 + 邮件/API 交付 +
+    公开样报页。maintenance_hours_per_customer=0.25 是最重要的未验证输入，
+    必须在前 20 个付费用户上实测（源失效、纠错、退款）。过载会推高流失。
+
+pricing:
+  monthly_price_usd: 39.0
+  annual_plan_share: 0.25
+  annual_discount: 0.20
+  annual_churn_reduction: 0.30
+  source: "COMP-LOCAL-NEWSLETTER-PRICING / 政策参数"
+  note: >
+    本地情报/付费简报常见 $19–$79/月；B2B 轻量情报 $29–$99。
+    取 $39/月：高于纯消费者 newsletter，低于企业 location intelligence，
+    落在可辩护 SMB 情报带。禁止沿用原稿 ARPU=$300（无竞品锚点）。
+
+costs:
+  mor_percent: 0.05
+  mor_fixed_usd: 0.50
+  source_billing: "BILL-LS / BILL-PADDLE"
+  note_billing: >
+    选择 Merchant of Record（Lemon Squeezy 或 Paddle，5% + $0.50）而非 Stripe 裸接，
+    以换取销售税/VAT 申报主体责任——单人无人公司无法自行处理多州销售税合规。
+
+  llm_usd_per_customer_month: 0.40
+  source_llm: "推导 / 待测量"
+  note_llm: >
+    每周结构化简报生成、摘要与 FAQ。按每客户每月约 200 次短推理估算，取 $0.40 并留余量。
+    事实字段（日期、许可号、URL）不经模型改写；模型只填模板槽位。
+
+  email_usd_per_customer_month: 0.05
+  source_email: "推导（COST-SES）"
+  note_email: "周报投递、账单与退款邮件；SES 量级成本。"
+
+  fixed_breakdown:
+    cloudflare_workers_paid: 5.00
+    domain_com_at_cost: 0.87
+    crawl_egress_storage: 4.00
+    platform_base_tier: 0.00
+  fixed_monthly_usd: 9.87
+  source_fixed: "COST-CF-WORKERS / COST-DOMAIN / 推导"
+  note_fixed: >
+    Workers $5/月 + 域名约 $0.87/月 + 公开源抓取/存储余量 $4。
+    错误监控用 Sentry/PostHog 免费档。总固定成本远低于月烧上限 $100。
+
+platform_tiers:
+  tiers:
+    - name: "Bootstrap"
+      max_connections: 10000
+      monthly_aud: 0.0
+      monthly_usd: 0.00
+      requires_certification: false
+      app_store_listing: false
+  certification_min_customers: 9999
+  certification_lag_months: 6
+  source: "政策参数"
+  note: >
+    冷启动不依赖应用商店认证。真正的天花板是单人维护工时与 SEO/本地内容容量。
+
+funnel:
+  content_units_per_hour: 0.40
+  seo_ramp_months: 3
+  content_monthly_decay: 0.0275
+  content_niche_capacity: 60.0
+  content_share_of_growth_hours: 0.60
+  source_saturation: "政策参数 / SEO-AHREFS-ABSOLUTE / 待测量"
+  note_saturation: >
+    「deerbrook mall / lake houston retail / humble tx shopping」类本地长尾选题容量有限（60）。
+    双曲饱和防止「多写就线性多流量」幻觉。衰减沿用 Ahrefs 信息型 CTR 两年腰斩推导。
+
+  trial_to_paid:
+    quantiles: {p25: 0.030, p50: 0.070, p75: 0.120, p90: 0.200}
+    cap: 0.28
+    source: "CONV-FREE-TO-PAID-2026 / 待测量"
+    note: >
+      自助 SaaS 免费到付费中位数约数个百分点；本地情报在样报可核对时可略高，
+      但免费社区新闻与 Facebook 群组强替代，故取保守分位。
+
+  monthly_churn:
+    quantiles: {p10: 0.035, p25: 0.045, p50: 0.065, p75: 0.100}
+    cap: 0.28
+    source: "推导（BASE-CHARTMOGUL-CHURN / BASE-LIGHTER-CHURN）/ 待测量"
+    note: >
+      低 ARPA 情报工具 logo churn 常偏高；无新信号周更易取消。
+      中位取 6.5%/月，必须在真实续费数据出现后替换。
+
+  visitor_to_trial:
+    low: 0.005
+    mode: 0.015
+    high: 0.040
+    source: "待测量"
+    note: "来源最弱的输入；90 天里程碑第一优先实测项。"
+
+  seo_visitors_per_content_unit:
+    low: 1.5
+    mode: 8.0
+    high: 30.0
+    source: "推导（SEO-PEW / SEO-AHREFS-ABSOLUTE）/ 待测量"
+    note: >
+      本地词搜索基线弱、脉冲偶发；受 AI 摘要与本地新闻站挤压，区间刻意保守。
+
+  marketplace_monthly_visitors:
+    low: 0.0
+    mode: 12.0
+    high: 60.0
+    source: "待测量"
+    note: "Reddit/本地 Facebook/HN 非内容流量；冷启动下界为 0。"
+
+behaviour:
+  abandon_mrr_threshold:
+    low: 40.0
+    mode: 120.0
+    high: 400.0
+  abandon_consecutive_months: 6
+  abandon_grace_months:
+    low: 5.0
+    mode: 9.0
+    high: 18.0
+  monthly_interruption_hazard: 0.004
+  source: "政策参数（参照 BASE-PH-GRAVEYARD）"
+  note: >
+    现金几乎不可能耗尽（固定成本 <$10/月）；真实失败形态是放弃。
+    耐心异质抽样，避免全体同月死亡的假象。
+
+exit:
+  min_arr_for_sale: 12000.0
+  min_annual_profit_for_sale: 6000.0
+  profit_multiple:
+    low: 1.5
+    mode: 3.0
+    high: 4.5
+  multiple_annual_compression: 0.05
+  prob_sale_if_saleable: 0.448
+  source: "EXIT-ACQUIRE-3.7X / EXIT-EF-MULTIPLE / EXIT-EF-FUNNEL"
+  note: "按年化净利润 × 利润倍数；挂牌≠成交。"
+
+opportunity_cost:
+  shadow_hourly_usd: 40.0
+  shadow_hourly_low: 20.0
+  shadow_hourly_high: 80.0
+  source: "政策参数"
+  note: "时间必须进入分母；三档敏感性并列。"
+
+time_budget:
+  horizon_years: 5.0
+  decision_point_months: 9.0
+  source: "政策参数"
+
+simulation:
+  runs: 50000
+  months: 60
+  source: "政策参数"
+
+external_validation:
+  benchmarks:
+    - metric: "达到 $1M ARR（5 年内）"
+      published_value: 0.251
+      source_id: "BASE-CHARTMOGUL-MILESTONE"
+      model_key: "p_arr_1m_by_60m"
+      kind: "probability"
+      comparability: >
+        ChartMogul 样本为已变现软件公司；本模型为单人兼职本地情报工具，显著低于此基准是预期。
+    - metric: "达到 $1k MRR（任意时点）"
+      published_value: null
+      source_id: "BASE-TRUSTMRR-DIST"
+      model_key: "p_mrr_1k_ever"
+      kind: "probability"
+      comparability: "无直接可比一手概率；只报模型值。"
+    - metric: "5 年内停止（放弃/中断/破产）"
+      published_value: 0.244
+      source_id: "BASE-PH-GRAVEYARD"
+      model_key: "p_stopped_before_horizon"
+      kind: "probability"
+      comparability: "域名死亡口径低估经济失败；读作下界。"
+  value_benchmarks:
+    - metric: "独立产品月收入中位数"
+      published_value: 169.0
+      source_id: "BASE-TRUSTMRR-DIST"
+      model_key: "median_final_mrr"
+      unit: "usd"
+      comparability: "量级对照；样本自愿加入有上偏。"
+  interpretation_rules:
+    - "模型不向任何目标成功率标定。"
+    - "涌现结果与外部基准差异较大时如实披露，不回头调参。"
+    - "原稿 CAC=$50、ARPU=$300、SOM=50、把购物中心零售体量当软件 TAM 等主张不进入本模型基线。"
+
+scenarios:
+  base:
+    monthly_churn: 0.065
+    trial_to_paid: 0.070
+    visitor_to_trial: 0.015
+    monthly_visitors: 700.0
+    seo_visitors_per_content_unit: 8.0
+  optimistic:
+    monthly_churn: 0.040
+    trial_to_paid: 0.120
+    visitor_to_trial: 0.028
+    monthly_visitors: 2000.0
+    seo_visitors_per_content_unit: 22.0
+  pessimistic:
+    monthly_churn: 0.100
+    trial_to_paid: 0.030
+    visitor_to_trial: 0.006
+    monthly_visitors: 200.0
+    seo_visitors_per_content_unit: 2.0

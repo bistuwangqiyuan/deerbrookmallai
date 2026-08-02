@@ -1,0 +1,576 @@
+{
+  "count": 114,
+  "as_of": "2026-08-02",
+  "entries": [
+    {
+      "source_id": "BASE-BENCHMARKIT-CAC",
+      "field": "claim",
+      "text": "成长阶段 B2B SaaS 新客 CAC 效率中位数偏弱（公开基准讨论中每 $1 新 ARR 常需约 $2 S&M 量级）。"
+    },
+    {
+      "source_id": "BASE-BENCHMARKIT-CAC",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "BASE-BENCHMARKIT-CAC",
+      "field": "caveat",
+      "text": "样本偏成长公司；PLG 早期现金 CAC 可更低但时间成本另计。"
+    },
+    {
+      "source_id": "BASE-CHARTMOGUL-CHURN",
+      "field": "claim",
+      "text": "低 ARPA 订阅客户流失显著高于高 ARPA；早期小公司往往更差。"
+    },
+    {
+      "source_id": "BASE-CHARTMOGUL-CHURN",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "BASE-CHARTMOGUL-CHURN",
+      "field": "caveat",
+      "text": "样本剔除极小 ARR 公司，对本项目偏乐观。"
+    },
+    {
+      "source_id": "BASE-CHARTMOGUL-MILESTONE",
+      "field": "claim",
+      "text": "已变现软件公司中约四分之一在若干年内达到 $1M ARR（样本有选择偏差）。"
+    },
+    {
+      "source_id": "BASE-CHARTMOGUL-MILESTONE",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "BASE-CHARTMOGUL-MILESTONE",
+      "field": "caveat",
+      "text": "不可直接外推到兼职走廊情报产品。"
+    },
+    {
+      "source_id": "BASE-LIGHTER-CHURN",
+      "field": "claim",
+      "text": "私有 B2B SaaS 基准中收入流失中位数可到两位数年化量级（报告口径）。"
+    },
+    {
+      "source_id": "BASE-LIGHTER-CHURN",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "BASE-LIGHTER-CHURN",
+      "field": "caveat",
+      "text": "logo churn vs revenue churn 需区分。"
+    },
+    {
+      "source_id": "BASE-PH-GRAVEYARD",
+      "field": "claim",
+      "text": "公开发布队列一年后仍有显著比例域名/产品死亡。"
+    },
+    {
+      "source_id": "BASE-PH-GRAVEYARD",
+      "field": "credibility",
+      "text": "C 次级/量级参照"
+    },
+    {
+      "source_id": "BASE-PH-GRAVEYARD",
+      "field": "caveat",
+      "text": "域名存活≠经济存活。"
+    },
+    {
+      "source_id": "BASE-TRUSTMRR-DIST",
+      "field": "claim",
+      "text": "经 Stripe 验证的独立产品月收入中位数约百美元量级。"
+    },
+    {
+      "source_id": "BASE-TRUSTMRR-DIST",
+      "field": "credibility",
+      "text": "C 次级/量级参照"
+    },
+    {
+      "source_id": "BASE-TRUSTMRR-DIST",
+      "field": "caveat",
+      "text": "自愿加入样本上偏。"
+    },
+    {
+      "source_id": "CONV-FREE-TO-PAID-2026",
+      "field": "claim",
+      "text": "自助产品免费到付费转化率中位数约数个百分点，头部与尾部可差一个数量级。"
+    },
+    {
+      "source_id": "CONV-FREE-TO-PAID-2026",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "CONV-FREE-TO-PAID-2026",
+      "field": "caveat",
+      "text": "样本与定义不一；本地简报可能更接近 newsletter 转化。"
+    },
+    {
+      "source_id": "BILL-LS",
+      "field": "claim",
+      "text": "Lemon Squeezy 作为 Merchant of Record，典型平台费率约 5% + 固定费，并处理销售税申报主体责任。"
+    },
+    {
+      "source_id": "BILL-LS",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "BILL-LS",
+      "field": "caveat",
+      "text": "费率可能调整；以结账合同为准。"
+    },
+    {
+      "source_id": "BILL-PADDLE",
+      "field": "claim",
+      "text": "Paddle 作为 MoR 为 SaaS 卖家承担全球税务合规主体角色，是 Lemon Squeezy 的备选。"
+    },
+    {
+      "source_id": "BILL-PADDLE",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "BILL-PADDLE",
+      "field": "caveat",
+      "text": "费率与覆盖区域以合同为准。"
+    },
+    {
+      "source_id": "COST-CF-WORKERS",
+      "field": "claim",
+      "text": "Cloudflare Workers 付费档约 $5/月起，适合低运维无人公司调度与 API。"
+    },
+    {
+      "source_id": "COST-CF-WORKERS",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "COST-CF-WORKERS",
+      "field": "caveat",
+      "text": "超额用量、KV/R2/出站另计。"
+    },
+    {
+      "source_id": "COST-DOMAIN",
+      "field": "claim",
+      "text": ".com 域名年费量级约十余美元，折合每月不足 $1（模型常用 ~$0.87/月）。"
+    },
+    {
+      "source_id": "COST-DOMAIN",
+      "field": "credibility",
+      "text": "C 次级/量级参照"
+    },
+    {
+      "source_id": "COST-DOMAIN",
+      "field": "caveat",
+      "text": "零售价因注册商而异。"
+    },
+    {
+      "source_id": "COST-SES",
+      "field": "claim",
+      "text": "Amazon SES 按量计费，微型周报/账单邮件月成本通常极低。"
+    },
+    {
+      "source_id": "COST-SES",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "COST-SES",
+      "field": "caveat",
+      "text": "含出站、附件、专用 IP 等细则。"
+    },
+    {
+      "source_id": "DATA-CENSUS-ACS",
+      "field": "claim",
+      "text": "美国 Census Bureau American Community Survey（ACS）是全国人口、住房、收入、通勤等详细估计的官方持续调查，并发布 2024 等年度数据产品。"
+    },
+    {
+      "source_id": "DATA-CENSUS-ACS",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "DATA-CENSUS-ACS",
+      "field": "caveat",
+      "text": "ACS 为抽样估计，含误差区间；不可表述为精确普查计数。"
+    },
+    {
+      "source_id": "DATA-HOUSTON-OPENDATA",
+      "field": "claim",
+      "text": "City of Houston Open Data 门户发布包括建筑许可在内的公开数据集，可作为大休斯顿周边对照源。"
+    },
+    {
+      "source_id": "DATA-HOUSTON-OPENDATA",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "DATA-HOUSTON-OPENDATA",
+      "field": "caveat",
+      "text": "Deerbrook 在 Humble，不自动落入 Houston 市许可库。"
+    },
+    {
+      "source_id": "DATA-OSM",
+      "field": "claim",
+      "text": "OpenStreetMap 数据以 ODbL 开放许可提供，允许复制、分发与改编，但必须署名 OSM 贡献者，且衍生数据库需同源许可。"
+    },
+    {
+      "source_id": "DATA-OSM",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "DATA-OSM",
+      "field": "caveat",
+      "text": "贡献密度与更新频率因地而异；必须遵守署名与 share-alike；瓦片/API 有使用策略。"
+    },
+    {
+      "source_id": "DATA-PUBLIC-PERMITS",
+      "field": "claim",
+      "text": "Harris County 提供 ePermits 查询与 GIS FeatureServer 许可证图层（MaxRecordCount 量级 10,000/页），Houston 市另有独立开放数据门户；走廊许可信号需按市/县管辖拆分。"
+    },
+    {
+      "source_id": "DATA-PUBLIC-PERMITS",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "DATA-PUBLIC-PERMITS",
+      "field": "caveat",
+      "text": "Humble 等建制市可能另有许可系统；覆盖不全与字段质量需实测；量级为分页上限非年发放总数。"
+    },
+    {
+      "source_id": "MKT-RETAIL-ANALYTICS-EMR",
+      "field": "claim",
+      "text": "Expert Market Research 口径：北美零售分析市场 2025 年约 USD 1.68B。"
+    },
+    {
+      "source_id": "MKT-RETAIL-ANALYTICS-EMR",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "MKT-RETAIL-ANALYTICS-EMR",
+      "field": "caveat",
+      "text": "付费报告摘要页；定义与 Mordor 等转述可能同源或近似；仍非本产品 SOM。"
+    },
+    {
+      "source_id": "MKT-RETAIL-ANALYTICS-HPC",
+      "field": "claim",
+      "text": "Hyde Park Capital Summer 2025 行业洞察：美国零售分析软件市场 2025 年预期约 $2.9B，并以约 17.1% CAGR 增长至 2030 年约 $6.3B。"
+    },
+    {
+      "source_id": "MKT-RETAIL-ANALYTICS-HPC",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "MKT-RETAIL-ANALYTICS-HPC",
+      "field": "caveat",
+      "text": "投行行业简报，非监管统计；披露页声明非投资建议。"
+    },
+    {
+      "source_id": "MKT-RETAIL-ANALYTICS-IMARC",
+      "field": "claim",
+      "text": "IMARC 将全球零售分析市场置于约 USD 12.1B（2025），并预计 2034 达约 USD 46.3B（CAGR ~15.59%）；北美为领先区域。定义极宽，不可当作 CorridorSignal TAM。"
+    },
+    {
+      "source_id": "MKT-RETAIL-ANALYTICS-IMARC",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "MKT-RETAIL-ANALYTICS-IMARC",
+      "field": "caveat",
+      "text": "商业 syndicated 报告定义敏感；与北美/美国软件窄口径（约 $1.7–$2.9B）不可混用；非可服务市场。"
+    },
+    {
+      "source_id": "TREND-DEERBROOK-MALL",
+      "field": "claim",
+      "text": "种子词 deerbrook mall 可在 Google Trends 中作为兴趣指数查询；原稿 need.txt 标注搜索量约 2,000、trending、4h 窗——未被本项目独立复核，不得作精确需求或 TAM 输入。"
+    },
+    {
+      "source_id": "TREND-DEERBROOK-MALL",
+      "field": "credibility",
+      "text": "C 次级/量级参照"
+    },
+    {
+      "source_id": "TREND-DEERBROOK-MALL",
+      "field": "caveat",
+      "text": "Trends 为相对指数；need.txt「2000 searches」无 API 导出复核。"
+    },
+    {
+      "source_id": "MALL-DEERBROOK-GGP",
+      "field": "claim",
+      "text": "Brookfield/GGP 物业页列出 Deerbrook Mall：20131 Highway 59 N, Humble, Texas 77338；2-level enclosed；1.2+ million sq ft；110+ retailers；定位 Lake Houston 成长走廊。"
+    },
+    {
+      "source_id": "MALL-DEERBROOK-GGP",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "MALL-DEERBROOK-GGP",
+      "field": "caveat",
+      "text": "招商文案偏营销；客流断言不可直接采信为计量。"
+    },
+    {
+      "source_id": "MALL-DEERBROOK-SHOP",
+      "field": "claim",
+      "text": "商场消费者站点 shopdeerbrookmall.com 提供公开目录、活动与新闻，可作为公开信号源（非传感器）。"
+    },
+    {
+      "source_id": "MALL-DEERBROOK-SHOP",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "MALL-DEERBROOK-SHOP",
+      "field": "caveat",
+      "text": "遵守站点 ToS；不做整站镜像或登录后抓取。"
+    },
+    {
+      "source_id": "MALL-DEERBROOK-WIKI",
+      "field": "claim",
+      "text": "Deerbrook Mall 位于 Humble TX（I-69/US 59 与 FM 1960 交汇处），地址 20131 Eastex Freeway，约 1,200,000 sq ft，1984 开业，由 GGP（Brookfield Properties 子公司）持有/管理；官方站点 shopdeerbrookmall.com。"
+    },
+    {
+      "source_id": "MALL-DEERBROOK-WIKI",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "MALL-DEERBROOK-WIKI",
+      "field": "caveat",
+      "text": "Wikipedia 为二级综合；租户变动以业主/商场站为准。"
+    },
+    {
+      "source_id": "GEO-ATASCOCITA-DATAUSA",
+      "field": "claim",
+      "text": "Atascocita, TX（Census Place）2024 人口约 99,354（Data USA / ACS）；用户备忘 ~103,937 属同量级但应以可核验 ACS 切片为准。"
+    },
+    {
+      "source_id": "GEO-ATASCOCITA-DATAUSA",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "GEO-ATASCOCITA-DATAUSA",
+      "field": "caveat",
+      "text": "不同年份/产品（2020 普查 vs ACS 5-yr）数字不同；2020 普查 CDP 为 88,174。"
+    },
+    {
+      "source_id": "GEO-HUMBLE-CENSUS",
+      "field": "claim",
+      "text": "Humble city, TX 人口约 16,521（Census Reporter / Data USA，ACS 2024 5-year）。"
+    },
+    {
+      "source_id": "GEO-HUMBLE-CENSUS",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "GEO-HUMBLE-CENSUS",
+      "field": "caveat",
+      "text": "市界 ≠ Deerbrook 贸易区；QuickFacts 最新估计可能略有差异（约 16.5k）。"
+    },
+    {
+      "source_id": "GEO-LAKE-HOUSTON-POP",
+      "field": "claim",
+      "text": "Community Impact 报道：Lake Houston 覆盖区（Humble/Kingwood/Atascocita 相关六 ZIP）人口由 2019 年 285,668 增至 2024 年 320,106，约 +12.1%，数据来自 Census ACS。"
+    },
+    {
+      "source_id": "GEO-LAKE-HOUSTON-POP",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "GEO-LAKE-HOUSTON-POP",
+      "field": "caveat",
+      "text": "ZIP 组合为媒体覆盖定义，非正式行政边界；ACS 为估计。"
+    },
+    {
+      "source_id": "COMP-LOCAL-NEWSLETTER-PRICING",
+      "field": "claim",
+      "text": "Indie 付费简报与轻量 B2B 本地情报常见标价带约 $5–$50/月（Substack/Beehiiv 消费者向）与约 $29–$99/月（B2B 情报向）；CorridorSignal 目标 $19–$79 落在可观察 indie 带。"
+    },
+    {
+      "source_id": "COMP-LOCAL-NEWSLETTER-PRICING",
+      "field": "credibility",
+      "text": "C 次级/量级参照"
+    },
+    {
+      "source_id": "COMP-LOCAL-NEWSLETTER-PRICING",
+      "field": "caveat",
+      "text": "综合观察而非单一官方价目表；具体竞品结账价以实时页面为准。"
+    },
+    {
+      "source_id": "COMP-PLACER",
+      "field": "claim",
+      "text": "Placer.ai 是企业级位置情报/foot traffic 平台，面向零售、CRE、餐饮等，提供 Platform/API/Feeds；公开营销称 4000+ customers，销售驱动 demo——对 $2k 单人项目不可 addressable。"
+    },
+    {
+      "source_id": "COMP-PLACER",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "COMP-PLACER",
+      "field": "caveat",
+      "text": "不引用未公开的专有 ARR/估值；客户数与精度为厂商自称。"
+    },
+    {
+      "source_id": "COMP-SAFEGRAPH",
+      "field": "claim",
+      "text": "SafeGraph 提供大规模 POI/places 数据（营销口径 80M+ POIs 等），面向零售选址、软件嵌入与金融服务等企业场景。"
+    },
+    {
+      "source_id": "COMP-SAFEGRAPH",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "COMP-SAFEGRAPH",
+      "field": "caveat",
+      "text": "覆盖与质量指标为厂商营销；许可与价格不公开在首页。"
+    },
+    {
+      "source_id": "LAW-CCPA-PRIVACY",
+      "field": "claim",
+      "text": "加州 CCPA（经 CPRA 修订）赋予消费者知悉、删除、退出出售/分享个人信息等权利；不做设备追踪与 panel 售卖可显著降低暴露面，但仍需隐私政策与数据最小化。"
+    },
+    {
+      "source_id": "LAW-CCPA-PRIVACY",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "LAW-CCPA-PRIVACY",
+      "field": "caveat",
+      "text": "门槛与适用性取决于收入/数据规模等；其他州隐私法也可能适用。"
+    },
+    {
+      "source_id": "LAW-FTC-ADS",
+      "field": "claim",
+      "text": "FTC 要求互联网广告真实、不误导，且主张须有 substantiation；重大限制条件须清晰显著披露。"
+    },
+    {
+      "source_id": "LAW-FTC-ADS",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "LAW-FTC-ADS",
+      "field": "caveat",
+      "text": "各州消费者保护法另有细则。"
+    },
+    {
+      "source_id": "LAW-NO-INVESTMENT-ADVICE",
+      "field": "claim",
+      "text": "美国投资顾问法语境下，以补偿方式就证券价值或买卖适宜性提供建议/分析报告可能落入 investment adviser 定义；CorridorSignal 必须保持非投资建议的公共信息产品定位。"
+    },
+    {
+      "source_id": "LAW-NO-INVESTMENT-ADVICE",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "LAW-NO-INVESTMENT-ADVICE",
+      "field": "caveat",
+      "text": "出版商等例外情形复杂；本备忘不构成法律意见，上线前需律师审。"
+    },
+    {
+      "source_id": "EXIT-ACQUIRE-3.7X",
+      "field": "claim",
+      "text": "盈利小型 SaaS 常按年净利润倍数交易，低净利区间平均约 3–4x 量级。"
+    },
+    {
+      "source_id": "EXIT-ACQUIRE-3.7X",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "EXIT-ACQUIRE-3.7X",
+      "field": "caveat",
+      "text": "成交样本自选择。"
+    },
+    {
+      "source_id": "EXIT-EF-FUNNEL",
+      "field": "claim",
+      "text": "挂牌到成交存在漏斗，可售≠已售。"
+    },
+    {
+      "source_id": "EXIT-EF-FUNNEL",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "EXIT-EF-FUNNEL",
+      "field": "caveat",
+      "text": "漏斗比率随市场冷热变化。"
+    },
+    {
+      "source_id": "EXIT-EF-MULTIPLE",
+      "field": "claim",
+      "text": "小型线上生意成交倍数存在压缩趋势。"
+    },
+    {
+      "source_id": "EXIT-EF-MULTIPLE",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "EXIT-EF-MULTIPLE",
+      "field": "caveat",
+      "text": "年份与品类差异大。"
+    },
+    {
+      "source_id": "SEO-AHREFS-ABSOLUTE",
+      "field": "claim",
+      "text": "信息型关键词首位点击率在 AI 摘要时代显著下滑。"
+    },
+    {
+      "source_id": "SEO-AHREFS-ABSOLUTE",
+      "field": "credibility",
+      "text": "B 行业/厂商可查"
+    },
+    {
+      "source_id": "SEO-AHREFS-ABSOLUTE",
+      "field": "caveat",
+      "text": "厂商研究；用于量级而非精确点值。"
+    },
+    {
+      "source_id": "SEO-PEW",
+      "field": "claim",
+      "text": "出现 AI 摘要时用户点击传统搜索结果的比例显著下降。"
+    },
+    {
+      "source_id": "SEO-PEW",
+      "field": "credibility",
+      "text": "A 一手权威"
+    },
+    {
+      "source_id": "SEO-PEW",
+      "field": "caveat",
+      "text": "具体百分比以最新 Pew 报告为准。"
+    },
+    {
+      "source_id": "NEED-TXT-REJECT-SENSORS",
+      "field": "claim",
+      "text": "原稿 need.txt 主张传感器抓取商场人流与投资建议路径；本 BP 重建明确否决该路径，改采公开信号周报 CorridorSignal。"
+    },
+    {
+      "source_id": "NEED-TXT-REJECT-SENSORS",
+      "field": "credibility",
+      "text": "C 次级/量级参照"
+    },
+    {
+      "source_id": "NEED-TXT-REJECT-SENSORS",
+      "field": "caveat",
+      "text": "内部文件；其中市场规模与 ROI 数字多数不可采信。"
+    }
+  ]
+}

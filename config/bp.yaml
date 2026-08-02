@@ -1,0 +1,190 @@
+# 第一名机会的精益商业计划：结构性事实与政策参数。
+# 可推导数字一律由 scripts/bp_plan.py 计算。
+
+identity:
+  codename: "CorridorSignal"
+  codename_note: >
+    工作代号，非最终商标。正式采用前须做 USPTO 商标检索与域名核查。
+    本报告不对可注册性作任何主张。
+  one_liner: >
+    面向 Lake Houston / Deerbrook 走廊的独立零售与餐饮业主、小型经纪与本地研究者：
+    每周自动聚合 Census/许可/新闻/公开目录与 OSM 差分等合法公开信号，
+    生成带来源链接的结构化简报与只读 API——披露可核对事实，不作投资建议或销售预测保证。
+  scope_boundary: >
+    只做「公开信号聚合 + 结构化周报 + API 导出」。明确不做：
+    mall 传感器/设备轨迹、投资建议或买卖推荐、与 Brookfield/GGP 官方合作背书、
+    未授权大规模抓取作为唯一数据源、付费广告烧钱冷启动、
+    「保证客流/销售额提升」类承诺。这条边界是把虚假广告与隐私风险挡在门外的结构设计。
+
+differentiation:
+  core: "窄走廊公开信号结构化订阅，而不是又一个企业级人流面板或投顾报告"
+  why_platforms_wont: >
+    Placer/SafeGraph 优化企业席位与面板合同，不屑于 $39/月本地微买方；
+    本地报纸优化广告版面，不提供可机读 API 与许可差分；
+    Facebook 群组信息密度高但不可检索、不可归档计费。
+    小工具可以把判断权交回客户，只承诺「来源可核、更新准时、一键退款」。
+  moat_honest_assessment: >
+    这不是护城河。真实保护来自：(1) 走廊模板与源健康监控的琐碎工程；
+    (2) 历史周报归档；(3) 多走廊复制时的运营诀窍。
+    任何「强护城河」表述都不诚实。免费社区新闻持续压低纯信息层 WTP。
+  beachhead_logic: >
+    滩头选「Deerbrook / FM 1960 / Lake Houston 走廊的独立零售·餐饮业主与小型经纪」，
+    先做好一条走廊的样报与付费闭环，再产品化走廊模板。不做「监控全美所有 mall」。
+  evidence_beachhead: "GEO-LAKE-HOUSTON-POP / MALL-DEERBROOK-GGP / COMP-LOCAL-NEWSLETTER-PRICING"
+  determinism_rule: >
+    许可号、日期、地址、来源 URL 一律确定性展示，绝不交给语言模型「润色成更严重/更轻微」。
+    模型只负责摘要句与 FAQ；涉及事实字段的句子必须来自模板。
+
+architecture:
+  principle: >
+    「无人公司」= 稳态运营不需要人介入。源失效时默认「标记数据陈旧 + 降级章节」，
+    而不是继续发出可能误导的确定性断言。
+  layers:
+    - layer: "承载与调度"
+      choice: "Cloudflare Workers + D1/KV + Queues + Cron"
+      zero_human_mechanism: "Cron 拉取公开源；失败则标记源过期并在周报中降级该章节。"
+      evidence: "COST-CF-WORKERS"
+    - layer: "信号接入"
+      choice: "Census/ACS 引用、县市公开许可、新闻 RSS、mall 官方新闻、OSM 差分；每源独立健康分"
+      zero_human_mechanism: "单源失败自动降级为「信号不完整」而非伪造趋势。"
+      evidence: "DATA-CENSUS-ACS / DATA-PUBLIC-PERMITS / DATA-OSM / MALL-DEERBROOK-SHOP"
+    - layer: "交付层"
+      choice: "邮件周报 + 只读 JSON API + 公开样报页"
+      zero_human_mechanism: "模板渲染；生成失败回退纯条目列表。"
+    - layer: "计费"
+      choice: "Merchant of Record（Lemon Squeezy / Paddle）"
+      zero_human_mechanism: "销售税主体外置；一键取消与退款策略预置。"
+      evidence: "BILL-LS / BILL-PADDLE"
+    - layer: "语言生成"
+      choice: "低价模型 + 强制模板骨架"
+      zero_human_mechanism: "事实字段不经模型改写；生成失败回退纯模板。"
+    - layer: "客服"
+      choice: "文档 + 自动回复 + 无条件当月退款"
+      zero_human_mechanism: "用有界现金换无界时间。"
+      honest_caveat: "复杂数据争议会转化为流失；已计入流失区间。"
+    - layer: "可观测性"
+      choice: "Sentry + PostHog 免费档 + 每日自检邮件"
+      zero_human_mechanism: "源失败率超阈则自动收紧「实时」表述并暂停相关章节。"
+
+gtm:
+  honest_framing: >
+    分发是最大风险。不写多渠道并行，只写可执行的优先级与失效条件。
+    明确拒绝原稿式 Google Ads 烧钱冷启动。
+  channels:
+    - name: "本地长尾 SEO（deerbrook mall、lake houston retail、humble tx shopping）"
+      role: "主渠道"
+      why: "意图明确的本地词；公开样报页本身是产品表面。"
+      failure_condition: "AI 摘要与本地新闻站导致点击归零；模型已用低压 SEO 区间表达。"
+      evidence: "SEO-PEW / SEO-AHREFS-ABSOLUTE / TREND-DEERBROOK-MALL"
+    - name: "免费公开样报 + 可嵌入摘要卡片"
+      role: "获客钩子"
+      why: "无登录可用的公共页，转化到完整周报订阅。"
+      failure_condition: "样报被抄走且无回链。"
+    - name: "前 20 个用户的社区触达（本地 Reddit/Facebook 群组）"
+      role: "冷启动例外"
+      why: "有限手工触达，用于验证文案、源覆盖与漏斗。"
+      honest_caveat: "这是对零人工的显式例外，工时计入增长预算。"
+    - name: "第二走廊模板复制（二期）"
+      role: "第二阶段"
+      why: "在自助漏斗验证后再扩走廊，避免一上来维护过载。"
+      failure_condition: "M2 未达付费门槛则永不启动。"
+
+milestones:
+  rationale_source: "risk_metrics.time_kelly"
+  rationale: >
+    90 天判定点对齐时间 Kelly 纪律：可操作近似，而非数学最优的精确月数。
+  gates:
+    - id: "M1"
+      day: 30
+      name: "可收费版本上线"
+      criteria:
+        - "至少 4 类公开源管道跑通，公开样报页可索引"
+        - "客户可自助订阅并一键取消；MoR webhook 一致"
+        - "所有页面含来源披露与「非投资建议」声明模板"
+      falsifiable_by: "任一条未达成即未通过"
+    - id: "M2"
+      day: 60
+      name: "漏斗与维护实测"
+      criteria:
+        - "≥20 个注册用户或 ≥5 个付费用户"
+        - "实测每客户维护工时，替换 0.25h 假设"
+        - "实测访客→试用转化与源失败率"
+      falsifiable_by: "维护工时显著高于假设则整体下修产能并重算"
+    - id: "M3"
+      day: 90
+      name: "去留判定"
+      criteria:
+        - "MRR 达到放弃阈值中位设定以上"
+        - "至少一个付费用户完成第二个月续费"
+        - "维护工时未超预算；无虚假背书或投顾措辞事故"
+      falsifiable_by: "未达成则执行关停协议，不延长观察期"
+  stop_discipline: >
+    口头承诺的流量、「再投点广告就会起量」、沉没成本论证，均不构成继续理由。
+
+exit_paths:
+  - id: "sale"
+    name: "出售"
+    trigger: "年化净利润达可挂牌门槛且不愿继续维护"
+    mechanism: "按利润倍数在 Acquire.com 等挂牌；挂牌≠成交。"
+    evidence: "EXIT-ACQUIRE-3.7X / EXIT-EF-FUNNEL"
+  - id: "steady"
+    name: "维持现金流"
+    trigger: "接近工时天花板且维护稳定"
+    mechanism: "停止新走廊扩展，只做核心源与计费维护。"
+  - id: "winddown"
+    name: "有序关停"
+    trigger: "90 天未通过或维护失控"
+    mechanism: "提前通知、按比例退款、导出归档、下线管道。"
+  - id: "handover"
+    name: "开源管道与模板"
+    trigger: "无法出售但仍有用户"
+    mechanism: "开放源拉取脚本与周报模板，便于自托管。"
+
+risks:
+  - id: "R1"
+    risk: "免费社区新闻与 Facebook 群组足够好，付费转化失败"
+    severity: "高"
+    likelihood: "高"
+    early_warning: "试用多、付费少；取消率高"
+    hedge: "只卖结构化归档与 API，不卖「又能看本地消息」"
+    evidence: "COMP-LOCAL-NEWSLETTER-PRICING"
+  - id: "R2"
+    risk: "公开源格式突变或反爬导致管道中断"
+    severity: "高"
+    likelihood: "中"
+    early_warning: "源失败率上升；周报缺章增多"
+    hedge: "多源冗余；默认降级；可一键退款"
+    evidence: "DATA-PUBLIC-PERMITS / DATA-OSM"
+  - id: "R3"
+    risk: "产品文案滑向「投资建议/保证客流提升/官方合作」"
+    severity: "极高"
+    likelihood: "中（若失控）"
+    early_warning: "营销页出现 guarantee/投资推荐/官方授权无限定用语"
+    hedge: "合规字段模板化；发布前禁止词表自动扫描"
+    evidence: "LAW-NO-INVESTMENT-ADVICE / LAW-FTC-ADS"
+  - id: "R4"
+    risk: "AI 搜索摘要吞掉本地 SEO"
+    severity: "高"
+    likelihood: "高"
+    early_warning: "展示稳定、点击下滑"
+    hedge: "可嵌入样报与交互式归档；模型已低压流量"
+    evidence: "SEO-PEW / SEO-AHREFS-ABSOLUTE"
+  - id: "R5"
+    risk: "无重大许可/开业新闻月份结构性高流失"
+    severity: "高"
+    likelihood: "高"
+    early_warning: "首月后续费率低于模型悲观分位"
+    hedge: "月度回顾与目录差分；年付折扣；否则承认 LTV 更短并降获客工时"
+  - id: "R6"
+    risk: "创始人单点失效"
+    severity: "高"
+    likelihood: "中"
+    early_warning: "连续两周无法投入"
+    hedge: "关停脚本预置；向用户披露单人运营"
+  - id: "R7"
+    risk: "被误认为 Placer 替代品而招致期望落差"
+    severity: "中"
+    likelihood: "中"
+    early_warning: "退款理由集中于「没有人流热力图」"
+    hedge: "首页明确「公开信号，非位置面板」；样报即边界"
+    evidence: "COMP-PLACER / NEED-TXT-REJECT-SENSORS"

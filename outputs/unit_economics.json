@@ -1,0 +1,249 @@
+{
+  "_meta": {
+    "artifact": "unit_economics",
+    "generated_by": "scripts/unit_economics.py",
+    "as_of": "2026-08-02",
+    "generated_on": "2026-08-02",
+    "seed": 20260802
+  },
+  "pricing": {
+    "monthly_price_usd": 39.0,
+    "annual_plan_share": 0.25,
+    "annual_discount": 0.2,
+    "annual_churn_reduction": 0.3,
+    "source": "COMP-LOCAL-NEWSLETTER-PRICING / 政策参数",
+    "note": "本地情报/付费简报常见 $19–$79/月；B2B 轻量情报 $29–$99。 取 $39/月：高于纯消费者 newsletter，低于企业 location intelligence， 落在可辩护 SMB 情报带。禁止沿用原稿 ARPU=$300（无竞品锚点）。\n"
+  },
+  "cost_stack": {
+    "fixed_breakdown_usd": {
+      "cloudflare_workers_paid": 5.0,
+      "domain_com_at_cost": 0.87,
+      "crawl_egress_storage": 4.0,
+      "platform_base_tier": 0.0
+    },
+    "fixed_total_usd": 9.87,
+    "declared_fixed_monthly_usd": 9.87,
+    "mor_percent": 0.05,
+    "mor_fixed_usd": 0.5,
+    "llm_usd_per_customer_month": 0.4,
+    "email_usd_per_customer_month": 0.05,
+    "platform_tiers": [
+      {
+        "name": "Bootstrap",
+        "max_connections": 10000,
+        "monthly_aud": 0.0,
+        "monthly_usd": 0.0,
+        "requires_certification": false,
+        "app_store_listing": false
+      }
+    ]
+  },
+  "scenarios": {
+    "base": {
+      "scenario": "base",
+      "inputs": {
+        "monthly_visitors": 700.0,
+        "visitor_to_trial": 0.015,
+        "trial_to_paid": 0.07,
+        "monthly_churn": 0.065,
+        "seo_visitors_per_content_unit": 8.0
+      },
+      "per_customer": {
+        "list_price_usd": 39.0,
+        "effective_price_usd": 37.05,
+        "billing_cost_usd": 2.2379166666666666,
+        "llm_cost_usd": 0.4,
+        "variable_cost_usd": 2.6879166666666663,
+        "contribution_usd": 34.36208333333333,
+        "contribution_margin": 0.9274516419253261,
+        "expected_lifetime_months": 15.384615384615383,
+        "ltv_usd": 528.6474358974358
+      },
+      "acquisition_in_hours": {
+        "content_decay_monthly": 0.0275,
+        "content_annuity_months": 29.539559560803173,
+        "visitors_per_content_hour_monthly": 3.2,
+        "hours_to_sustain_one_customer_per_month": 297.6190476190476,
+        "visitors_per_content_hour_lifetime": 94.52659059457017,
+        "customers_per_content_hour_lifetime": 0.09925292012429868,
+        "hours_per_customer": 10.075270316960522,
+        "cac_time_valued_usd": 403.01081267842085,
+        "ltv_to_cac_time": 1.3117450432260875,
+        "payback_months_on_time_cac": 11.728357933626091,
+        "breakeven_shadow_hourly_usd": 52.469801729043496,
+        "niche_topic_capacity": 60.0,
+        "marginal_productivity_at_capacity": 0.25,
+        "hours_per_customer_at_capacity": 40.301081267842086,
+        "ltv_to_cac_time_at_capacity": 0.3279362608065219
+      },
+      "capacity_ceiling": {
+        "hours_per_month_total": 86.66666666666666,
+        "maintenance_cap_share": 0.5,
+        "maintenance_hours_budget": 43.33333333333333,
+        "maintenance_hours_base": 4.0,
+        "maintenance_hours_per_customer": 0.25,
+        "max_customers_one_person": 157.33333333333331,
+        "ceiling_mrr_usd": 5829.199999999999,
+        "ceiling_annual_profit_usd": 64757.17333333332,
+        "platform_fee_at_ceiling_usd": 0.0,
+        "no_certification_customer_cap": 10000.0,
+        "no_certification_mrr_cap_usd": 370500.0,
+        "first_binding_constraint": "单人维护工时"
+      },
+      "thresholds": {
+        "breakeven_customers": 0.2872352035310238,
+        "fixed_monthly_usd": 9.87,
+        "runway_months_at_zero_revenue": 202.6342451874367
+      },
+      "steady_state": {
+        "monthly_new_customers": 0.7350000000000001,
+        "steady_state_customers": 11.307692307692308,
+        "steady_state_mrr_usd": 418.95,
+        "steady_state_monthly_profit_usd": 378.6858653846154
+      }
+    },
+    "optimistic": {
+      "scenario": "optimistic",
+      "inputs": {
+        "monthly_visitors": 2000.0,
+        "visitor_to_trial": 0.028,
+        "trial_to_paid": 0.12,
+        "monthly_churn": 0.04,
+        "seo_visitors_per_content_unit": 22.0
+      },
+      "per_customer": {
+        "list_price_usd": 39.0,
+        "effective_price_usd": 37.05,
+        "billing_cost_usd": 2.2379166666666666,
+        "llm_cost_usd": 0.4,
+        "variable_cost_usd": 2.6879166666666663,
+        "contribution_usd": 34.36208333333333,
+        "contribution_margin": 0.9274516419253261,
+        "expected_lifetime_months": 25.0,
+        "ltv_usd": 859.0520833333333
+      },
+      "acquisition_in_hours": {
+        "content_decay_monthly": 0.0275,
+        "content_annuity_months": 29.539559560803173,
+        "visitors_per_content_hour_monthly": 8.8,
+        "hours_to_sustain_one_customer_per_month": 33.82034632034632,
+        "visitors_per_content_hour_lifetime": 259.9481241350679,
+        "customers_per_content_hour_lifetime": 0.8734256970938282,
+        "hours_per_customer": 1.1449170814727867,
+        "cac_time_valued_usd": 45.79668325891147,
+        "ltv_to_cac_time": 18.757954118133046,
+        "payback_months_on_time_cac": 1.3327679470029652,
+        "breakeven_shadow_hourly_usd": 750.3181647253219,
+        "niche_topic_capacity": 60.0,
+        "marginal_productivity_at_capacity": 0.25,
+        "hours_per_customer_at_capacity": 4.579668325891147,
+        "ltv_to_cac_time_at_capacity": 4.689488529533262
+      },
+      "capacity_ceiling": {
+        "hours_per_month_total": 86.66666666666666,
+        "maintenance_cap_share": 0.5,
+        "maintenance_hours_budget": 43.33333333333333,
+        "maintenance_hours_base": 4.0,
+        "maintenance_hours_per_customer": 0.25,
+        "max_customers_one_person": 157.33333333333331,
+        "ceiling_mrr_usd": 5829.199999999999,
+        "ceiling_annual_profit_usd": 64757.17333333332,
+        "platform_fee_at_ceiling_usd": 0.0,
+        "no_certification_customer_cap": 10000.0,
+        "no_certification_mrr_cap_usd": 370500.0,
+        "first_binding_constraint": "单人维护工时"
+      },
+      "thresholds": {
+        "breakeven_customers": 0.2872352035310238,
+        "fixed_monthly_usd": 9.87,
+        "runway_months_at_zero_revenue": 202.6342451874367
+      },
+      "steady_state": {
+        "monthly_new_customers": 6.72,
+        "steady_state_customers": 168.0,
+        "steady_state_mrr_usd": 6224.4,
+        "steady_state_monthly_profit_usd": 5762.96
+      }
+    },
+    "pessimistic": {
+      "scenario": "pessimistic",
+      "inputs": {
+        "monthly_visitors": 200.0,
+        "visitor_to_trial": 0.006,
+        "trial_to_paid": 0.03,
+        "monthly_churn": 0.1,
+        "seo_visitors_per_content_unit": 2.0
+      },
+      "per_customer": {
+        "list_price_usd": 39.0,
+        "effective_price_usd": 37.05,
+        "billing_cost_usd": 2.2379166666666666,
+        "llm_cost_usd": 0.4,
+        "variable_cost_usd": 2.6879166666666663,
+        "contribution_usd": 34.36208333333333,
+        "contribution_margin": 0.9274516419253261,
+        "expected_lifetime_months": 10.0,
+        "ltv_usd": 343.6208333333333
+      },
+      "acquisition_in_hours": {
+        "content_decay_monthly": 0.0275,
+        "content_annuity_months": 29.539559560803173,
+        "visitors_per_content_hour_monthly": 0.8,
+        "hours_to_sustain_one_customer_per_month": 6944.444444444444,
+        "visitors_per_content_hour_lifetime": 23.63164764864254,
+        "customers_per_content_hour_lifetime": 0.0042536965767556575,
+        "hours_per_customer": 235.08964072907884,
+        "cac_time_valued_usd": 9403.585629163153,
+        "ltv_to_cac_time": 0.036541469061298154,
+        "payback_months_on_time_cac": 273.6616851179421,
+        "breakeven_shadow_hourly_usd": 1.461658762451926,
+        "niche_topic_capacity": 60.0,
+        "marginal_productivity_at_capacity": 0.25,
+        "hours_per_customer_at_capacity": 940.3585629163153,
+        "ltv_to_cac_time_at_capacity": 0.009135367265324539
+      },
+      "capacity_ceiling": {
+        "hours_per_month_total": 86.66666666666666,
+        "maintenance_cap_share": 0.5,
+        "maintenance_hours_budget": 43.33333333333333,
+        "maintenance_hours_base": 4.0,
+        "maintenance_hours_per_customer": 0.25,
+        "max_customers_one_person": 157.33333333333331,
+        "ceiling_mrr_usd": 5829.199999999999,
+        "ceiling_annual_profit_usd": 64757.17333333332,
+        "platform_fee_at_ceiling_usd": 0.0,
+        "no_certification_customer_cap": 10000.0,
+        "no_certification_mrr_cap_usd": 370500.0,
+        "first_binding_constraint": "单人维护工时"
+      },
+      "thresholds": {
+        "breakeven_customers": 0.2872352035310238,
+        "fixed_monthly_usd": 9.87,
+        "runway_months_at_zero_revenue": 202.6342451874367
+      },
+      "steady_state": {
+        "monthly_new_customers": 0.036,
+        "steady_state_customers": 0.35999999999999993,
+        "steady_state_mrr_usd": 13.337999999999996,
+        "steady_state_monthly_profit_usd": 2.5003499999999974
+      }
+    }
+  },
+  "headline": {
+    "contribution_margin_base": 0.9274516419253261,
+    "ltv_base_usd": 528.6474358974358,
+    "hours_per_customer_base": 10.075270316960522,
+    "ltv_to_cac_time_base": 1.3117450432260875,
+    "breakeven_shadow_hourly_usd": 52.469801729043496,
+    "cac_time_valued_usd_base": 403.01081267842085,
+    "ltv_to_cac_time_at_capacity": 0.3279362608065219,
+    "max_customers_one_person": 157.33333333333331,
+    "ceiling_mrr_usd": 5829.199999999999,
+    "no_certification_customer_cap": 10000.0,
+    "no_certification_mrr_cap_usd": 370500.0,
+    "first_binding_constraint": "单人维护工时",
+    "breakeven_customers": 0.2872352035310238,
+    "runway_months": 202.6342451874367
+  },
+  "binding_constraint": "双重天花板，按先后顺序绑定。第一，现金不是约束：月固定成本栈仅 $9.87，$2,000 可支撑 203 个月，而只需 0.29 个付费客户即可覆盖——即极少付费客户即可使项目现金流转正。第二，真正绑定的是单人维护工时与 SEO 选题容量：维护占用上限反解出一个人最多服务 157 个客户，对应 MRR 约 $5,829；平台连接数上限被有意设得极高，不再是冷启动瓶颈。最先绑定的约束类型：单人维护工时。"
+}

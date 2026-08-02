@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="706.291719pt" height="211.014322pt" viewBox="0 0 706.291719 211.014322" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-08-02T23:25:43.903115</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 211.014322 
+L 706.291719 211.014322 
+L 706.291719 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 304.351719 178.3669 
+L 700.531719 178.3669 
+L 700.531719 25.3525 
+L 304.351719 25.3525 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 304.351719 178.3669 
+L 304.351719 25.3525 
+" clip-path="url(#pa8a84c904a)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="304.351719" y="189.061275" transform="rotate(-0 304.351719 189.061275)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 379.102662 178.3669 
+L 379.102662 25.3525 
+" clip-path="url(#pa8a84c904a)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="379.102662" y="189.061275" transform="rotate(-0 379.102662 189.061275)">2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 453.853606 178.3669 
+L 453.853606 25.3525 
+" clip-path="url(#pa8a84c904a)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="453.853606" y="189.061275" transform="rotate(-0 453.853606 189.061275)">4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 528.604549 178.3669 
+L 528.604549 25.3525 
+" clip-path="url(#pa8a84c904a)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="528.604549" y="189.061275" transform="rotate(-0 528.604549 189.061275)">6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 603.355492 178.3669 
+L 603.355492 25.3525 
+" clip-path="url(#pa8a84c904a)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="603.355492" y="189.061275" transform="rotate(-0 603.355492 189.061275)">8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 678.106436 178.3669 
+L 678.106436 25.3525 
+" clip-path="url(#pa8a84c904a)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="678.106436" y="189.061275" transform="rotate(-0 678.106436 189.061275)">10</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="502.441719" y="202.892681" transform="rotate(-0 502.441719 202.892681)">加权总分（0–10）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="300.851719" y="158.550017" transform="rotate(-0 300.851719 158.550017)">多走廊公开信号模板 SaaS（第二期形态前置）</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="300.851719" y="105.456887" transform="rotate(-0 300.851719 105.456887)">Deerbrook 公开目录差分邮件简报</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="300.851719" y="52.517039" transform="rotate(-0 300.851719 52.517039)">Lake Houston / Deerbrook 走廊公开信号周报与 API（CorridorSignal）</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 304.351719 171.4117 
+L 337.989643 171.4117 
+L 337.989643 138.49396 
+L 304.351719 138.49396 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #0071e3"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 304.351719 118.31857 
+L 332.383323 118.31857 
+L 332.383323 85.40083 
+L 304.351719 85.40083 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #0071e3"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 304.351719 65.22544 
+L 343.595964 65.22544 
+L 343.595964 32.3077 
+L 304.351719 32.3077 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #0071e3"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 337.989643 171.4117 
+L 371.627568 171.4117 
+L 371.627568 138.49396 
+L 337.989643 138.49396 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #ff9f0a"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 332.383323 118.31857 
+L 354.808606 118.31857 
+L 354.808606 85.40083 
+L 332.383323 85.40083 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #ff9f0a"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 343.595964 65.22544 
+L 377.233889 65.22544 
+L 377.233889 32.3077 
+L 343.595964 32.3077 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #ff9f0a"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 371.627568 171.4117 
+L 416.478134 171.4117 
+L 416.478134 138.49396 
+L 371.627568 138.49396 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #30b0c7"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 354.808606 118.31857 
+L 405.265492 118.31857 
+L 405.265492 85.40083 
+L 354.808606 85.40083 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #30b0c7"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 377.233889 65.22544 
+L 427.690775 65.22544 
+L 427.690775 32.3077 
+L 377.233889 32.3077 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #30b0c7"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 416.478134 171.4117 
+L 455.722379 171.4117 
+L 455.722379 138.49396 
+L 416.478134 138.49396 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #5e5ce6"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 405.265492 118.31857 
+L 455.722379 118.31857 
+L 455.722379 85.40083 
+L 405.265492 85.40083 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #5e5ce6"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 427.690775 65.22544 
+L 478.147662 65.22544 
+L 478.147662 32.3077 
+L 427.690775 32.3077 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #5e5ce6"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 455.722379 171.4117 
+L 475.157624 171.4117 
+L 475.157624 138.49396 
+L 455.722379 138.49396 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #34c759"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 455.722379 118.31857 
+L 470.298813 118.31857 
+L 470.298813 85.40083 
+L 455.722379 85.40083 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #34c759"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 478.147662 65.22544 
+L 497.582907 65.22544 
+L 497.582907 32.3077 
+L 478.147662 32.3077 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #34c759"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 475.157624 171.4117 
+L 497.582907 171.4117 
+L 497.582907 138.49396 
+L 475.157624 138.49396 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #ff375f"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 470.298813 118.31857 
+L 510.664323 118.31857 
+L 510.664323 85.40083 
+L 470.298813 85.40083 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #ff375f"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 497.582907 65.22544 
+L 533.46336 65.22544 
+L 533.46336 32.3077 
+L 497.582907 32.3077 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #ff375f"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 497.582907 171.4117 
+L 523.745738 171.4117 
+L 523.745738 138.49396 
+L 497.582907 138.49396 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #8e8e93"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 510.664323 118.31857 
+L 525.614511 118.31857 
+L 525.614511 85.40083 
+L 510.664323 85.40083 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #8e8e93"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 533.46336 65.22544 
+L 555.888643 65.22544 
+L 555.888643 32.3077 
+L 533.46336 32.3077 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #8e8e93"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 523.745738 171.4117 
+L 534.958379 171.4117 
+L 534.958379 138.49396 
+L 523.745738 138.49396 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #0071e3"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 525.614511 118.31857 
+L 534.958379 118.31857 
+L 534.958379 85.40083 
+L 525.614511 85.40083 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #0071e3"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 555.888643 65.22544 
+L 568.970058 65.22544 
+L 568.970058 32.3077 
+L 555.888643 32.3077 
+z
+" clip-path="url(#pa8a84c904a)" style="fill: #0071e3"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 304.351719 178.3669 
+L 304.351719 25.3525 
+" style="fill: none; stroke: #e5e5ea; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 304.351719 178.3669 
+L 700.531719 178.3669 
+" style="fill: none; stroke: #e5e5ea; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 600; font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1d1f" x="537.948417" y="157.29365" transform="rotate(-0 537.948417 157.29365)">6.17</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 600; font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1d1f" x="537.948417" y="104.20052" transform="rotate(-0 537.948417 104.20052)">6.17</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 600; font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1d1f" x="571.960096" y="51.107391" transform="rotate(-0 571.960096 51.107391)">7.08</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1d1f" x="304.351719" y="15.3525" transform="rotate(-0 304.351719 15.3525)">通过合规红线筛查后的候选加权评分（按维度贡献拆解）</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_29">
+     <path d="M 460.789531 134.92315 
+L 475.789531 134.92315 
+L 475.789531 129.67315 
+L 460.789531 129.67315 
+z
+" style="fill: #0071e3"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="481.789531" y="134.92315" transform="rotate(-0 481.789531 134.92315)">需求可验证性 (15)</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 460.789531 146.532916 
+L 475.789531 146.532916 
+L 475.789531 141.282916 
+L 460.789531 141.282916 
+z
+" style="fill: #ff9f0a"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="481.789531" y="146.532916" transform="rotate(-0 481.789531 146.532916)">付费意愿与客单价 (15)</text>
+    </g>
+    <g id="patch_31">
+     <path d="M 460.789531 158.142681 
+L 475.789531 158.142681 
+L 475.789531 152.892681 
+L 460.789531 152.892681 
+z
+" style="fill: #30b0c7"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="481.789531" y="158.142681" transform="rotate(-0 481.789531 158.142681)">合规安全度 (15)</text>
+    </g>
+    <g id="patch_32">
+     <path d="M 460.789531 169.752447 
+L 475.789531 169.752447 
+L 475.789531 164.502447 
+L 460.789531 164.502447 
+z
+" style="fill: #5e5ce6"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="481.789531" y="169.752447" transform="rotate(-0 481.789531 169.752447)">零人工可自动化度 (15)</text>
+    </g>
+    <g id="patch_33">
+     <path d="M 572.816094 134.92315 
+L 587.816094 134.92315 
+L 587.816094 129.67315 
+L 572.816094 129.67315 
+z
+" style="fill: #34c759"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="593.816094" y="134.92315" transform="rotate(-0 593.816094 134.92315)">分发渠道自带流量 (13)</text>
+    </g>
+    <g id="patch_34">
+     <path d="M 572.816094 146.532916 
+L 587.816094 146.532916 
+L 587.816094 141.282916 
+L 572.816094 141.282916 
+z
+" style="fill: #ff375f"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="593.816094" y="146.532916" transform="rotate(-0 593.816094 146.532916)">单人 20 小时/周可交付性 (12)</text>
+    </g>
+    <g id="patch_35">
+     <path d="M 572.816094 158.142681 
+L 587.816094 158.142681 
+L 587.816094 152.892681 
+L 572.816094 152.892681 
+z
+" style="fill: #8e8e93"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="593.816094" y="158.142681" transform="rotate(-0 593.816094 158.142681)">留存与护城河 (10)</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 572.816094 169.752447 
+L 587.816094 169.752447 
+L 587.816094 164.502447 
+L 572.816094 164.502447 
+z
+" style="fill: #0071e3"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="593.816094" y="169.752447" transform="rotate(-0 593.816094 169.752447)">竞争空隙 (5)</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa8a84c904a">
+   <rect x="304.351719" y="25.3525" width="396.18" height="153.0144"/>
+  </clipPath>
+ </defs>
+</svg>

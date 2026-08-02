@@ -1,0 +1,382 @@
+# 候选机会池 — 种子词 deerbrook mall
+#
+# 覆盖：原稿传感器洞察、Placer 轻量克隆、AI 营销代理、动线咨询、公开信号周报。
+# 刻意保留将被闸门淘汰的候选，使淘汰过程本身成为结论。
+
+meta:
+  as_of: "2026-08-02"
+  seed_keyword: "deerbrook mall"
+  note: >
+    候选池目标不是穷举，而是让「第一名」经过真正不同类型竞争者的检验，
+    并让原稿「传感器 + 投顾向报告 + Ads」模式的淘汰过程本身成为结论。
+
+candidates:
+  - id: corridor-public-signal
+    branch: "公开信号情报"
+    name: "Lake Houston / Deerbrook 走廊公开信号周报与 API（CorridorSignal）"
+    one_liner: "只聚合 Census/许可/新闻/公开目录/OSM 差分等合法公开源，自动生成可核对来源的周报与 API——不做投资建议、不碰传感器与设备轨迹。"
+    gates:
+      G1:
+        verdict: pass
+        reason: >
+          仅使用政府公开数据、公开新闻 RSS、mall 官方新闻与 OSM 等公开图层；
+          产品声明为信息工具非投顾；不做收益保证；不宣称与 Brookfield 官方合作。
+        evidence: [DATA-CENSUS-ACS, DATA-PUBLIC-PERMITS, LAW-NO-INVESTMENT-ADVICE, LAW-FTC-ADS, MALL-DEERBROOK-GGP]
+      G2:
+        verdict: pass
+        reason: "ingest、模板生成、MoR 计费、邮件/API 交付、AI FAQ 与退款规则可全自动；争议以退款兜底。"
+      G3:
+        verdict: pass
+        reason: "首版约 100 小时：公开源管道、周报模板、样报页、MoR、邮件投递；无昂贵数据面板采购。"
+    scores:
+      demand_evidence:
+        score: 7
+        rationale: >
+          Lake Houston 走廊人口增长与 Deerbrook 作为区域 Class-A mall 可核验；
+          本地零售/经纪对「许可+开业+目录变化」有持续信息需求；零售分析软件大盘存在但不等于本产品 TAM。
+        evidence: [GEO-LAKE-HOUSTON-POP, MALL-DEERBROOK-WIKI, MALL-DEERBROOK-GGP, MKT-RETAIL-ANALYTICS-IMARC]
+      willingness_to_pay:
+        score: 6
+        rationale: >
+          付费简报/本地情报常见 $19–$79/月；独立零售主预算有限；
+          免费社区新闻与 Facebook 群组压低 WTP，故不给高分。
+        evidence: [COMP-LOCAL-NEWSLETTER-PRICING]
+      compliance_safety:
+        score: 9
+        rationale: >
+          无牌照；不碰设备轨迹；不做投顾；义务限于准确披露来源与隐私政策。
+        evidence: [LAW-NO-INVESTMENT-ADVICE, LAW-FTC-ADS, LAW-CCPA-PRIVACY, DATA-OSM]
+      automation:
+        score: 9
+        rationale: "六环节均可自动化：SEO/样报获客、自助订阅、程序化周报、AI FAQ、MoR、规则风控。"
+      distribution:
+        score: 4
+        rationale: "主靠本地 SEO 与样报；无强官方应用商店冷启动，见效慢——这是最大风险。"
+        evidence: [SEO-PEW, SEO-AHREFS-ABSOLUTE, TREND-DEERBROOK-MALL]
+      solo_deliverability:
+        score: 8
+        rationale: "技术栈为 Workers/队列/模板常规拼装；关键风险在源稳定性与文案边界，不在工程不可解。"
+      retention_moat:
+        score: 6
+        rationale: "历史周报归档与走廊模板形成切换成本；但单周无新闻时易被当可选项取消，护城河中等。"
+      competitive_gap:
+        score: 7
+        rationale: >
+          Placer 等企业工具价位与销售模式无法覆盖 $39/月本地微买方；
+          本地报纸覆盖广但不结构化、不 API 化。空隙在窄走廊结构化公开信号，而非蓝海。
+        evidence: [COMP-PLACER, COMP-LOCAL-NEWSLETTER-PRICING]
+
+  - id: directory-diff-digest
+    branch: "公开信号窄化"
+    name: "Deerbrook 公开目录差分邮件简报"
+    one_liner: "只监控 mall 官方目录与新闻页差分，每周邮件发送新增/撤柜清单——无 API、无走廊扩展。"
+    gates:
+      G1:
+        verdict: pass
+        reason: "仅公开目录/新闻；非投顾；不碰传感器。"
+        evidence: [MALL-DEERBROOK-SHOP, LAW-NO-INVESTMENT-ADVICE, LAW-FTC-ADS]
+      G2:
+        verdict: pass
+        reason: "差分抓取、邮件与 MoR 可全自动。"
+      G3:
+        verdict: pass
+        reason: "MVP 约 60–80 小时，低于工时上限。"
+    scores:
+      demand_evidence:
+        score: 5
+        rationale: "目录变化对本地商家有用，但证据弱于完整走廊信号包；需求面更窄。"
+        evidence: [MALL-DEERBROOK-SHOP, GEO-LAKE-HOUSTON-POP]
+      willingness_to_pay:
+        score: 4
+        rationale: "功能过窄，难支撑 $30+；更接近低价 newsletter。"
+        evidence: [COMP-LOCAL-NEWSLETTER-PRICING]
+      compliance_safety:
+        score: 9
+        rationale: "暴露面极小，只要不做官方背书。"
+        evidence: [LAW-FTC-ADS, MALL-DEERBROOK-SHOP]
+      automation:
+        score: 9
+        rationale: "高度可自动化。"
+      distribution:
+        score: 3
+        rationale: "几乎只能靠自建 SEO；选题比走廊包更窄。"
+        evidence: [SEO-PEW, TREND-DEERBROOK-MALL]
+      solo_deliverability:
+        score: 9
+        rationale: "首版 ≤80 小时可收费。"
+      retention_moat:
+        score: 4
+        rationale: "无历史走廊归档，切换成本低。"
+      competitive_gap:
+        score: 5
+        rationale: "空隙存在但易被免费社群帖子替代。"
+        evidence: [COMP-LOCAL-NEWSLETTER-PRICING]
+
+  - id: multi-corridor-template
+    branch: "公开信号扩展"
+    name: "多走廊公开信号模板 SaaS（第二期形态前置）"
+    one_liner: "把走廊周报做成可配置模板，一开始就卖多走廊——在未验证单走廊付费前扩张。"
+    gates:
+      G1:
+        verdict: pass
+        reason: "仍限公开源与非投顾；合规可通过。"
+        evidence: [DATA-CENSUS-ACS, LAW-NO-INVESTMENT-ADVICE]
+      G2:
+        verdict: pass
+        reason: "模板化后仍可自动交付，但源维护负担上升。"
+      G3:
+        verdict: pass
+        reason: "技术上可在 120–150 小时做出骨架，贴近但未超 160h 硬线。"
+    scores:
+      demand_evidence:
+        score: 6
+        rationale: "若单走廊成立则多走廊有逻辑延伸；但冷启动证据仍落在单走廊。"
+        evidence: [GEO-LAKE-HOUSTON-POP, MKT-RETAIL-ANALYTICS-EMR]
+      willingness_to_pay:
+        score: 6
+        rationale: "多走廊可支撑略高 ARPU，但未验证。"
+        evidence: [COMP-LOCAL-NEWSLETTER-PRICING]
+      compliance_safety:
+        score: 8
+        rationale: "同公开源边界；多辖区 ToS 更复杂。"
+        evidence: [LAW-FTC-ADS, DATA-PUBLIC-PERMITS]
+      automation:
+        score: 7
+        rationale: "六环节可自动，但多源失败处理更重。"
+      distribution:
+        score: 4
+        rationale: "全国 SEO 更难；冷启动分散注意力。"
+        evidence: [SEO-AHREFS-ABSOLUTE]
+      solo_deliverability:
+        score: 5
+        rationale: "首版接近工时上限；维护随走廊数上升。"
+      retention_moat:
+        score: 7
+        rationale: "多走廊归档切换成本更高。"
+      competitive_gap:
+        score: 6
+        rationale: "企业工具仍不覆盖低价；但过早扩张是风险。"
+        evidence: [COMP-PLACER]
+
+  - id: original-sensor-insight
+    branch: "原稿路径"
+    name: "Deerbrook Mall AI 传感器商业洞察平台（原稿）"
+    one_liner: "抓取 mall 传感器/实时人流与社媒，生成趋势预测与投资建议，Ads 获客，月费约 $300。"
+    gates:
+      G1:
+        verdict: fail
+        reason: >
+          核心依赖未授权传感器/实时人流（业主/厂商资产，单人无法合法获取）；
+          「投资建议」触碰投顾边界；与 Brookfield 合作未证实却易构成虚假背书风险。
+        evidence: [NEED-TXT-REJECT-SENSORS, LAW-NO-INVESTMENT-ADVICE, MALL-DEERBROOK-GGP, LAW-FTC-ADS]
+      G2:
+        verdict: fail
+        reason: "业主 BD、数据授权谈判与投顾式交付无法零人工成立；Ads 冷启动亦破坏无人纪律。"
+      G3:
+        verdict: fail
+        reason: "传感器接入与企业销售远超 160h/$2k；CAC=$50×规模获客与精益现金冲突。"
+    scores:
+      demand_evidence:
+        score: 5
+        rationale: "零售分析需求真实存在于大盘，但原稿把零售 GMV 当软件 TAM，且无传感器可得性证据。"
+        evidence: [MKT-RETAIL-ANALYTICS-IMARC, NEED-TXT-REJECT-SENSORS]
+      willingness_to_pay:
+        score: 4
+        rationale: "ARPU=$300 接近企业工具带，但无公开锚点；对本地微买方偏高。"
+        evidence: [COMP-PLACER]
+      compliance_safety:
+        score: 1
+        rationale: "未授权传感器 + 投资建议叙事双重红线。"
+        evidence: [NEED-TXT-REJECT-SENSORS, LAW-NO-INVESTMENT-ADVICE]
+      automation:
+        score: 3
+        rationale: "交付文案可自动化，但数据授权与销售不能。"
+      distribution:
+        score: 2
+        rationale: "依赖 Google Ads / LinkedIn 冷启动，违背 $2k 约束。"
+        evidence: [BASE-BENCHMARKIT-CAC]
+      solo_deliverability:
+        score: 2
+        rationale: "传感器与业主合同超出单人 20h/周。"
+      retention_moat:
+        score: 3
+        rationale: "若无专有数据则无护城河；有专有数据则无法合法获得。"
+      competitive_gap:
+        score: 2
+        rationale: "与 Placer 等直接对撞且无数据优势。"
+        evidence: [COMP-PLACER]
+
+  - id: placer-lite-clone
+    branch: "人流面板"
+    name: "多 mall 轻量人流与到访面板（Placer 轻量克隆）"
+    one_liner: "采购或拼装位置面板，向品牌与 CRE 出售多 mall 到访趋势仪表盘。"
+    gates:
+      G1:
+        verdict: pass
+        reason: "若仅转售合规授权数据且不做投顾，合规可过；但隐私与合同义务沉重。"
+        evidence: [LAW-CCPA-PRIVACY, COMP-SAFEGRAPH]
+      G2:
+        verdict: fail
+        reason: "企业销售演示、合同谈判与数据供应商关系管理无法零人工。"
+      G3:
+        verdict: fail
+        reason: "位置数据面板采购与集成远超 $2k 风险资本与 160h MVP。"
+    scores:
+      demand_evidence:
+        score: 8
+        rationale: "Placer 等证明企业级付费需求真实。"
+        evidence: [COMP-PLACER, MKT-RETAIL-ANALYTICS-HPC]
+      willingness_to_pay:
+        score: 8
+        rationale: "企业 CRE/CPG 预算存在；但非本约束可触达客群。"
+        evidence: [COMP-PLACER]
+      compliance_safety:
+        score: 4
+        rationale: "位置数据隐私与合同义务重，灰色边缘。"
+        evidence: [LAW-CCPA-PRIVACY]
+      automation:
+        score: 4
+        rationale: "仪表盘可自动，成交不能。"
+      distribution:
+        score: 2
+        rationale: "依赖企业销售。"
+      solo_deliverability:
+        score: 2
+        rationale: "数据采购与集成不可在精益约束下完成。"
+      retention_moat:
+        score: 5
+        rationale: "历史面板有粘性，但数据供应商可切断。"
+      competitive_gap:
+        score: 2
+        rationale: "巨头已占位，无空隙可给 $2k 玩家。"
+        evidence: [COMP-PLACER, COMP-SAFEGRAPH]
+
+  - id: mall-ads-agency
+    branch: "营销代理"
+    name: "购物中心 AI 智能营销投放代理"
+    one_liner: "为 mall 租户代投 Google/Meta Ads，用 AI 优化创意与受众，按服务费收费。"
+    gates:
+      G1:
+        verdict: pass
+        reason: "广告代理本身合法，但须避免虚假效果保证。"
+        evidence: [LAW-FTC-ADS]
+      G2:
+        verdict: fail
+        reason: "客户沟通、素材审批、账户异常处理本质是人力服务，无法无人运营。"
+      G3:
+        verdict: fail
+        reason: "代投需要广告账户垫资或客户授信流程，破坏精益与无人约束。"
+    scores:
+      demand_evidence:
+        score: 6
+        rationale: "本地商家有投放需求，但非本种子词独特证据。"
+        evidence: [GEO-LAKE-HOUSTON-POP]
+      willingness_to_pay:
+        score: 6
+        rationale: "服务费可收费，但与媒体花费绑定，波动大。"
+      compliance_safety:
+        score: 5
+        rationale: "效果承诺易滑向虚假广告。"
+        evidence: [LAW-FTC-ADS]
+      automation:
+        score: 3
+        rationale: "优化可部分自动，交付与沟通不能。"
+      distribution:
+        score: 3
+        rationale: "靠地推与关系。"
+      solo_deliverability:
+        score: 3
+        rationale: "客户数上升即人力线性上升。"
+      retention_moat:
+        score: 3
+        rationale: "账户可带走，切换成本低。"
+      competitive_gap:
+        score: 3
+        rationale: "本地代投机构拥挤。"
+
+  - id: wayfinding-consult
+    branch: "现场优化"
+    name: "购物中心 AI 动线优化咨询"
+    one_liner: "结合室内图与观测，为业主提供动线与铺位优化建议报告。"
+    gates:
+      G1:
+        verdict: pass
+        reason: "咨询本身合法，但若宣称保证销售提升则违规；须业主授权进场。"
+        evidence: [LAW-FTC-ADS, MALL-DEERBROOK-GGP]
+      G2:
+        verdict: fail
+        reason: "现场勘测、业主会议与定制报告本质人工。"
+      G3:
+        verdict: fail
+        reason: "进场许可与定制交付无法在 160h/$2k 无人模式下规模化。"
+    scores:
+      demand_evidence:
+        score: 3
+        rationale: "业主偶有需求，但公开付费与成交证据不足，故压低评分。"
+        evidence_absent: "未找到 Deerbrook/同类 mall 动线咨询的公开定价与成交证据；仅有物业运营常识性讨论。"
+      willingness_to_pay:
+        score: 5
+        rationale: "项目制客单可能高，但频次低、销售重。"
+      compliance_safety:
+        score: 6
+        rationale: "无牌照问题，但进场与保密协议增加摩擦；若宣称保证销售提升则违规。"
+        evidence: [LAW-FTC-ADS, MALL-DEERBROOK-GGP]
+      automation:
+        score: 2
+        rationale: "核心交付是人工咨询。"
+      distribution:
+        score: 1
+        rationale: "完全依赖业主关系销售。"
+      solo_deliverability:
+        score: 2
+        rationale: "现场与合同超出兼职带宽。"
+      retention_moat:
+        score: 2
+        rationale: "项目制，无订阅留存。"
+      competitive_gap:
+        score: 4
+        rationale: "专业商业地产顾问已覆盖高价段。"
+
+  - id: investment-thesis-bot
+    branch: "投资评估"
+    name: "购物中心 AI 投资评估平台"
+    one_liner: "基于公开与抓取数据自动生成 mall 投资评分与买卖建议。"
+    gates:
+      G1:
+        verdict: fail
+        reason: "核心卖点是投资评估/买卖建议，落入投资建议监管与虚假收益叙事风险。"
+        evidence: [LAW-NO-INVESTMENT-ADVICE, LAW-FTC-ADS]
+      G2:
+        verdict: fail
+        reason: "若规避投顾措辞则产品空洞；若保留建议则需合规审查人力。"
+      G3:
+        verdict: pass
+        reason: "纯软件 MVP 工时或可控制，但已被 G1/G2 否决。"
+    scores:
+      demand_evidence:
+        score: 4
+        rationale: "CRE 投资者有研究需求，但软件化投顾替代证据不足。"
+        evidence: [MKT-RETAIL-ANALYTICS-EMR]
+      willingness_to_pay:
+        score: 5
+        rationale: "机构愿为数据付费，但不愿为无牌建议付费。"
+      compliance_safety:
+        score: 1
+        rationale: "投资建议红线。"
+        evidence: [LAW-NO-INVESTMENT-ADVICE]
+      automation:
+        score: 6
+        rationale: "报告生成可自动。"
+      distribution:
+        score: 3
+        rationale: "机构销售重。"
+      solo_deliverability:
+        score: 5
+        rationale: "软件可做，合规不能。"
+      retention_moat:
+        score: 4
+        rationale: "模型可被复制。"
+      competitive_gap:
+        score: 3
+        rationale: "专业研究机构与 Placer 类工具已占位。"
+        evidence: [COMP-PLACER]

@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="445.308594pt" height="252.419922pt" viewBox="0 0 445.308594 252.419922" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-08-02T23:25:43.841699</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 252.419922 
+L 445.308594 252.419922 
+L 445.308594 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 38.090938 219.3925 
+L 434.270938 219.3925 
+L 434.270938 25.3525 
+L 38.090938 25.3525 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 38.090938 219.3925 
+L 38.090938 25.3525 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="38.090938" y="230.086875" transform="rotate(-0 38.090938 230.086875)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 104.120938 219.3925 
+L 104.120938 25.3525 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="104.120938" y="230.086875" transform="rotate(-0 104.120938 230.086875)">5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 170.150937 219.3925 
+L 170.150937 25.3525 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="170.150937" y="230.086875" transform="rotate(-0 170.150937 230.086875)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 236.180938 219.3925 
+L 236.180938 25.3525 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="236.180938" y="230.086875" transform="rotate(-0 236.180938 230.086875)">15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 302.210938 219.3925 
+L 302.210938 25.3525 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="302.210938" y="230.086875" transform="rotate(-0 302.210938 230.086875)">20</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 368.240937 219.3925 
+L 368.240937 25.3525 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="368.240937" y="230.086875" transform="rotate(-0 368.240937 230.086875)">25</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 434.270938 219.3925 
+L 434.270938 25.3525 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="434.270938" y="230.086875" transform="rotate(-0 434.270938 230.086875)">30</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="236.180938" y="244.298281" transform="rotate(-0 236.180938 244.298281)">胜率 p (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 38.090938 185.3725 
+L 434.270938 185.3725 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="34.590938" y="188.969688" transform="rotate(-0 34.590938 188.969688)">-10</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 38.090938 147.5725 
+L 434.270938 147.5725 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="34.590938" y="151.169688" transform="rotate(-0 34.590938 151.169688)">0</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 38.090938 109.7725 
+L 434.270938 109.7725 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_11">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="34.590938" y="113.369687" transform="rotate(-0 34.590938 113.369687)">10</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_21">
+      <path d="M 38.090938 71.9725 
+L 434.270938 71.9725 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_12">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="34.590938" y="75.569688" transform="rotate(-0 34.590938 75.569688)">20</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <path d="M 38.090938 34.1725 
+L 434.270938 34.1725 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_13">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="34.590938" y="37.769688" transform="rotate(-0 34.590938 37.769688)">30</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="13.725156" y="122.3725" transform="rotate(-90 13.725156 122.3725)">Kelly 最优投注比例 f* (%)</text>
+    </g>
+   </g>
+   <g id="FillBetweenPolyCollection_1">
+    <defs>
+     <path id="m5578427ede" d="M 38.090938 -104.847422 
+L 38.090938 -41.847422 
+L 44.693938 -44.052422 
+L 51.296938 -46.257422 
+L 57.899938 -48.462422 
+L 64.502938 -50.667422 
+L 71.105938 -52.872422 
+L 77.708938 -55.077422 
+L 84.311938 -57.282422 
+L 90.914938 -59.487422 
+L 97.517938 -61.692422 
+L 104.120938 -63.897422 
+L 110.723938 -66.102422 
+L 117.326937 -68.307422 
+L 123.929938 -70.512422 
+L 130.532938 -72.717422 
+L 137.135938 -74.922422 
+L 143.738938 -77.127422 
+L 150.341938 -79.332422 
+L 156.944938 -81.537422 
+L 163.547937 -83.742422 
+L 170.150937 -85.947422 
+L 176.753938 -88.152422 
+L 183.356938 -90.357422 
+L 189.959938 -92.562422 
+L 196.562937 -94.767422 
+L 203.165937 -96.972422 
+L 209.768937 -99.177422 
+L 216.371938 -101.382422 
+L 222.974938 -103.587422 
+L 222.974938 -104.847422 
+L 222.974938 -104.847422 
+L 216.371938 -104.847422 
+L 209.768937 -104.847422 
+L 203.165937 -104.847422 
+L 196.562937 -104.847422 
+L 189.959938 -104.847422 
+L 183.356938 -104.847422 
+L 176.753938 -104.847422 
+L 170.150937 -104.847422 
+L 163.547937 -104.847422 
+L 156.944938 -104.847422 
+L 150.341938 -104.847422 
+L 143.738938 -104.847422 
+L 137.135938 -104.847422 
+L 130.532938 -104.847422 
+L 123.929938 -104.847422 
+L 117.326937 -104.847422 
+L 110.723938 -104.847422 
+L 104.120938 -104.847422 
+L 97.517938 -104.847422 
+L 90.914938 -104.847422 
+L 84.311938 -104.847422 
+L 77.708938 -104.847422 
+L 71.105938 -104.847422 
+L 64.502938 -104.847422 
+L 57.899938 -104.847422 
+L 51.296938 -104.847422 
+L 44.693938 -104.847422 
+L 38.090938 -104.847422 
+z
+"/>
+    </defs>
+    <g clip-path="url(#pbabc1a059c)">
+     <use xlink:href="#m5578427ede" x="0" y="252.419922" style="fill: #ff3b30; fill-opacity: 0.12"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 156.944938 219.3925 
+L 196.562938 219.3925 
+L 196.562938 25.3525 
+L 156.944938 25.3525 
+z
+" clip-path="url(#pbabc1a059c)" style="fill: #ff9f0a; opacity: 0.18"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 38.090938 210.5725 
+L 44.693938 208.3675 
+L 51.296938 206.1625 
+L 57.899938 203.9575 
+L 64.502938 201.7525 
+L 71.105938 199.5475 
+L 77.708938 197.3425 
+L 84.311938 195.1375 
+L 90.914938 192.9325 
+L 97.517938 190.7275 
+L 104.120938 188.5225 
+L 110.723938 186.3175 
+L 117.326937 184.1125 
+L 123.929938 181.9075 
+L 130.532938 179.7025 
+L 137.135938 177.4975 
+L 143.738938 175.2925 
+L 150.341938 173.0875 
+L 156.944938 170.8825 
+L 163.547937 168.6775 
+L 170.150937 166.4725 
+L 176.753938 164.2675 
+L 183.356938 162.0625 
+L 189.959938 159.8575 
+L 196.562937 157.6525 
+L 203.165937 155.4475 
+L 209.768937 153.2425 
+L 216.371938 151.0375 
+L 222.974938 148.8325 
+L 229.577937 146.6275 
+L 236.180938 144.4225 
+L 242.783937 142.2175 
+L 249.386937 140.0125 
+L 255.989937 137.8075 
+L 262.592938 135.6025 
+L 269.195938 133.3975 
+L 275.798938 131.1925 
+L 282.401937 128.9875 
+L 289.004937 126.7825 
+L 295.607937 124.5775 
+L 302.210938 122.3725 
+L 308.813938 120.1675 
+L 315.416937 117.9625 
+L 322.019937 115.7575 
+L 328.622937 113.5525 
+L 335.225937 111.3475 
+L 341.828937 109.1425 
+L 348.431938 106.9375 
+L 355.034937 104.7325 
+L 361.637937 102.5275 
+L 368.240937 100.3225 
+L 374.843937 98.1175 
+L 381.446937 95.9125 
+L 388.049937 93.7075 
+L 394.652938 91.5025 
+L 401.255938 89.2975 
+L 407.858938 87.0925 
+L 414.461937 84.8875 
+L 421.064937 82.6825 
+L 427.667937 80.4775 
+L 434.270938 78.2725 
+L 440.873937 76.0675 
+L 446.308594 74.252656 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #0071e3; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 38.090938 147.5725 
+L 434.270938 147.5725 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke: #1d1d1f; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 226.74808 219.3925 
+L 226.74808 25.3525 
+" clip-path="url(#pbabc1a059c)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #34c759; stroke-width: 1.3"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 38.090938 219.3925 
+L 38.090938 25.3525 
+" style="fill: none; stroke: #e5e5ea; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 38.090938 219.3925 
+L 434.270938 219.3925 
+" style="fill: none; stroke: #e5e5ea; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; fill: #6e6e73" transform="translate(151.253938 176.806828)">原稿自报胜率</text>
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; fill: #6e6e73" transform="translate(159.419914 187.0735)">9%–12%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; fill: #34c759" transform="translate(234.67168 70.084828)">临界胜率 14.3%</text>
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; fill: #34c759" transform="translate(234.67168 80.3515)">（f*=0）</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1d1f" x="38.090938" y="15.3525" transform="rotate(-0 38.090938 15.3525)">以原稿自报盈亏比 7:1 计算：其胜率区间整体位于 f*&lt;0 的不应下注区</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbabc1a059c">
+   <rect x="38.090938" y="25.3525" width="396.18" height="194.04"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="471.531016pt" height="276.368234pt" viewBox="0 0 471.531016 276.368234" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-08-02T23:25:44.161409</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 276.368234 
+L 471.531016 276.368234 
+L 471.531016 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.771016 258.2005 
+L 429.951016 258.2005 
+L 429.951016 25.3525 
+L 33.771016 25.3525 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="127.162284" y="268.495187" transform="rotate(-0 127.162284 268.495187)">达到 $1M ARR（5 年内）</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="336.559747" y="268.495187" transform="rotate(-0 336.559747 268.495187)">5 年内停止（放弃/中断/破产）</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <path d="M 33.771016 258.2005 
+L 429.951016 258.2005 
+" clip-path="url(#p04c2da88ac)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="30.271016" y="261.797687" transform="rotate(-0 30.271016 261.797687)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <path d="M 33.771016 206.572331 
+L 429.951016 206.572331 
+" clip-path="url(#p04c2da88ac)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="30.271016" y="210.169518" transform="rotate(-0 30.271016 210.169518)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 33.771016 154.944161 
+L 429.951016 154.944161 
+" clip-path="url(#p04c2da88ac)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="30.271016" y="158.541349" transform="rotate(-0 30.271016 158.541349)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <path d="M 33.771016 103.315992 
+L 429.951016 103.315992 
+" clip-path="url(#p04c2da88ac)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_6">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="30.271016" y="106.913179" transform="rotate(-0 30.271016 106.913179)">60</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <path d="M 33.771016 51.687823 
+L 429.951016 51.687823 
+" clip-path="url(#p04c2da88ac)" style="fill: none; stroke: #e5e5ea; stroke-opacity: 0.9; stroke-width: 0.6; stroke-linecap: round"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #6e6e73" x="30.271016" y="55.28501" transform="rotate(-0 30.271016 55.28501)">80</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="13.354063" y="141.7765" transform="rotate(-90 13.354063 141.7765)">概率 (%)</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 51.779197 258.2005 
+L 127.162284 258.2005 
+L 127.162284 193.407147 
+L 51.779197 193.407147 
+z
+" clip-path="url(#p04c2da88ac)" style="fill: #c7c7cc"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 261.17666 258.2005 
+L 336.559747 258.2005 
+L 336.559747 195.214133 
+L 261.17666 195.214133 
+z
+" clip-path="url(#p04c2da88ac)" style="fill: #c7c7cc"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 127.162284 258.2005 
+L 202.545371 258.2005 
+L 202.545371 258.2005 
+L 127.162284 258.2005 
+z
+" clip-path="url(#p04c2da88ac)" style="fill: #0071e3"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 336.559747 258.2005 
+L 411.942834 258.2005 
+L 411.942834 67.341484 
+L 336.559747 67.341484 
+z
+" clip-path="url(#p04c2da88ac)" style="fill: #0071e3"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 33.771016 258.2005 
+L 33.771016 25.3525 
+" style="fill: none; stroke: #e5e5ea; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 33.771016 258.2005 
+L 429.951016 258.2005 
+" style="fill: none; stroke: #e5e5ea; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="89.470741" y="189.589967" transform="rotate(-0 89.470741 189.589967)">25.1%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 600; font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0071e3" x="164.853827" y="254.38332" transform="rotate(-0 164.853827 254.38332)">0.0%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #6e6e73" x="298.868204" y="191.396953" transform="rotate(-0 298.868204 191.396953)">24.4%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 600; font-size: 8.5px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0071e3" x="374.25129" y="63.524303" transform="rotate(-0 374.25129 63.524303)">73.9%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 600; font-size: 12px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d1d1f" x="33.771016" y="15.3525" transform="rotate(-0 33.771016 15.3525)">外部校验：模型未向任何目标成功率标定，此处为涌现结果与一手基准的并列对照</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_9">
+     <path d="M 250.924141 40.646875 
+L 268.924141 40.646875 
+L 268.924141 34.346875 
+L 250.924141 34.346875 
+z
+" style="fill: #c7c7cc"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="276.124141" y="40.646875" transform="rotate(-0 276.124141 40.646875)">外部一手基准（多为全职样本）</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 250.924141 54.578594 
+L 268.924141 54.578594 
+L 268.924141 48.278594 
+L 250.924141 48.278594 
+z
+" style="fill: #0071e3"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'SimHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="276.124141" y="54.578594" transform="rotate(-0 276.124141 54.578594)">本模型涌现结果（单人 20 小时/周）</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p04c2da88ac">
+   <rect x="33.771016" y="25.3525" width="396.18" height="232.848"/>
+  </clipPath>
+ </defs>
+</svg>

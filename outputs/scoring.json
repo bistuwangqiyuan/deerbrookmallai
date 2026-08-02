@@ -1,0 +1,800 @@
+{
+  "_meta": {
+    "artifact": "scoring",
+    "generated_by": "scripts/score_opportunities.py",
+    "as_of": "2026-08-02",
+    "generated_on": "2026-08-02",
+    "seed": 20260802
+  },
+  "rubric_version": "1.0",
+  "n_candidates": 8,
+  "n_eliminated": 5,
+  "n_survivors": 3,
+  "n_criteria": 8,
+  "runner_up_id": "directory-diff-digest",
+  "intervals_disjoint": true,
+  "intervals_disjoint_zh": "两者的 5–95 分位区间完全不重叠",
+  "criteria": [
+    {
+      "id": "demand_evidence",
+      "name": "需求可验证性",
+      "weight": 15,
+      "question": "这个痛点有多少可查证的外部证据，而不是创始人的想象？"
+    },
+    {
+      "id": "willingness_to_pay",
+      "name": "付费意愿与客单价",
+      "weight": 15,
+      "question": "买方能否把支出直接对应到可衡量的收益或已在支付的成本？"
+    },
+    {
+      "id": "compliance_safety",
+      "name": "合规安全度",
+      "weight": 15,
+      "question": "在不持有任何牌照的前提下，这门生意的法律暴露面有多小？"
+    },
+    {
+      "id": "automation",
+      "name": "零人工可自动化度",
+      "weight": 15,
+      "question": "获客、转化、交付、客服、计费、风控六个环节中，有多少能真正无人运行？"
+    },
+    {
+      "id": "distribution",
+      "name": "分发渠道自带流量",
+      "weight": 13,
+      "question": "有没有现成的应用市场或集成生态，能在零广告预算下带来意向流量？"
+    },
+    {
+      "id": "solo_deliverability",
+      "name": "单人 20 小时/周可交付性",
+      "weight": 12,
+      "question": "首个可收费版本需要多少工时，技术栈是否在一个人的掌控范围内？"
+    },
+    {
+      "id": "retention_moat",
+      "name": "留存与护城河",
+      "weight": 10,
+      "question": "客户为什么会留下来，以及为什么不会轻易换掉你？"
+    },
+    {
+      "id": "competitive_gap",
+      "name": "竞争空隙",
+      "weight": 5,
+      "question": "在目标细分与价位上，是否存在被现有玩家结构性忽略的空位？"
+    }
+  ],
+  "kill_gates": [
+    {
+      "id": "G1",
+      "name": "合规红线",
+      "rule": "若商业模式需要金融/医疗/法律类牌照才能交付核心价值， 或核心卖点构成投资建议/荐股/收益保证， 或依赖未授权 mall 传感器、设备轨迹或违反第三方 ToS 的大规模抓取作为唯一数据源， 或虚假声称与 Brookfield/GGP 官方合作，则淘汰。\n",
+      "rationale": "单人无牌主体无法承担投顾责任；未授权传感器数据违法且不可得； 不可合法执行的高分机会等于零。\n"
+    },
+    {
+      "id": "G2",
+      "name": "零人工可运营",
+      "rule": "若核心价值交付必须依赖人工销售演示、业主 BD、现场勘测、7×24 人工值守或全职客服才能成立，则淘汰。\n",
+      "rationale": "约束条件明确要求全 AI、无人公司模式；争议升级可保留有界现金退款兜底，但不能依赖全职人力。"
+    },
+    {
+      "id": "G3",
+      "name": "单人可维护",
+      "rule": "若首个可收费版本预计超过 160 小时（即 8 周全部可用工时）， 或长期运维需要 7×24 值守、需自建复杂基础设施或采购昂贵位置数据面板， 或冷启动依赖远超 $2,000 风险资本的付费广告烧钱，则淘汰。\n",
+      "rationale": "每周 20 小时与精益现金上限是硬约束。"
+    }
+  ],
+  "eliminated": [
+    {
+      "id": "original-sensor-insight",
+      "name": "Deerbrook Mall AI 传感器商业洞察平台（原稿）",
+      "branch": "原稿路径",
+      "one_liner": "抓取 mall 传感器/实时人流与社媒，生成趋势预测与投资建议，Ads 获客，月费约 $300。",
+      "gates": {
+        "G1": {
+          "verdict": "fail",
+          "reason": "核心依赖未授权传感器/实时人流（业主/厂商资产，单人无法合法获取）； 「投资建议」触碰投顾边界；与 Brookfield 合作未证实却易构成虚假背书风险。\n",
+          "evidence": [
+            "NEED-TXT-REJECT-SENSORS",
+            "LAW-NO-INVESTMENT-ADVICE",
+            "MALL-DEERBROOK-GGP",
+            "LAW-FTC-ADS"
+          ]
+        },
+        "G2": {
+          "verdict": "fail",
+          "reason": "业主 BD、数据授权谈判与投顾式交付无法零人工成立；Ads 冷启动亦破坏无人纪律。"
+        },
+        "G3": {
+          "verdict": "fail",
+          "reason": "传感器接入与企业销售远超 160h/$2k；CAC=$50×规模获客与精益现金冲突。"
+        }
+      },
+      "failed_gates": [
+        {
+          "gate": "G1",
+          "gate_name": "合规红线",
+          "verdict": "fail",
+          "reason": "核心依赖未授权传感器/实时人流（业主/厂商资产，单人无法合法获取）； 「投资建议」触碰投顾边界；与 Brookfield 合作未证实却易构成虚假背书风险。\n",
+          "evidence": [
+            "NEED-TXT-REJECT-SENSORS",
+            "LAW-NO-INVESTMENT-ADVICE",
+            "MALL-DEERBROOK-GGP",
+            "LAW-FTC-ADS"
+          ]
+        },
+        {
+          "gate": "G2",
+          "gate_name": "零人工可运营",
+          "verdict": "fail",
+          "reason": "业主 BD、数据授权谈判与投顾式交付无法零人工成立；Ads 冷启动亦破坏无人纪律。",
+          "evidence": []
+        },
+        {
+          "gate": "G3",
+          "gate_name": "单人可维护",
+          "verdict": "fail",
+          "reason": "传感器接入与企业销售远超 160h/$2k；CAC=$50×规模获客与精益现金冲突。",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "placer-lite-clone",
+      "name": "多 mall 轻量人流与到访面板（Placer 轻量克隆）",
+      "branch": "人流面板",
+      "one_liner": "采购或拼装位置面板，向品牌与 CRE 出售多 mall 到访趋势仪表盘。",
+      "gates": {
+        "G1": {
+          "verdict": "pass",
+          "reason": "若仅转售合规授权数据且不做投顾，合规可过；但隐私与合同义务沉重。",
+          "evidence": [
+            "LAW-CCPA-PRIVACY",
+            "COMP-SAFEGRAPH"
+          ]
+        },
+        "G2": {
+          "verdict": "fail",
+          "reason": "企业销售演示、合同谈判与数据供应商关系管理无法零人工。"
+        },
+        "G3": {
+          "verdict": "fail",
+          "reason": "位置数据面板采购与集成远超 $2k 风险资本与 160h MVP。"
+        }
+      },
+      "failed_gates": [
+        {
+          "gate": "G2",
+          "gate_name": "零人工可运营",
+          "verdict": "fail",
+          "reason": "企业销售演示、合同谈判与数据供应商关系管理无法零人工。",
+          "evidence": []
+        },
+        {
+          "gate": "G3",
+          "gate_name": "单人可维护",
+          "verdict": "fail",
+          "reason": "位置数据面板采购与集成远超 $2k 风险资本与 160h MVP。",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "mall-ads-agency",
+      "name": "购物中心 AI 智能营销投放代理",
+      "branch": "营销代理",
+      "one_liner": "为 mall 租户代投 Google/Meta Ads，用 AI 优化创意与受众，按服务费收费。",
+      "gates": {
+        "G1": {
+          "verdict": "pass",
+          "reason": "广告代理本身合法，但须避免虚假效果保证。",
+          "evidence": [
+            "LAW-FTC-ADS"
+          ]
+        },
+        "G2": {
+          "verdict": "fail",
+          "reason": "客户沟通、素材审批、账户异常处理本质是人力服务，无法无人运营。"
+        },
+        "G3": {
+          "verdict": "fail",
+          "reason": "代投需要广告账户垫资或客户授信流程，破坏精益与无人约束。"
+        }
+      },
+      "failed_gates": [
+        {
+          "gate": "G2",
+          "gate_name": "零人工可运营",
+          "verdict": "fail",
+          "reason": "客户沟通、素材审批、账户异常处理本质是人力服务，无法无人运营。",
+          "evidence": []
+        },
+        {
+          "gate": "G3",
+          "gate_name": "单人可维护",
+          "verdict": "fail",
+          "reason": "代投需要广告账户垫资或客户授信流程，破坏精益与无人约束。",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "wayfinding-consult",
+      "name": "购物中心 AI 动线优化咨询",
+      "branch": "现场优化",
+      "one_liner": "结合室内图与观测，为业主提供动线与铺位优化建议报告。",
+      "gates": {
+        "G1": {
+          "verdict": "pass",
+          "reason": "咨询本身合法，但若宣称保证销售提升则违规；须业主授权进场。",
+          "evidence": [
+            "LAW-FTC-ADS",
+            "MALL-DEERBROOK-GGP"
+          ]
+        },
+        "G2": {
+          "verdict": "fail",
+          "reason": "现场勘测、业主会议与定制报告本质人工。"
+        },
+        "G3": {
+          "verdict": "fail",
+          "reason": "进场许可与定制交付无法在 160h/$2k 无人模式下规模化。"
+        }
+      },
+      "failed_gates": [
+        {
+          "gate": "G2",
+          "gate_name": "零人工可运营",
+          "verdict": "fail",
+          "reason": "现场勘测、业主会议与定制报告本质人工。",
+          "evidence": []
+        },
+        {
+          "gate": "G3",
+          "gate_name": "单人可维护",
+          "verdict": "fail",
+          "reason": "进场许可与定制交付无法在 160h/$2k 无人模式下规模化。",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "investment-thesis-bot",
+      "name": "购物中心 AI 投资评估平台",
+      "branch": "投资评估",
+      "one_liner": "基于公开与抓取数据自动生成 mall 投资评分与买卖建议。",
+      "gates": {
+        "G1": {
+          "verdict": "fail",
+          "reason": "核心卖点是投资评估/买卖建议，落入投资建议监管与虚假收益叙事风险。",
+          "evidence": [
+            "LAW-NO-INVESTMENT-ADVICE",
+            "LAW-FTC-ADS"
+          ]
+        },
+        "G2": {
+          "verdict": "fail",
+          "reason": "若规避投顾措辞则产品空洞；若保留建议则需合规审查人力。"
+        },
+        "G3": {
+          "verdict": "pass",
+          "reason": "纯软件 MVP 工时或可控制，但已被 G1/G2 否决。"
+        }
+      },
+      "failed_gates": [
+        {
+          "gate": "G1",
+          "gate_name": "合规红线",
+          "verdict": "fail",
+          "reason": "核心卖点是投资评估/买卖建议，落入投资建议监管与虚假收益叙事风险。",
+          "evidence": [
+            "LAW-NO-INVESTMENT-ADVICE",
+            "LAW-FTC-ADS"
+          ]
+        },
+        {
+          "gate": "G2",
+          "gate_name": "零人工可运营",
+          "verdict": "fail",
+          "reason": "若规避投顾措辞则产品空洞；若保留建议则需合规审查人力。",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "id": "corridor-public-signal",
+      "name": "Lake Houston / Deerbrook 走廊公开信号周报与 API（CorridorSignal）",
+      "branch": "公开信号情报",
+      "one_liner": "只聚合 Census/许可/新闻/公开目录/OSM 差分等合法公开源，自动生成可核对来源的周报与 API——不做投资建议、不碰传感器与设备轨迹。",
+      "gates": {
+        "G1": {
+          "verdict": "pass",
+          "reason": "仅使用政府公开数据、公开新闻 RSS、mall 官方新闻与 OSM 等公开图层； 产品声明为信息工具非投顾；不做收益保证；不宣称与 Brookfield 官方合作。\n",
+          "evidence": [
+            "DATA-CENSUS-ACS",
+            "DATA-PUBLIC-PERMITS",
+            "LAW-NO-INVESTMENT-ADVICE",
+            "LAW-FTC-ADS",
+            "MALL-DEERBROOK-GGP"
+          ]
+        },
+        "G2": {
+          "verdict": "pass",
+          "reason": "ingest、模板生成、MoR 计费、邮件/API 交付、AI FAQ 与退款规则可全自动；争议以退款兜底。"
+        },
+        "G3": {
+          "verdict": "pass",
+          "reason": "首版约 100 小时：公开源管道、周报模板、样报页、MoR、邮件投递；无昂贵数据面板采购。"
+        }
+      },
+      "failed_gates": [],
+      "total": 7.08,
+      "scores": {
+        "demand_evidence": {
+          "score": 7,
+          "rationale": "Lake Houston 走廊人口增长与 Deerbrook 作为区域 Class-A mall 可核验； 本地零售/经纪对「许可+开业+目录变化」有持续信息需求；零售分析软件大盘存在但不等于本产品 TAM。\n",
+          "evidence": [
+            "GEO-LAKE-HOUSTON-POP",
+            "MALL-DEERBROOK-WIKI",
+            "MALL-DEERBROOK-GGP",
+            "MKT-RETAIL-ANALYTICS-IMARC"
+          ],
+          "weight": 15.0,
+          "contribution": 1.05
+        },
+        "willingness_to_pay": {
+          "score": 6,
+          "rationale": "付费简报/本地情报常见 $19–$79/月；独立零售主预算有限； 免费社区新闻与 Facebook 群组压低 WTP，故不给高分。\n",
+          "evidence": [
+            "COMP-LOCAL-NEWSLETTER-PRICING"
+          ],
+          "weight": 15.0,
+          "contribution": 0.9
+        },
+        "compliance_safety": {
+          "score": 9,
+          "rationale": "无牌照；不碰设备轨迹；不做投顾；义务限于准确披露来源与隐私政策。\n",
+          "evidence": [
+            "LAW-NO-INVESTMENT-ADVICE",
+            "LAW-FTC-ADS",
+            "LAW-CCPA-PRIVACY",
+            "DATA-OSM"
+          ],
+          "weight": 15.0,
+          "contribution": 1.35
+        },
+        "automation": {
+          "score": 9,
+          "rationale": "六环节均可自动化：SEO/样报获客、自助订阅、程序化周报、AI FAQ、MoR、规则风控。",
+          "evidence": [],
+          "weight": 15.0,
+          "contribution": 1.35
+        },
+        "distribution": {
+          "score": 4,
+          "rationale": "主靠本地 SEO 与样报；无强官方应用商店冷启动，见效慢——这是最大风险。",
+          "evidence": [
+            "SEO-PEW",
+            "SEO-AHREFS-ABSOLUTE",
+            "TREND-DEERBROOK-MALL"
+          ],
+          "weight": 13.0,
+          "contribution": 0.52
+        },
+        "solo_deliverability": {
+          "score": 8,
+          "rationale": "技术栈为 Workers/队列/模板常规拼装；关键风险在源稳定性与文案边界，不在工程不可解。",
+          "evidence": [],
+          "weight": 12.0,
+          "contribution": 0.96
+        },
+        "retention_moat": {
+          "score": 6,
+          "rationale": "历史周报归档与走廊模板形成切换成本；但单周无新闻时易被当可选项取消，护城河中等。",
+          "evidence": [],
+          "weight": 10.0,
+          "contribution": 0.6
+        },
+        "competitive_gap": {
+          "score": 7,
+          "rationale": "Placer 等企业工具价位与销售模式无法覆盖 $39/月本地微买方； 本地报纸覆盖广但不结构化、不 API 化。空隙在窄走廊结构化公开信号，而非蓝海。\n",
+          "evidence": [
+            "COMP-PLACER",
+            "COMP-LOCAL-NEWSLETTER-PRICING"
+          ],
+          "weight": 5.0,
+          "contribution": 0.35
+        }
+      },
+      "rank": 1,
+      "robustness": {
+        "p_rank1": 1.0,
+        "mean_rank": 1.0,
+        "p_top3": 1.0,
+        "score_p05": 6.903400071925715,
+        "score_p95": 7.25725331914556
+      }
+    },
+    {
+      "id": "directory-diff-digest",
+      "name": "Deerbrook 公开目录差分邮件简报",
+      "branch": "公开信号窄化",
+      "one_liner": "只监控 mall 官方目录与新闻页差分，每周邮件发送新增/撤柜清单——无 API、无走廊扩展。",
+      "gates": {
+        "G1": {
+          "verdict": "pass",
+          "reason": "仅公开目录/新闻；非投顾；不碰传感器。",
+          "evidence": [
+            "MALL-DEERBROOK-SHOP",
+            "LAW-NO-INVESTMENT-ADVICE",
+            "LAW-FTC-ADS"
+          ]
+        },
+        "G2": {
+          "verdict": "pass",
+          "reason": "差分抓取、邮件与 MoR 可全自动。"
+        },
+        "G3": {
+          "verdict": "pass",
+          "reason": "MVP 约 60–80 小时，低于工时上限。"
+        }
+      },
+      "failed_gates": [],
+      "total": 6.17,
+      "scores": {
+        "demand_evidence": {
+          "score": 5,
+          "rationale": "目录变化对本地商家有用，但证据弱于完整走廊信号包；需求面更窄。",
+          "evidence": [
+            "MALL-DEERBROOK-SHOP",
+            "GEO-LAKE-HOUSTON-POP"
+          ],
+          "weight": 15.0,
+          "contribution": 0.75
+        },
+        "willingness_to_pay": {
+          "score": 4,
+          "rationale": "功能过窄，难支撑 $30+；更接近低价 newsletter。",
+          "evidence": [
+            "COMP-LOCAL-NEWSLETTER-PRICING"
+          ],
+          "weight": 15.0,
+          "contribution": 0.6
+        },
+        "compliance_safety": {
+          "score": 9,
+          "rationale": "暴露面极小，只要不做官方背书。",
+          "evidence": [
+            "LAW-FTC-ADS",
+            "MALL-DEERBROOK-SHOP"
+          ],
+          "weight": 15.0,
+          "contribution": 1.35
+        },
+        "automation": {
+          "score": 9,
+          "rationale": "高度可自动化。",
+          "evidence": [],
+          "weight": 15.0,
+          "contribution": 1.35
+        },
+        "distribution": {
+          "score": 3,
+          "rationale": "几乎只能靠自建 SEO；选题比走廊包更窄。",
+          "evidence": [
+            "SEO-PEW",
+            "TREND-DEERBROOK-MALL"
+          ],
+          "weight": 13.0,
+          "contribution": 0.39
+        },
+        "solo_deliverability": {
+          "score": 9,
+          "rationale": "首版 ≤80 小时可收费。",
+          "evidence": [],
+          "weight": 12.0,
+          "contribution": 1.08
+        },
+        "retention_moat": {
+          "score": 4,
+          "rationale": "无历史走廊归档，切换成本低。",
+          "evidence": [],
+          "weight": 10.0,
+          "contribution": 0.4
+        },
+        "competitive_gap": {
+          "score": 5,
+          "rationale": "空隙存在但易被免费社群帖子替代。",
+          "evidence": [
+            "COMP-LOCAL-NEWSLETTER-PRICING"
+          ],
+          "weight": 5.0,
+          "contribution": 0.25
+        }
+      },
+      "rank": 2,
+      "robustness": {
+        "p_rank1": 0.0,
+        "mean_rank": 2.49715,
+        "p_top3": 1.0,
+        "score_p05": 5.906672448760648,
+        "score_p95": 6.432576514273228
+      }
+    },
+    {
+      "id": "multi-corridor-template",
+      "name": "多走廊公开信号模板 SaaS（第二期形态前置）",
+      "branch": "公开信号扩展",
+      "one_liner": "把走廊周报做成可配置模板，一开始就卖多走廊——在未验证单走廊付费前扩张。",
+      "gates": {
+        "G1": {
+          "verdict": "pass",
+          "reason": "仍限公开源与非投顾；合规可通过。",
+          "evidence": [
+            "DATA-CENSUS-ACS",
+            "LAW-NO-INVESTMENT-ADVICE"
+          ]
+        },
+        "G2": {
+          "verdict": "pass",
+          "reason": "模板化后仍可自动交付，但源维护负担上升。"
+        },
+        "G3": {
+          "verdict": "pass",
+          "reason": "技术上可在 120–150 小时做出骨架，贴近但未超 160h 硬线。"
+        }
+      },
+      "failed_gates": [],
+      "total": 6.17,
+      "scores": {
+        "demand_evidence": {
+          "score": 6,
+          "rationale": "若单走廊成立则多走廊有逻辑延伸；但冷启动证据仍落在单走廊。",
+          "evidence": [
+            "GEO-LAKE-HOUSTON-POP",
+            "MKT-RETAIL-ANALYTICS-EMR"
+          ],
+          "weight": 15.0,
+          "contribution": 0.9
+        },
+        "willingness_to_pay": {
+          "score": 6,
+          "rationale": "多走廊可支撑略高 ARPU，但未验证。",
+          "evidence": [
+            "COMP-LOCAL-NEWSLETTER-PRICING"
+          ],
+          "weight": 15.0,
+          "contribution": 0.9
+        },
+        "compliance_safety": {
+          "score": 8,
+          "rationale": "同公开源边界；多辖区 ToS 更复杂。",
+          "evidence": [
+            "LAW-FTC-ADS",
+            "DATA-PUBLIC-PERMITS"
+          ],
+          "weight": 15.0,
+          "contribution": 1.2
+        },
+        "automation": {
+          "score": 7,
+          "rationale": "六环节可自动，但多源失败处理更重。",
+          "evidence": [],
+          "weight": 15.0,
+          "contribution": 1.05
+        },
+        "distribution": {
+          "score": 4,
+          "rationale": "全国 SEO 更难；冷启动分散注意力。",
+          "evidence": [
+            "SEO-AHREFS-ABSOLUTE"
+          ],
+          "weight": 13.0,
+          "contribution": 0.52
+        },
+        "solo_deliverability": {
+          "score": 5,
+          "rationale": "首版接近工时上限；维护随走廊数上升。",
+          "evidence": [],
+          "weight": 12.0,
+          "contribution": 0.6
+        },
+        "retention_moat": {
+          "score": 7,
+          "rationale": "多走廊归档切换成本更高。",
+          "evidence": [],
+          "weight": 10.0,
+          "contribution": 0.7
+        },
+        "competitive_gap": {
+          "score": 6,
+          "rationale": "企业工具仍不覆盖低价；但过早扩张是风险。",
+          "evidence": [
+            "COMP-PLACER"
+          ],
+          "weight": 5.0,
+          "contribution": 0.3
+        }
+      },
+      "rank": 3,
+      "robustness": {
+        "p_rank1": 0.0,
+        "mean_rank": 2.50285,
+        "p_top3": 1.0,
+        "score_p05": 6.041776242837499,
+        "score_p95": 6.297889545544983
+      }
+    }
+  ],
+  "score_gaps": {
+    "demand_evidence": 2,
+    "willingness_to_pay": 2,
+    "compliance_safety": 0,
+    "automation": 0,
+    "distribution": 1,
+    "solo_deliverability": -1,
+    "retention_moat": 2,
+    "competitive_gap": 2
+  },
+  "winner": {
+    "id": "corridor-public-signal",
+    "name": "Lake Houston / Deerbrook 走廊公开信号周报与 API（CorridorSignal）",
+    "total": 7.08,
+    "margin_over_runner_up": 0.9100000000000001,
+    "p_rank1_under_weight_perturbation": 1.0
+  },
+  "robustness": {
+    "weight_perturbation": {
+      "draws": 20000,
+      "magnitude": 0.3,
+      "winner_p_rank1": 1.0,
+      "all": {
+        "corridor-public-signal": {
+          "p_rank1": 1.0,
+          "mean_rank": 1.0,
+          "p_top3": 1.0,
+          "score_p05": 6.903400071925715,
+          "score_p95": 7.25725331914556
+        },
+        "directory-diff-digest": {
+          "p_rank1": 0.0,
+          "mean_rank": 2.49715,
+          "p_top3": 1.0,
+          "score_p05": 5.906672448760648,
+          "score_p95": 6.432576514273228
+        },
+        "multi-corridor-template": {
+          "p_rank1": 0.0,
+          "mean_rank": 2.50285,
+          "p_top3": 1.0,
+          "score_p05": 6.041776242837499,
+          "score_p95": 6.297889545544983
+        }
+      }
+    },
+    "leave_one_out": [
+      {
+        "dropped_criterion": "demand_evidence",
+        "winner": "corridor-public-signal",
+        "winner_total": 7.094117647058823,
+        "runner_up": "directory-diff-digest",
+        "margin": 0.7176470588235286
+      },
+      {
+        "dropped_criterion": "willingness_to_pay",
+        "winner": "corridor-public-signal",
+        "winner_total": 7.270588235294118,
+        "runner_up": "directory-diff-digest",
+        "margin": 0.7176470588235295
+      },
+      {
+        "dropped_criterion": "compliance_safety",
+        "winner": "corridor-public-signal",
+        "winner_total": 6.741176470588235,
+        "runner_up": "multi-corridor-template",
+        "margin": 0.8941176470588239
+      },
+      {
+        "dropped_criterion": "automation",
+        "winner": "corridor-public-signal",
+        "winner_total": 6.741176470588235,
+        "runner_up": "multi-corridor-template",
+        "margin": 0.7176470588235295
+      },
+      {
+        "dropped_criterion": "distribution",
+        "winner": "corridor-public-signal",
+        "winner_total": 7.540229885057471,
+        "runner_up": "directory-diff-digest",
+        "margin": 0.8965517241379306
+      },
+      {
+        "dropped_criterion": "solo_deliverability",
+        "winner": "corridor-public-signal",
+        "winner_total": 6.954545454545454,
+        "runner_up": "multi-corridor-template",
+        "margin": 0.625
+      },
+      {
+        "dropped_criterion": "retention_moat",
+        "winner": "corridor-public-signal",
+        "winner_total": 7.2,
+        "runner_up": "directory-diff-digest",
+        "margin": 0.7888888888888888
+      },
+      {
+        "dropped_criterion": "competitive_gap",
+        "winner": "corridor-public-signal",
+        "winner_total": 7.08421052631579,
+        "runner_up": "directory-diff-digest",
+        "margin": 0.8526315789473689
+      }
+    ],
+    "leave_one_out_winner_stable": true,
+    "leave_one_out_winner_ids": [
+      "corridor-public-signal"
+    ]
+  },
+  "evidence_index": [
+    "COMP-LOCAL-NEWSLETTER-PRICING",
+    "COMP-PLACER",
+    "DATA-OSM",
+    "DATA-PUBLIC-PERMITS",
+    "GEO-LAKE-HOUSTON-POP",
+    "LAW-CCPA-PRIVACY",
+    "LAW-FTC-ADS",
+    "LAW-NO-INVESTMENT-ADVICE",
+    "MALL-DEERBROOK-GGP",
+    "MALL-DEERBROOK-SHOP",
+    "MALL-DEERBROOK-WIKI",
+    "MKT-RETAIL-ANALYTICS-EMR",
+    "MKT-RETAIL-ANALYTICS-IMARC",
+    "SEO-AHREFS-ABSOLUTE",
+    "SEO-PEW",
+    "TREND-DEERBROOK-MALL"
+  ],
+  "sources_available": [
+    "BASE-BENCHMARKIT-CAC",
+    "BASE-CHARTMOGUL-CHURN",
+    "BASE-CHARTMOGUL-MILESTONE",
+    "BASE-LIGHTER-CHURN",
+    "BASE-PH-GRAVEYARD",
+    "BASE-TRUSTMRR-DIST",
+    "BILL-LS",
+    "BILL-PADDLE",
+    "COMP-LOCAL-NEWSLETTER-PRICING",
+    "COMP-PLACER",
+    "COMP-SAFEGRAPH",
+    "CONV-FREE-TO-PAID-2026",
+    "COST-CF-WORKERS",
+    "COST-DOMAIN",
+    "COST-SES",
+    "DATA-CENSUS-ACS",
+    "DATA-HOUSTON-OPENDATA",
+    "DATA-OSM",
+    "DATA-PUBLIC-PERMITS",
+    "EXIT-ACQUIRE-3.7X",
+    "EXIT-EF-FUNNEL",
+    "EXIT-EF-MULTIPLE",
+    "GEO-ATASCOCITA-DATAUSA",
+    "GEO-HUMBLE-CENSUS",
+    "GEO-LAKE-HOUSTON-POP",
+    "LAW-CCPA-PRIVACY",
+    "LAW-FTC-ADS",
+    "LAW-NO-INVESTMENT-ADVICE",
+    "MALL-DEERBROOK-GGP",
+    "MALL-DEERBROOK-SHOP",
+    "MALL-DEERBROOK-WIKI",
+    "MKT-RETAIL-ANALYTICS-EMR",
+    "MKT-RETAIL-ANALYTICS-HPC",
+    "MKT-RETAIL-ANALYTICS-IMARC",
+    "NEED-TXT-REJECT-SENSORS",
+    "SEO-AHREFS-ABSOLUTE",
+    "SEO-PEW",
+    "TREND-DEERBROOK-MALL"
+  ],
+  "n_sources_available": 38,
+  "n_evidence_cited": 16
+}

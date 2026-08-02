@@ -1,0 +1,582 @@
+{
+  "_meta": {
+    "artifact": "audit_original",
+    "generated_by": "scripts/audit_original.py",
+    "as_of": "2026-08-02",
+    "generated_on": "2026-08-02",
+    "seed": 20260802
+  },
+  "source_file": "need.txt",
+  "source_bindings": {
+    "title": {
+      "literal": "Deerbrook Mall AI 商业洞察平台",
+      "found": true
+    },
+    "win_rate": {
+      "literal": "约9%-12%",
+      "found": true
+    },
+    "annualised_70": {
+      "literal": "70%",
+      "found": true
+    },
+    "payoff_ratio": {
+      "literal": "约6:1",
+      "found": true
+    },
+    "risk_adj": {
+      "literal": "约15%",
+      "found": true
+    },
+    "moic": {
+      "literal": "约1.4x",
+      "found": true
+    },
+    "tam": {
+      "literal": "5000 亿美元",
+      "found": true
+    },
+    "sam": {
+      "literal": "200 家企业",
+      "found": true
+    },
+    "som": {
+      "literal": "50 家核心客户",
+      "found": true
+    },
+    "cac": {
+      "literal": "CAC = $50",
+      "found": true
+    },
+    "conversion": {
+      "literal": "转化率 = 5%",
+      "found": true
+    },
+    "arpu": {
+      "literal": "ARPU = $300",
+      "found": true
+    },
+    "gross_margin": {
+      "literal": "毛利率 = 70%",
+      "found": true
+    },
+    "y1_rev": {
+      "literal": "50,000 USD",
+      "found": true
+    },
+    "y5_rev": {
+      "literal": "800,000 USD",
+      "found": true
+    },
+    "roi_exec": {
+      "literal": "200%、400%、600%、800%、1000%",
+      "found": true
+    },
+    "seed": {
+      "literal": "10万美元",
+      "found": true
+    },
+    "ads_claim": {
+      "literal": "AI 优化 Google Ads 和 LinkedIn 广告投放策略",
+      "found": true
+    },
+    "sensor_claim": {
+      "literal": "购物中心传感器",
+      "found": true
+    },
+    "verify_script": {
+      "literal": "scripts/verify_bp_math.py",
+      "found": true
+    }
+  },
+  "claimed": {
+    "annualised_book": 0.7,
+    "win_rate_low": 0.09,
+    "win_rate_high": 0.12,
+    "payoff_ratio": 6.0,
+    "moic": 1.4,
+    "risk_adjusted_annualised": 0.15,
+    "roi5_exec": 10.0,
+    "roi5_recompute_note": 10.0,
+    "tam_usd": 500000000000.0,
+    "sam_enterprises": 200.0,
+    "som_customers": 50.0,
+    "cac_usd": 50.0,
+    "conversion_rate": 0.05,
+    "arpu_monthly_usd": 300.0,
+    "gross_margin": 0.7,
+    "y1_revenue_usd": 50000.0,
+    "y5_revenue_usd": 800000.0,
+    "y1_ebitda_usd": 35000.0,
+    "seed_usd": 100000.0,
+    "claimed_population": 1000000.0,
+    "exit_proceeds_usd": 800000.0
+  },
+  "derived": {
+    "annualised_if_roi5_1000": 0.6153942662021781,
+    "annualised_if_roi5_10": 0.6153942662021781,
+    "multiple_implied_by_70pct": 14.198569999999998,
+    "multiple_implied_by_75pct": 14.198569999999998,
+    "y1_users_implied": 13.88888888888889,
+    "y1_cac_spend_implied": 694.4444444444445,
+    "som_revenue_implied": 180000.0,
+    "som_cac_spend_implied": 2500.0,
+    "y1_ebitda_equals_gross_profit": 35000.0,
+    "win_rate_mid": 0.105,
+    "ev_loss_zero_roi1000": 1.155,
+    "ev_loss_breakeven_roi1000": 2.05,
+    "ev_loss_zero_roi10": 1.155,
+    "ev_loss_breakeven_roi10": 2.05,
+    "ev_from_payoff_roi1000": 1.155,
+    "bogus_ev_winrate_times_payoff": 0.63,
+    "bogus_cash_ev_usd": 96000.0,
+    "bogus_moic_from_cash_ev": 0.96,
+    "risk_adjusted_from_zero_roi1000": 0.02923938553006833,
+    "risk_adjusted_from_breakeven_roi1000": 0.1543852585822143,
+    "risk_adjusted_from_zero_roi10": 0.02923938553006833,
+    "risk_adjusted_from_breakeven_roi10": 0.1543852585822143,
+    "ev_required_for_15pct": 2.0113571874999994,
+    "ev_required_for_30pct": 2.0113571874999994,
+    "kelly_at_p_low": -0.06166666666666667,
+    "kelly_at_p_mid": -0.04416666666666667,
+    "kelly_at_p_high": -0.026666666666666672,
+    "kelly_breakeven_win_rate": 0.14285714285714285,
+    "log_utility_ce_roi1000_zero": 5.487142412286912e-06,
+    "annualised_if_roi5_200": 0.6153942662021781,
+    "annualised_if_roi5_2": 0.6153942662021781,
+    "ev_loss_zero_roi2": 1.155,
+    "ev_loss_breakeven_roi2": 2.05,
+    "risk_adjusted_from_zero_roi2": 0.02923938553006833,
+    "risk_adjusted_from_breakeven_roi2": 0.1543852585822143,
+    "log_utility_ce_roi2_zero": 5.487142412286912e-06,
+    "multiple_implied_by_30pct": 14.198569999999998,
+    "ev_required_for_12pct": 2.0113571874999994,
+    "roi_ladder_ratio": 1.0
+  },
+  "kelly_curve": [
+    {
+      "p": 0.0,
+      "f_star": -0.16666666666666666
+    },
+    {
+      "p": 0.005,
+      "f_star": -0.16083333333333333
+    },
+    {
+      "p": 0.01,
+      "f_star": -0.155
+    },
+    {
+      "p": 0.015,
+      "f_star": -0.14916666666666667
+    },
+    {
+      "p": 0.02,
+      "f_star": -0.14333333333333334
+    },
+    {
+      "p": 0.025,
+      "f_star": -0.13749999999999998
+    },
+    {
+      "p": 0.03,
+      "f_star": -0.13166666666666668
+    },
+    {
+      "p": 0.035,
+      "f_star": -0.12583333333333332
+    },
+    {
+      "p": 0.04,
+      "f_star": -0.12
+    },
+    {
+      "p": 0.045,
+      "f_star": -0.11416666666666665
+    },
+    {
+      "p": 0.05,
+      "f_star": -0.10833333333333332
+    },
+    {
+      "p": 0.055,
+      "f_star": -0.1025
+    },
+    {
+      "p": 0.06,
+      "f_star": -0.09666666666666666
+    },
+    {
+      "p": 0.065,
+      "f_star": -0.09083333333333334
+    },
+    {
+      "p": 0.07,
+      "f_star": -0.08499999999999998
+    },
+    {
+      "p": 0.075,
+      "f_star": -0.07916666666666668
+    },
+    {
+      "p": 0.08,
+      "f_star": -0.07333333333333335
+    },
+    {
+      "p": 0.085,
+      "f_star": -0.0675
+    },
+    {
+      "p": 0.09,
+      "f_star": -0.06166666666666667
+    },
+    {
+      "p": 0.095,
+      "f_star": -0.055833333333333325
+    },
+    {
+      "p": 0.1,
+      "f_star": -0.04999999999999999
+    },
+    {
+      "p": 0.105,
+      "f_star": -0.04416666666666667
+    },
+    {
+      "p": 0.11,
+      "f_star": -0.03833333333333333
+    },
+    {
+      "p": 0.115,
+      "f_star": -0.032499999999999994
+    },
+    {
+      "p": 0.12,
+      "f_star": -0.026666666666666672
+    },
+    {
+      "p": 0.125,
+      "f_star": -0.020833333333333332
+    },
+    {
+      "p": 0.13,
+      "f_star": -0.014999999999999994
+    },
+    {
+      "p": 0.135,
+      "f_star": -0.009166666666666656
+    },
+    {
+      "p": 0.14,
+      "f_star": -0.003333333333333318
+    },
+    {
+      "p": 0.145,
+      "f_star": 0.0024999999999999836
+    },
+    {
+      "p": 0.15,
+      "f_star": 0.008333333333333323
+    },
+    {
+      "p": 0.155,
+      "f_star": 0.01416666666666666
+    },
+    {
+      "p": 0.16,
+      "f_star": 0.02
+    },
+    {
+      "p": 0.165,
+      "f_star": 0.025833333333333337
+    },
+    {
+      "p": 0.17,
+      "f_star": 0.031666666666666676
+    },
+    {
+      "p": 0.175,
+      "f_star": 0.03749999999999998
+    },
+    {
+      "p": 0.18,
+      "f_star": 0.043333333333333335
+    },
+    {
+      "p": 0.185,
+      "f_star": 0.04916666666666666
+    },
+    {
+      "p": 0.19,
+      "f_star": 0.055000000000000014
+    },
+    {
+      "p": 0.195,
+      "f_star": 0.06083333333333333
+    },
+    {
+      "p": 0.2,
+      "f_star": 0.0666666666666667
+    },
+    {
+      "p": 0.205,
+      "f_star": 0.0725
+    },
+    {
+      "p": 0.21,
+      "f_star": 0.07833333333333332
+    },
+    {
+      "p": 0.215,
+      "f_star": 0.08416666666666667
+    },
+    {
+      "p": 0.22,
+      "f_star": 0.09000000000000001
+    },
+    {
+      "p": 0.225,
+      "f_star": 0.09583333333333334
+    },
+    {
+      "p": 0.23,
+      "f_star": 0.10166666666666668
+    },
+    {
+      "p": 0.235,
+      "f_star": 0.10749999999999998
+    },
+    {
+      "p": 0.24,
+      "f_star": 0.11333333333333333
+    },
+    {
+      "p": 0.245,
+      "f_star": 0.11916666666666666
+    },
+    {
+      "p": 0.25,
+      "f_star": 0.125
+    },
+    {
+      "p": 0.255,
+      "f_star": 0.13083333333333333
+    },
+    {
+      "p": 0.26,
+      "f_star": 0.1366666666666667
+    },
+    {
+      "p": 0.265,
+      "f_star": 0.14250000000000002
+    },
+    {
+      "p": 0.27,
+      "f_star": 0.14833333333333334
+    },
+    {
+      "p": 0.275,
+      "f_star": 0.1541666666666667
+    },
+    {
+      "p": 0.28,
+      "f_star": 0.16000000000000003
+    },
+    {
+      "p": 0.285,
+      "f_star": 0.1658333333333333
+    },
+    {
+      "p": 0.29,
+      "f_star": 0.17166666666666663
+    },
+    {
+      "p": 0.295,
+      "f_star": 0.1775
+    },
+    {
+      "p": 0.3,
+      "f_star": 0.18333333333333332
+    },
+    {
+      "p": 0.305,
+      "f_star": 0.18916666666666668
+    },
+    {
+      "p": 0.31,
+      "f_star": 0.19499999999999998
+    },
+    {
+      "p": 0.315,
+      "f_star": 0.20083333333333334
+    },
+    {
+      "p": 0.32,
+      "f_star": 0.20666666666666667
+    },
+    {
+      "p": 0.325,
+      "f_star": 0.21250000000000002
+    },
+    {
+      "p": 0.33,
+      "f_star": 0.21833333333333335
+    },
+    {
+      "p": 0.335,
+      "f_star": 0.2241666666666667
+    },
+    {
+      "p": 0.34,
+      "f_star": 0.23
+    },
+    {
+      "p": 0.345,
+      "f_star": 0.2358333333333333
+    },
+    {
+      "p": 0.35,
+      "f_star": 0.2416666666666666
+    },
+    {
+      "p": 0.355,
+      "f_star": 0.24749999999999997
+    },
+    {
+      "p": 0.36,
+      "f_star": 0.25333333333333335
+    },
+    {
+      "p": 0.365,
+      "f_star": 0.25916666666666666
+    },
+    {
+      "p": 0.37,
+      "f_star": 0.26499999999999996
+    },
+    {
+      "p": 0.375,
+      "f_star": 0.2708333333333333
+    },
+    {
+      "p": 0.38,
+      "f_star": 0.27666666666666667
+    },
+    {
+      "p": 0.385,
+      "f_star": 0.28250000000000003
+    },
+    {
+      "p": 0.39,
+      "f_star": 0.28833333333333333
+    },
+    {
+      "p": 0.395,
+      "f_star": 0.2941666666666667
+    },
+    {
+      "p": 0.4,
+      "f_star": 0.30000000000000004
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "title": "自报『账面年化 70%』与第5年账面 ROI 1000% 不完全相容",
+      "claimed": "年化（账面）70%；ROI5=1000%",
+      "recomputed": "按 ROI5=1000%（期末 11.00x）→ 年化 61.5%；要支撑 70% 账面年化，期末倍数须达 14.20x",
+      "verdict": "矛盾",
+      "formula": "年化 = M^(1/5) - 1；反解 M = 1.70^5",
+      "note": "原文末尾复算校准已指出应按约 61.54% 审慎解读；自报 70% 不可与 ROI5=1000% 同时采信。本重建一律以公式复算为准。"
+    },
+    {
+      "id": "F2",
+      "title": "把『美国购物中心市场总规模约 5000 亿美元』当作软件 TAM 属于口径错配",
+      "claimed": "TAM $500,000,000,000（购物中心零售/物业体量叙事）",
+      "recomputed": "零售 GMV/物业体量不是可服务的软件预算池。更接近的对照是 US retail analytics / location intelligence 软件市场约 $1.7–3.1B（2025，多源区间），且其中企业面板份额与单人精益产品无关",
+      "verdict": "口径错误",
+      "formula": "TAM = 可服务客户数 × 该类软件年度客单价（须先定义『服务』）",
+      "note": "见 sources：MKT-RETAIL-ANALYTICS-IMARC / MKT-RETAIL-ANALYTICS-EMR / MKT-RETAIL-ANALYTICS-HPC。以购物中心总规模支撑的『市场空间巨大』叙事不能进入投资结论。"
+    },
+    {
+      "id": "F3",
+      "title": "『区域商业生态覆盖约 100 万人口』与可引用的 Lake Houston ACS 口径不符",
+      "claimed": "自称覆盖约 1,000,000 人口；SAM 200 家企业",
+      "recomputed": "Community Impact 引述的 Lake Houston（Humble/Kingwood/Atascocita 等 ZIP）2024 年人口约 32 万，不是 100 万；SAM『200 家企业』未给出名录或业态边界",
+      "verdict": "无法核实",
+      "formula": "地理 SAM 须锚定可引用 ACS/官方统计，再用可观察买方过滤",
+      "note": "见 GEO-LAKE-HOUSTON-POP。口号人口不能当渗透率分母。"
+    },
+    {
+      "id": "F4",
+      "title": "第1年 5 万美元营收与 CAC=$50、ARPU=$300、SOM=50 叙事在精益约束下不可执行",
+      "claimed": "Y1 营收 $50,000，SOM 50 客户，ARPU $300/月，CAC $50",
+      "recomputed": "由 Y1 营收反推平均付费客户约 13.9 人，仅获客现金约 $694；若按 SOM 50 人满员年营收约 $180,000（与表内 Y1 不一致），获客现金约 $2,500；相对 $2,000 风险资本分别为 0.3 倍与 1.2 倍量级",
+      "verdict": "不可行",
+      "formula": "用户数 ≈ 年营收 ÷ (ARPU×12)；获客支出 ≈ 用户数 × CAC",
+      "note": "CAC=$50 叠加转化率 5% 缺乏可核查漏斗来源；Google/LinkedIn Ads 冷启动与无人公司纪律冲突。ARPU=$300 无公开竞品锚点（本地情报带更接近 $19–$79）。"
+    },
+    {
+      "id": "F5",
+      "title": "被称作 EBITDA 的数字实为营收×毛利率，未扣除获客与真实运营成本",
+      "claimed": "第1年 EBITDA $35,000（占营收 70.0%）",
+      "recomputed": "恰好等于 $50,000 × 70% = $35,000，未扣 CAC、数据、退款与内容成本",
+      "verdict": "口径错误",
+      "formula": "EBITDA ≠ Revenue × 毛利率（漏计销售与运营费用）",
+      "note": "『近零人力』不能推出『近零全部运营成本』。"
+    },
+    {
+      "id": "F6",
+      "title": "『mall 传感器 + 投资建议 + Ads 获客 + 近零人力』与数据可得性、合规及精益约束冲突",
+      "claimed": "传感器/实时人流…投资建议…Google Ads 与 LinkedIn…所有环节近零人力",
+      "recomputed": "Deerbrook 为 Brookfield/GGP 物业，传感器与专有轨迹属业主/厂商资产；投资建议触碰无牌投顾边界；Ads 烧钱破坏 $2k/20h 无人约束；Placer 等企业面板已占位",
+      "verdict": "不可行",
+      "formula": "见 NEED-TXT-REJECT-SENSORS / LAW-NO-INVESTMENT-ADVICE / COMP-PLACER / MALL-DEERBROOK-GGP",
+      "note": "可执行替代是窄走廊公开信号周报+API（CorridorSignal），而非传感器洞察或投顾平台。"
+    },
+    {
+      "id": "F7",
+      "title": "自报 MOIC 1.4x 与胜率、退出金额、ROI 阶梯无法同时自洽",
+      "claimed": "期望值（MOIC）1.40x；胜率 9%-12%；又写 800,000×12%=$96,000→MOIC=0.96x，再改口 1.4x",
+      "recomputed": "取胜率中值 10.5%：若成功期末 11x 且失败全损 → EV=1.16x；失败保本 → EV=2.05x；若按 6:1 反解失败期末 → EV=1.16x；若误用『胜率×盈亏比』→ 0.63（无倍数单位）",
+      "verdict": "矛盾",
+      "formula": "EV = p×M_win + (1-p)×M_lose；现金退出×胜率÷本金 ≠ 可任意改口的 MOIC",
+      "note": "原文同时给出 0.96x 与 1.4x，未说明失败损失假设如何从全损跳到保本以上。『胜率×盈亏比』量纲错误，不能当作期望倍数。"
+    },
+    {
+      "id": "F8",
+      "title": "自报『风险调整年化 15%』无法由胜率与 ROI5=1000% 的简单加权直接辩护为稳健结论",
+      "claimed": "风险调整年化 15%",
+      "recomputed": "按成功 11x、失败全损 → 2.9%；失败保本 → 15.4%；要稳定达到 15% 需 EV≈2.01x。全损口径年化远高于 15%，保本口径亦高于 15%，但二者依赖『成功即 11x』的账面故事——该故事本身已被 F1/F4/F6 否决",
+      "verdict": "矛盾",
+      "formula": "风险调整年化 = EV^(1/5) − 1；输入 M 必须来自可执行退出，而非口号 ROI",
+      "note": "在不可执行的成功倍数上算出漂亮的风险调整年化，属于精算幻觉。"
+    },
+    {
+      "id": "F9",
+      "title": "以原文自报胜率与盈亏比计算，Kelly 最优比例贴着盈亏平衡线——不支持 10 万美元种子叙事",
+      "claimed": "胜率 9%-12%，盈亏比 6:1",
+      "recomputed": "f* 在 p=9% 时为 -6.2%，p=10.5% 时为 -4.4%，p=12% 时为 -2.7%；使 f*=0 的临界胜率为 14.3%",
+      "verdict": "矛盾",
+      "formula": "f* = (p×b − q) ÷ b",
+      "note": "临界胜率约 14.3%。原文胜率下沿低于临界、上沿仅极小正仓，却同时宣传 10 万美元投入与 70% 年化。即便参照 $1M 资金池，也应先满足精益 $2,000 截断。"
+    },
+    {
+      "id": "F10",
+      "title": "原文承诺可复现；本重建补齐可运行复算件并废弃原稿不可执行基线",
+      "claimed": "『可用 scripts/verify_bp_math.py 复现』",
+      "recomputed": "重建后 scripts/verify_bp_math.py 已存在；完整闸门为 scripts/verify_all.py",
+      "verdict": "口径错误",
+      "formula": "文件系统检查 + 流水线替代",
+      "note": "种子交付物仅有 need/google 时，承诺可复现却不可查证。本报告以 outputs/*.json 为唯一数字源。"
+    }
+  ],
+  "n_findings": 10,
+  "verdict_counts": {
+    "矛盾": 4,
+    "口径错误": 3,
+    "无法核实": 1,
+    "不可行": 2
+  },
+  "conclusion": "共 10 项发现，其中矛盾 4 项、不可行 2 项、口径错误 3 项、无法核实 1 项。原稿问题不在个别数字偏乐观，而在于：(1) 传感器/投顾/Ads 模式不可在精益无人约束下执行；(2) 购物中心零售体量被误当作软件 TAM，人口口径不可核；(3) ROI/年化/MOIC/风险调整与 Kelly 叙事内部互斥。因此本报告不对原稿做参数微调，而是重新挖掘机会、重建模型。"
+}
